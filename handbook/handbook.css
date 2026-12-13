@@ -68,39 +68,36 @@ pre code{background:none;padding:0;font-size:inherit;overflow-wrap:normal}
    --pc 色块 / 左边色条 / 底色，--pi 文字；--tint 底色浓度 */
 #nav{--tint:11%}
 .g1{--pc:#5f6670;--pi:#5f6670}  /* 开始：石板灰 */
-.g2{--pc:#7d3f4c;--pi:#7d3f4c}  /* 年龄定位：酒红 */
-.g3{--pc:#33597d;--pi:#33597d}  /* 评审工作台：钢蓝 */
-.g4{--pc:#8a4f2e;--pi:#7f4828}  /* 按产品类型：铜褐 */
-.g5{--pc:#3d6a48;--pi:#3d6a48}  /* 化学品与州法：森林绿 */
-.g6{--pc:#82622a;--pi:#7a5b25}  /* 标识、声明与进口：赭黄 */
-.g7{--pc:#2c6a6a;--pi:#2c6a6a}  /* 生产者责任（EPR）：深青 */
-.g8{--pc:#63467a;--pi:#63467a}  /* 召回：梅紫 */
-.g9{--pc:#5c6630;--pi:#55602b}  /* 法规基础：苔绿 */
-.g10{--pc:#6b5a4a;--pi:#6b5a4a}  /* 附录：赭褐 */
+.g2{--pc:#7d3f4c;--pi:#7d3f4c}  /* 第 1 部分 年龄定位：酒红 */
+.g3{--pc:#8a4f2e;--pi:#7f4828}  /* 第 2 部分 按产品类型：铜褐 */
+.g4{--pc:#33597d;--pi:#33597d}  /* 第 3 部分 评审工作台：钢蓝 */
+.g5{--pc:#5c6630;--pi:#55602b}  /* 第 4 部分 联邦法规：苔绿 */
+.g6{--pc:#3d6a48;--pi:#3d6a48}  /* 第 5 部分 州法：森林绿 */
+.g7{--pc:#82622a;--pi:#7a5b25}  /* 第 6 部分 进口与上市：赭黄 */
+.g8{--pc:#63467a;--pi:#63467a}  /* 第 7 部分 上市后：梅紫 */
+.g9{--pc:#6b5a4a;--pi:#6b5a4a}  /* 第 8 部分 附录：赭褐 */
 @media (prefers-color-scheme:dark){
   :root:not([data-theme=light]) #nav{--tint:16%}
   :root:not([data-theme=light]) .g1{--pc:#7d848e;--pi:#b4bac3}
   :root:not([data-theme=light]) .g2{--pc:#9a5e6b;--pi:#d9aab4}
-  :root:not([data-theme=light]) .g3{--pc:#56789a;--pi:#a9c0d8}
-  :root:not([data-theme=light]) .g4{--pc:#a86f4f;--pi:#e3b9a0}
-  :root:not([data-theme=light]) .g5{--pc:#5c8a67;--pi:#a8cdb1}
-  :root:not([data-theme=light]) .g6{--pc:#a1824a;--pi:#dcc595}
-  :root:not([data-theme=light]) .g7{--pc:#4f8a8a;--pi:#9fd0cf}
+  :root:not([data-theme=light]) .g3{--pc:#a86f4f;--pi:#e3b9a0}
+  :root:not([data-theme=light]) .g4{--pc:#56789a;--pi:#a9c0d8}
+  :root:not([data-theme=light]) .g5{--pc:#7c8650;--pi:#c6cf9c}
+  :root:not([data-theme=light]) .g6{--pc:#5c8a67;--pi:#a8cdb1}
+  :root:not([data-theme=light]) .g7{--pc:#a1824a;--pi:#dcc595}
   :root:not([data-theme=light]) .g8{--pc:#82689a;--pi:#c8b3dc}
-  :root:not([data-theme=light]) .g9{--pc:#7c8650;--pi:#c6cf9c}
-  :root:not([data-theme=light]) .g10{--pc:#8a7866;--pi:#d0bfac}
+  :root:not([data-theme=light]) .g9{--pc:#8a7866;--pi:#d0bfac}
 }
 :root[data-theme=dark] #nav{--tint:16%}
 :root[data-theme=dark] .g1{--pc:#7d848e;--pi:#b4bac3}
 :root[data-theme=dark] .g2{--pc:#9a5e6b;--pi:#d9aab4}
-:root[data-theme=dark] .g3{--pc:#56789a;--pi:#a9c0d8}
-:root[data-theme=dark] .g4{--pc:#a86f4f;--pi:#e3b9a0}
-:root[data-theme=dark] .g5{--pc:#5c8a67;--pi:#a8cdb1}
-:root[data-theme=dark] .g6{--pc:#a1824a;--pi:#dcc595}
-:root[data-theme=dark] .g7{--pc:#4f8a8a;--pi:#9fd0cf}
+:root[data-theme=dark] .g3{--pc:#a86f4f;--pi:#e3b9a0}
+:root[data-theme=dark] .g4{--pc:#56789a;--pi:#a9c0d8}
+:root[data-theme=dark] .g5{--pc:#7c8650;--pi:#c6cf9c}
+:root[data-theme=dark] .g6{--pc:#5c8a67;--pi:#a8cdb1}
+:root[data-theme=dark] .g7{--pc:#a1824a;--pi:#dcc595}
 :root[data-theme=dark] .g8{--pc:#82689a;--pi:#c8b3dc}
-:root[data-theme=dark] .g9{--pc:#7c8650;--pi:#c6cf9c}
-:root[data-theme=dark] .g10{--pc:#8a7866;--pi:#d0bfac}
+:root[data-theme=dark] .g9{--pc:#8a7866;--pi:#d0bfac}
 .ng{margin-top:8px;padding:2px 0 6px;border-radius:8px;background:color-mix(in srgb,var(--pc) var(--tint),transparent);box-shadow:inset 3px 0 0 var(--pc)}
 .ng:first-child{margin-top:0}
 .ng .np{display:flex;align-items:center;gap:8px;color:var(--pi);margin:10px 10px 4px}
