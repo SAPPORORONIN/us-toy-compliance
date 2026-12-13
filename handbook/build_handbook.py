@@ -1,0 +1,604 @@
+# -*- coding: utf-8 -*-
+"""从 us-toy-kb/*.md 生成离线单文件 HTML 手册。
+
+用法：python build_handbook.py
+输出：同目录下 美国玩具潮玩测试合规手册.html
+资料库是唯一内容来源：本脚本只做排版、链接和交互，不改写内容。
+"""
+import html
+import json
+import re
+import sys
+from datetime import date
+from pathlib import Path
+
+from markdown_it import MarkdownIt
+from markdown_it.common.utils import escapeHtml
+
+HERE = Path(__file__).resolve().parent
+KB = HERE.parent / "us-toy-kb"
+OUT = HERE / "美国玩具潮玩测试合规手册.html"
+
+# ---------------------------------------------------------------- 章节编排
+# (key, 文件名)；key 用于锚点和“NN 文件”“NN §”引用
+PARTS = [
+    ("评审工作台", [("11", "11_supplier-review-checklist.md"),
+                ("18", "18_lab-report-review.md")]),
+    ("潮玩风险与产品安全", [("08", "08_chaowan-risk.md"),
+                    ("09", "09_enforcement-cases.md"),
+                    ("17", "17_safety-design-test-parameters.md")]),
+    ("化学品与州法", [("05", "05_chemicals.md"),
+                ("19", "19_tsca-federal-chemicals.md"),
+                ("07", "07_state-laws.md"),
+                ("07b", "07b_state-laws-supplement.md"),
+                ("07c", "07c_stuffed-toy-laws.md"),
+                ("20", "20_packaging-toxics.md")]),
+    ("标识、声明与进口", [("14", "14_country-of-origin-marking.md"),
+                  ("23", "23_environmental-claims-recycling-labels.md"),
+                  ("15", "15_fcc-wireless.md"),
+                  ("21", "21_lithium-battery-transport.md"),
+                  ("22", "22_uflpa-forced-labor.md"),
+                  ("16", "16_ip-counterfeit.md")]),
+    ("生产者责任（EPR）", [("13", "13_epr-overview.md"),
+                    ("13a", "13a_battery-epr.md"),
+                    ("13b", "13b_packaging-epr.md")]),
+    ("召回", [("24", "24_recall-procedures.md")]),
+    ("法规基础", [("01", "01_framework.md"),
+              ("02", "02_childrens-product-definition.md"),
+              ("03", "03_age-band-matrix.md"),
+              ("04", "04_certification-testing.md"),
+              ("04b", "04b_testing-procedures-and-cpsc-guidance.md"),
+              ("06", "06_general-use-products.md")]),
+    ("附录", [("91", "91_glossary.md"),
+            ("92", "92_regulatory-tracking-sources.md"),
+            ("sources", "sources.md"),
+            ("90", "90_open-questions.md"),
+            ("00", "00_project-status.md"),
+            ("readme", "README.md")]),
+]
+# 不收录：10（范围外，仅存档）、12（手册结构草案，内部用）
+
+# 速览：从资料库原样摘出的小节（文件 key, 小节标题开头）
+OVERVIEW = [
+    ("03", "## 0."),
+    ("08", "## A."),
+    ("06", "## 6."),
+    ("11", "## 0."),
+]
+
+SRC_PREFIX = r"(?:ST2|ST|SS|SD|BT|PK|CO|FC|IP|TR|TS|TP|LB|FL|EC|RC|S|B|A)"
+Q_PREFIX = r"(?:Q|L|P|D|U|R)"
+SRC_ROW = re.compile(r"^\*{0,2}\[?(" + SRC_PREFIX + r"-\d{1,3})\]?\*{0,2}$")
+Q_ROW = re.compile(r"^~{0,2}\*{0,2}(" + Q_PREFIX + r"-\d{1,3})\*{0,2}~{0,2}$")
+
+STATUS = {
+    "✅": "ok", "🟡": "y", "❓": "q", "💡": "idea", "⛔": "out", "⭐": "star",
+    "⚠️": "warn", "✔": "done", "❌": "no",
+}
+
+TOKEN_RE = re.compile(
+    r"(?P<url>https?://[^\s<>\"'，；。、（）【】「」]+[^\s<>\"'，；。、（）【】「」.,;:)])|"
+    r"(?P<src>(?<![A-Za-z0-9-])" + SRC_PREFIX + r"-\d{1,3}(?![0-9A-Za-z]))"
+    r"|(?P<q>(?<![A-Za-z0-9-])" + Q_PREFIX + r"-\d{1,3}(?![0-9A-Za-z]))"
+    r"|(?P<fref>(?<![\w.\-:/–~])(?:0\d|1\d|2[0-4]|9[0-2])[abc]?(?=\s?(?:文件|§)))"
+    r"|(?P<emo>⚠️|✅|🟡|❓|💡|⛔|⭐|✔|❌)"
+)
+CODE_FILE_RE = re.compile(r"^(\d\d[abc]?)_[\w.\-]+\.md$|^(sources|README)\.md$")
+
+
+def chap_id(key):
+    return "c-" + key
+
+
+class Ctx:
+    def __init__(self):
+        self.src = {}        # id -> dict(file, grade, title, url)
+        self.src_dups = []
+        self.q = {}          # id -> text
+        self.files = {}      # key -> filename
+        self.titles = {}     # key -> h1 text
+        self.unresolved = {}  # token -> count
+        self.counts = {k: 0 for k in STATUS.values()}
+        self.cur = None      # 当前渲染章节 key
+
+
+CTX = Ctx()
+MISMATCH = []  # (章节, 原文标记数, 渲染出的标记数)
+
+
+def cells(line):
+    s = line.strip()
+    if not s.startswith("|"):
+        return None
+    parts = [c.strip() for c in s.strip("|").split("|")]
+    return parts
+
+
+def scan_registries(texts):
+    for key, text in texts.items():
+        for line in text.splitlines():
+            c = cells(line)
+            if not c or len(c) < 2:
+                continue
+            m = SRC_ROW.match(c[0])
+            if m:
+                sid = m.group(1)
+                rec = {"file": key, "grade": c[1] if len(c) > 1 else "",
+                       "title": c[2] if len(c) > 2 else "",
+                       "url": c[3] if len(c) > 3 else ""}
+                if sid in CTX.src:
+                    CTX.src_dups.append((sid, CTX.src[sid]["file"], key))
+                else:
+                    CTX.src[sid] = rec
+            if key == "90":
+                m = Q_ROW.match(c[0])
+                if m and m.group(1) not in CTX.q:
+                    CTX.q[m.group(1)] = c[1]
+
+
+def plain(s):
+    s = re.sub(r"\*\*|~~|`", "", s)
+    return s
+
+
+def link_token(m):
+    g = m.lastgroup
+    t = m.group(0)
+    if g == "src":
+        rec = CTX.src.get(t)
+        if not rec:
+            CTX.unresolved[t] = CTX.unresolved.get(t, 0) + 1
+            return t
+        tip = f"{t} · {plain(rec['grade'])} · {plain(rec['title'])}"
+        return (f'<a class="sref" href="#src-{t}" title="{html.escape(tip, quote=True)}">{t}</a>')
+    if g == "q":
+        txt = CTX.q.get(t)
+        if txt is None:
+            return t
+        tip = f"{t} · {plain(txt)}"
+        return f'<a class="qref" href="#q-{t}" title="{html.escape(tip[:300], quote=True)}">{t}</a>'
+    if g == "fref":
+        if t in CTX.files and t != CTX.cur:
+            return f'<a class="fref" href="#{chap_id(t)}" title="{html.escape(CTX.titles.get(t, ""), quote=True)}">{t}</a>'
+        return t
+    if g == "url":
+        u = html.unescape(t)
+        return f'<a class="url" href="{html.escape(u, quote=True)}" target="_blank" rel="noopener">{t}</a>'
+    if g == "emo":
+        cls = STATUS[t]
+        CTX.counts[cls] += 1
+        return f'<span class="st st-{cls}">{t}</span>'
+    return t
+
+
+def render_text(self, tokens, idx, options, env):
+    return TOKEN_RE.sub(link_token, escapeHtml(tokens[idx].content))
+
+
+def render_code_inline(self, tokens, idx, options, env):
+    content = tokens[idx].content
+    m = CODE_FILE_RE.match(content.strip())
+    esc = escapeHtml(content)
+    if m:
+        key = m.group(1) or ("sources" if m.group(2) == "sources" else "readme")
+        if key in CTX.files:
+            return f'<a class="fref" href="#{chap_id(key)}"><code>{esc}</code></a>'
+    return f"<code>{esc}</code>"
+
+
+MD = MarkdownIt("commonmark", {"html": False, "breaks": True}).enable(["table", "strikethrough"])
+MD.add_render_rule("text", render_text)
+MD.add_render_rule("code_inline", render_code_inline)
+
+
+def render_md(text, key, toc):
+    """渲染一个 md；给标题、来源行、待查行加锚点；收集 h2/h3 目录。"""
+    CTX.cur = key
+    tokens = MD.parse(text)
+    n = 0
+    for i, tok in enumerate(tokens):
+        if tok.type == "heading_open":
+            n += 1
+            hid = f"{key}-h{n}"
+            tok.attrSet("id", hid)
+            lvl = int(tok.tag[1])
+            if toc is not None and lvl in (2, 3):
+                t = plain(tokens[i + 1].content)
+                t = re.sub(r"\[(?:[A-Z0-9]+-\d+[a-z]?)\]|⚠️|✅|🟡|❓|💡|⛔|⭐|✔|❌", "", t)
+                toc.append((lvl, re.sub(r"\s+", " ", t).strip(), hid))
+        elif tok.type == "tr_open":
+            # 第一个单元格内容
+            j = i + 1
+            while j < len(tokens) and tokens[j].type not in ("inline", "tr_close"):
+                j += 1
+            if j < len(tokens) and tokens[j].type == "inline":
+                first = tokens[j].content.strip()
+                m = SRC_ROW.match(first)
+                if m and CTX.src.get(m.group(1), {}).get("file") == key:
+                    tok.attrSet("id", "src-" + m.group(1))
+                    tok.attrSet("class", "srcrow")
+                elif key == "90":
+                    m = Q_ROW.match(first)
+                    if m:
+                        tok.attrSet("id", "q-" + m.group(1))
+                        tok.attrSet("class", "qrow")
+    out = MD.renderer.render(tokens, MD.options, {})
+    # 任务清单
+    out = re.sub(r"<li>\[ \] ?", '<li class="task"><input type="checkbox" class="tk"> ', out)
+    out = re.sub(r"<li>\[x\] ?", '<li class="task"><input type="checkbox" class="tk" checked> ', out)
+    # 表格横向滚动
+    out = out.replace("<table>", '<div class="tw"><table>').replace("</table>", "</table></div>")
+    return out
+
+
+def extract_section(text, head_prefix):
+    lines = text.splitlines()
+    start = None
+    level = None
+    for i, ln in enumerate(lines):
+        if start is None and ln.startswith(head_prefix):
+            start = i
+            level = len(ln) - len(ln.lstrip("#"))
+            continue
+        if start is not None:
+            m = re.match(r"^(#+) ", ln)
+            if m and len(m.group(1)) <= level:
+                return "\n".join(lines[start:i]), lines[start]
+    if start is None:
+        raise SystemExit(f"速览小节找不到：{head_prefix}")
+    return "\n".join(lines[start:]), lines[start]
+
+
+def lawyer_items():
+    """90 文件 B1/B2 中“涉及”列 → 每章的待律师意见条目。"""
+    text = (KB / "90_open-questions.md").read_text(encoding="utf-8")
+    sec = re.search(r"## B\. 需要律师意见.*?(?=\n## B3)", text, re.S).group(0)
+    per = {}
+    for line in sec.splitlines():
+        c = cells(line)
+        if not c or not Q_ROW.match(c[0]):
+            continue
+        qid = Q_ROW.match(c[0]).group(1)
+        for k in re.findall(r"\d\d[abc]?", c[-1]):
+            per.setdefault(k, []).append((qid, plain(c[1])))
+    return per
+
+
+def meta_line(text, label):
+    m = re.search(r"^" + label + r"[:：]\s*(.+)$", text, re.M)
+    return m.group(1).strip() if m else ""
+
+
+EMO_RE = re.compile(r"⚠️|✅|🟡|❓|💡|⛔|⭐|✔|❌")
+
+# 年龄标尺：03 文件 §0 表格“分界线”列（按行序）→ 年龄区间（岁；含下限、不含上限）
+# 只决定横条的位置；文字全部取自 03 文件原表。表格行变了会报错，不会悄悄画错。
+AGE_ROWS = [
+    ("≤18 个月", 0, 1.5),
+    (">18 个月", 1.5, 3),
+    ("<3 岁", 0, 3),
+    ("3 岁 ~ <6 岁", 3, 6),
+    ("3 岁 ~ <8 岁", 3, 8),
+    (">36 个月", 3, 8),
+    ("<8 岁", 0, 8),
+    ("≤12 岁", 0, 13),
+    ("<14 岁", 0, 14),
+    ("≥14 岁", 14, 16),
+]
+AXIS_MAX = 16
+TICKS = [(0, "0"), (1.5, "18 个月"), (3, "3 岁"), (6, "6"), (8, "8"), (13, "13"), (14, "14"), (16, "")]
+
+
+def inline(s):
+    CTX.cur = "ruler"
+    return MD.renderInline(s)
+
+
+def ruler_html(text03):
+    body, _ = extract_section(text03, "## 0.")
+    rows = []
+    for line in body.splitlines():
+        c = cells(line)
+        if not c or len(c) < 4 or c[0] in ("分界线",) or set(c[0]) <= set("-: "):
+            continue
+        rows.append(c)
+    if len(rows) != len(AGE_ROWS):
+        raise SystemExit(f"03 §0 表格行数变了（{len(rows)}），请更新 AGE_ROWS")
+    pct = lambda v: f"{v / AXIS_MAX * 100:.3f}%"
+    out = ['<div class="ruler">',
+           '<div class="rl-row rl-axisrow"><div class="rl-lab rl-unit">分界线（法规）</div><div class="rl-axis">']
+    for v, lab in TICKS:
+        out.append(f'<span class="tk{" k" if v == 14 else ""}" style="left:{pct(v)}">{lab}</span>')
+    out.append('</div></div>')
+    for c, (head, lo, hi) in zip(rows, AGE_ROWS):
+        label = plain(c[0])
+        if not label.startswith(head):
+            raise SystemExit(f"03 §0 第 {AGE_ROWS.index((head, lo, hi)) + 1} 行不是“{head}”而是“{label}”，请更新 AGE_ROWS")
+        if lo / AXIS_MAX >= 0.5:
+            pos = f'text-align:right;padding-right:calc(100% - {pct(hi)})'
+        else:
+            pos = f'padding-left:{pct(lo)}'
+        grid = "".join(f'<i class="gl{" k" if v == 14 else ""}" style="left:{pct(v)}"></i>' for v, _ in TICKS[1:-1])
+        out.append(
+            f'<div class="rl-row" data-lo="{lo}" data-hi="{hi}">'
+            f'<div class="rl-lab"><b>{inline(c[0])}</b><small>{inline(c[1])}　{inline(c[3])}</small></div>'
+            f'<div class="rl-track">{grid}<i class="rl-sel"></i>'
+            f'<div class="rl-bar" style="left:{pct(lo)};width:{pct(hi - lo)}"></div></div>'
+            f'<span class="rl-txt" style="{pos}">{inline(c[2])}</span></div>')
+    out.append('</div>')
+    return "".join(out)
+
+
+def split_code(key, title):
+    if title.startswith(key + " "):
+        return key, title[len(key) + 1:]
+    return "", title
+
+
+def chips(key, text, part_src):
+    n = {k: 0 for k in ("✅", "🟡", "❓", "💡")}
+    for m in EMO_RE.findall(text):
+        if m in n:
+            n[m] += 1
+    out = []
+    asof = meta_line(text, "截至")
+    if asof:
+        out.append(f'<span class="chip">截至 {html.escape(asof[:40])}</span>')
+    if part_src:
+        out.append(f'<span class="chip">来源 {part_src} 条</span>')
+    names = {"✅": "已核原文", "🟡": "二手", "❓": "未查到", "💡": "推理 / 建议"}
+    cls = {"✅": "ok", "🟡": "y", "❓": "q", "💡": "idea"}
+    for k, v in n.items():
+        if v:
+            out.append(f'<span class="chip c-{cls[k]}" title="{names[k]}：本章出现 {v} 处">{k} {v}</span>')
+    return "".join(out), n
+
+
+def main():
+    texts = {}
+    order = []
+    part_of = {}
+    for part, items in PARTS:
+        for key, fn in items:
+            p = KB / fn
+            if not p.exists():
+                raise SystemExit(f"缺文件：{p}")
+            texts[key] = p.read_text(encoding="utf-8")
+            CTX.files[key] = fn
+            m = re.search(r"^# (.+)$", texts[key], re.M)
+            CTX.titles[key] = plain(m.group(1)) if m else fn
+            order.append(key)
+            part_of[key] = part
+    scan_registries(texts)
+    lawyer = lawyer_items()
+    src_count = {}
+    for sid, rec in CTX.src.items():
+        src_count[rec["file"]] = src_count.get(rec["file"], 0) + 1
+
+    nav = []      # (part, [(key, title, toc)])
+    sections = []  # (key, title, html)
+
+    # ---- 首页
+    status_text = texts["00"]
+    kb_date = meta_line(status_text, "更新")[:10]
+    scope = meta_line(status_text, "范围")
+    reader = meta_line(status_text, "读者")
+    rule3 = re.search(r"^3\. \*\*状态标注\*\*.*$", texts["readme"], re.M).group(0)
+    rule2 = re.search(r"^2\. \*\*来源等级\*\*\n((?:   - .*\n)+)", texts["readme"], re.M).group(0)
+    info_md = [
+        f"""## 这本手册怎么来的
+
+- 全部内容由 `us-toy-kb` 资料库的 Markdown 文件自动生成，没有另外改写。资料库更新后重新运行 `handbook/build_handbook.py` 即可。
+- 每章开头的“截至”日期是该章内容的核对日期。法规会变，引用前请看日期。
+- 来源编号（如 S-01、SD-04）可以点击，跳到所在章节末尾的来源表；鼠标停在编号上会显示来源标题。
+- 待查和待律师意见的编号（如 Q-18、L-02）可以点击，跳到附录“90 待查问题”。
+""",
+        f"""## 标记说明（资料库规则原文）
+
+{re.sub(r"^3\. ", "- ", rule3)}
+
+{re.sub(r"^2\. ", "- ", rule2)}""",
+        """## 怎么用
+
+- **评审一个产品**：从左侧“评审工作台 → 11”开始，按 5 步勾选。打分、勾选和结论会保存在本机浏览器里，最后在“评审记录”处打印或存 PDF。
+- **查某个问题**：用顶部搜索框，搜全部章节。
+- **区分事实和判断**：顶部“标出 💡”会把含 💡（推理 / 建议，非法规事实）的段落和表格行标黄；“标出 ❓”标出尚未查清的内容。
+- 范围外、不收录：`10_platform-rules.md`（平台规则，仅存档）、`12_handbook-outline.md`（手册结构草案）。
+""",
+    ]
+    CTX.files["home"] = "（首页）"
+    tot = {k: 0 for k in ("✅", "🟡", "❓", "💡")}
+    for k in order:
+        for m in EMO_RE.findall(texts[k]):
+            if m in tot:
+                tot[m] += 1
+    figs = [(str(len(order)), "章", "资料库文件"), (str(len(CTX.src)), "条", "登记来源"),
+            (str(tot["✅"]), "处", "✅ 已核对原文"), (str(tot["🟡"]), "处", "🟡 仅二手来源 / 未复核"),
+            (str(tot["❓"]), "处", "❓ 暂时查不到"), (str(tot["💡"]), "处", "💡 推理 / 建议")]
+    fig_html = "".join(
+        f'<div class="fig"><b>{a}<small>{u}</small></b><span>{html.escape(l)}</span></div>' for a, u, l in figs)
+    part_cards = []
+    for part, items in PARTS:
+        lis = "".join(
+            f'<a href="#{chap_id(k)}"><span class="code">{html.escape(split_code(k, CTX.titles[k])[0] or "·")}</span>'
+            f'<span>{html.escape(split_code(k, CTX.titles[k])[1])}</span></a>' for k, _ in items)
+        part_cards.append(f'<div class="pcard"><h3>{html.escape(part)}</h3>{lis}</div>')
+    disc = (f'本手册不构成法律意见。内容截至资料库日期 {html.escape(kb_date)}，法规会变，'
+            '一切以官方原文为准；💡 标记的内容和评审工作台的打分阈值属于编者个人判断，未经律师确认。')
+    home_html = (
+        f'<aside class="disc disc-top" role="note"><b>免责声明</b><div>{disc}</div></aside>'
+        '<div class="hero">'
+        '<div class="hero-t"><h1 id="home-h1">美国玩具·潮玩测试合规手册</h1>'
+        f'<p class="lede">{inline(scope)}</p>'
+        f'<p class="sub">读者：{inline(reader)}</p>'
+        f'<p class="sub">资料库版本 {kb_date}　本文件生成 {date.today().isoformat()}</p>'
+        '<div class="hero-go"><a class="btn" href="#c-11">开始评审一个产品</a><a class="btn ghost" href="#c-ov">一页速览</a></div></div>'
+        f'<div class="figs">{fig_html}<p class="figs-n">✅🟡❓💡 为资料库中标记出现的次数</p></div>'
+        '</div>'
+        '<section class="hsec"><h2 id="home-age">年龄分界线</h2>'
+        '<p class="from">摘自 <a class="fref" href="#c-03">03 各年龄段对应的强制要求矩阵</a> §0；横条为各条法规覆盖的年龄段，橙线为 14 岁</p>'
+        f'{ruler_html(texts["03"])}</section>'
+        f'<section class="hsec"><h2 id="home-parts">章节</h2><div class="pcards">{"".join(part_cards)}</div></section>'
+        '<section class="hsec info">' + "".join(
+            f'<div class="icard">{render_md(m, "home" + str(i), None)}</div>' for i, m in enumerate(info_md)) +
+        '</section>')
+    sections.append(("home", "首页", home_html))
+
+    # ---- 速览
+    ov_parts = []
+    for key, head in OVERVIEW:
+        body, hline = extract_section(texts[key], head)
+        ov_parts.append((key, body))
+    ov_toc = []
+    ov_body = ""
+    for k, body in ov_parts:
+        ov_body += (f'<p class="from">摘自 <a class="fref" href="#{chap_id(k)}">{html.escape(CTX.titles[k])}</a></p>')
+        ov_body += render_md(body, "ov" + k, ov_toc)
+    ov_html = ('<header class="chead"><div class="crumb">开始</div>'
+               '<div class="ctl"><h1 id="ov-h1">一页速览</h1></div>'
+               '<p class="cdesc">以下各节从资料库原样摘出，标题下注明出处；完整内容见对应章节。</p></header>'
+               f'<div class="md">{ov_body}</div>')
+    sections.append(("ov", "一页速览", ov_html))
+    nav.append(("开始", [("home", "首页", []), ("ov", "一页速览", [t for t in ov_toc if t[0] == 2])]))
+
+    # ---- 正文章节
+    for part, items in PARTS:
+        entries = []
+        for key, fn in items:
+            toc = []
+            body = render_md(texts[key], key, toc)
+            raw_n = len(EMO_RE.findall(texts[key]))
+            got_n = body.count('class="st st-')
+            if raw_n != got_n:
+                MISMATCH.append((key, raw_n, got_n))
+            # 取出 h1，放进章头
+            m = re.match(r'\s*<h1 id="([^"]+)">(.*?)</h1>\s*', body, re.S)
+            h1_id, h1_inner = (m.group(1), m.group(2)) if m else (f"{key}-h1", html.escape(CTX.titles[key]))
+            if m:
+                body = body[m.end():]
+            code, _ = split_code(key, CTX.titles[key])
+            if code and h1_inner.startswith(code + " "):
+                h1_inner = h1_inner[len(code) + 1:]
+            chip_html, _n = chips(key, texts[key], src_count.get(key, 0))
+            banner = ""
+            if key in lawyer:
+                lis = "".join(
+                    f'<li><a class="qref" href="#q-{q}">{q}</a> {html.escape(t[:120])}{"…" if len(t) > 120 else ""}</li>'
+                    for q, t in lawyer[key])
+                banner = (f'<aside class="lawyer"><b>本章涉及待律师意见的判断</b>'
+                          f'<span>摘自 90 文件 B 部分；B2 的 💡 判断在律师背书前不作为评审标准</span><ul>{lis}</ul></aside>')
+            head = (f'<header class="chead"><div class="crumb">{html.escape(part)}</div>'
+                    f'<div class="ctl">{f"<span class=code>{code}</span>" if code else ""}<h1 id="{h1_id}">{h1_inner}</h1></div>'
+                    f'<div class="cmeta">{chip_html}<span class="chip file"><code>us-toy-kb/{fn}</code></span></div></header>')
+            extra = ""
+            if key == "11":
+                steps = [(t, hid) for lvl, t, hid in toc if lvl == 2 and t.startswith("第")]
+                flow = "".join(
+                    f'<a class="fstep" href="#{hid}" data-step="{i + 1}"><b>{html.escape(t.split("：")[0])}</b>'
+                    f'<span>{html.escape(t.split("：", 1)[1] if "：" in t else "")}</span><em></em></a>'
+                    for i, (t, hid) in enumerate(steps))
+                head += f'<div class="flow">{flow}</div>'
+                extra = ('<div class="record"><h2 id="record">评审记录（打印 / 存 PDF）</h2>'
+                         '<p class="note">本节由手册工具生成，汇总你在本章和 18 文件 §4 中的勾选。'
+                         '勾选只保存在本机浏览器里，换电脑或清除浏览器数据会丢失；需要存档请打印或存 PDF。</p>'
+                         '<div id="recbox"></div></div>')
+                toc.append((2, "评审记录（打印 / 存 PDF）", "record"))
+            sections.append((key, CTX.titles[key], head + banner + f'<div class="md">{body}</div><!--/md-->' + extra))
+            entries.append((key, CTX.titles[key], toc))
+        nav.append((part, entries))
+
+    # ---- 上一章 / 下一章
+    seq = [k for k, _, _ in sections]
+    titles = {k: t for k, t, _ in sections}
+    final = []
+    for i, (k, t, b) in enumerate(sections):
+        pn = '<nav class="pn">'
+        if i > 0:
+            p = seq[i - 1]
+            pn += f'<a class="prev" href="#{chap_id(p)}"><small>上一章</small><b>{html.escape(titles[p])}</b></a>'
+        else:
+            pn += '<span></span>'
+        if i < len(seq) - 1:
+            q = seq[i + 1]
+            pn += f'<a class="next" href="#{chap_id(q)}"><small>下一章</small><b>{html.escape(titles[q])}</b></a>'
+        pn += '</nav>'
+        final.append((k, t, b + pn))
+
+    # ---- 组装
+    nav_html = []
+    for gi, (part, entries) in enumerate(nav, 1):
+        # 每个板块一个分组，颜色在 handbook.css 的 .g1–.g9
+        if gi > 1:
+            nav_html.append('</div>')
+        nav_html.append(f'<div class="ng g{gi}"><div class="np">{html.escape(part)}</div>')
+        for key, title, toc in entries:
+            code, rest = split_code(key, title)
+            sub = "".join(
+                f'<a class="nh nh{lvl}" href="#{hid}">{html.escape(t)}</a>' for lvl, t, hid in toc)
+            nav_html.append(
+                f'<div class="nc" data-key="{key}"><a class="nt" href="#{chap_id(key)}" title="双击收起 / 展开小标题">'
+                f'<span class="code">{html.escape(code)}</span><span class="tt">{html.escape(rest)}</span></a>'
+                f'<div class="nsub">{sub}</div></div>')
+    if nav:
+        nav_html.append('</div>')
+    sec_html = "\n".join(
+        f'<section class="chap" id="{chap_id(k)}" data-key="{k}" data-title="{html.escape(t, quote=True)}">{b}'
+        + ('' if k == 'home' else f'<aside class="disc disc-foot" role="note"><b>免责声明</b><div>{disc}</div></aside>')
+        + '</section>'
+        for k, t, b in final)
+
+    css = (HERE / "handbook.css").read_text(encoding="utf-8")
+    js = (HERE / "handbook.js").read_text(encoding="utf-8")
+    mark = ('<svg class="mark" viewBox="0 0 28 28" aria-hidden="true">'
+            '<rect x="3" y="6" width="22" height="3" rx="1.5" class="m1"/>'
+            '<rect x="3" y="12.5" width="15" height="3" rx="1.5" class="m1"/>'
+            '<rect x="3" y="19" width="9" height="3" rx="1.5" class="m1"/>'
+            '<rect x="20" y="3" width="2.4" height="22" rx="1.2" class="m2"/></svg>')
+    page = f"""<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>美国玩具·潮玩测试合规手册</title>
+<style>{css}</style></head>
+<body>
+<header class="top">
+  <button id="navbtn" class="ib" aria-label="目录"><span></span><span></span><span></span></button>
+  <a class="brand" href="#c-home">{mark}<span class="bt">美国玩具·潮玩测试合规手册</span><span class="ver">资料库 {html.escape(kb_date[:10])}</span></a>
+  <div class="search"><input id="q" type="search" placeholder="搜索全部章节" autocomplete="off"><kbd>/</kbd></div>
+  <div class="tools">
+    <label class="tg"><input type="checkbox" id="hl-idea"><span>标出 💡</span></label>
+    <label class="tg"><input type="checkbox" id="hl-q"><span>标出 ❓</span></label>
+    <button id="printbtn" class="ib txt" title="打印本章">打印本章</button>
+  </div>
+  <div id="prog"></div>
+</header>
+<nav id="nav">{''.join(nav_html)}</nav>
+<main id="main">
+<div id="results" hidden></div>
+{sec_html}
+</main>
+<button id="totop" aria-label="回到顶部" hidden>↑</button>
+<script>{js}</script>
+</body></html>"""
+    OUT.write_text(page, encoding="utf-8")
+
+    # ---- 自检报告
+    print(f"输出：{OUT}  ({OUT.stat().st_size/1024:.0f} KB)")
+    print(f"章节 {len(sections)}；来源登记 {len(CTX.src)}；待查登记 {len(CTX.q)}")
+    print("资料库标记计数：", json.dumps(tot, ensure_ascii=False))
+    print("各章 ✅🟡❓💡 等标记与原文数量不一致（多为代码块内不着色）：", MISMATCH or "无")
+    if CTX.src_dups:
+        print("来源编号重复登记（只链接到第一处）：", CTX.src_dups)
+    if CTX.unresolved:
+        print("未找到登记行的来源编号：", json.dumps(CTX.unresolved, ensure_ascii=False))
+    nojs = re.sub(r"<script>.*?</script>", "", page, flags=re.S)
+    ids = re.findall(r'\sid="([^"]+)"', nojs)
+    dup_ids = sorted({i for i in ids if ids.count(i) > 1})
+    hrefs = re.findall(r'href="#([^"]+)"', nojs)
+    broken = sorted({h for h in hrefs if h not in set(ids)})
+    print(f"内部链接 {len(hrefs)}，坏链接 {len(broken)}", broken[:30])
+    print("重复的 id：", dup_ids[:20] or "无")
+
+
+if __name__ == "__main__":
+    sys.stdout.reconfigure(encoding="utf-8")
+    main()
