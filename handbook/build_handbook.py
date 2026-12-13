@@ -22,11 +22,18 @@ OUT = HERE / "美国玩具潮玩测试合规手册.html"
 # ---------------------------------------------------------------- 章节编排
 # (key, 文件名)；key 用于锚点和“NN 文件”“NN §”引用
 PARTS = [
+    # 年龄定位放在最前：先定儿童产品还是 14+，后面要查什么才确定。
+    # 阅读顺序：定义 → 年龄判定 → 14+ 的风险和案例 → 标 14+ 后仍适用什么；导读页由脚本生成（见 AGE_GUIDE）
+    ("年龄定位", [("02", "02_childrens-product-definition.md"),
+              ("08", "08_chaowan-risk.md"),
+              ("09", "09_enforcement-cases.md"),
+              ("06", "06_general-use-products.md"),
+              ("03", "03_age-band-matrix.md")]),
     ("评审工作台", [("11", "11_supplier-review-checklist.md"),
+                ("26", "26_labeling-master-table.md"),
                 ("18", "18_lab-report-review.md")]),
-    ("潮玩风险与产品安全", [("08", "08_chaowan-risk.md"),
-                    ("09", "09_enforcement-cases.md"),
-                    ("17", "17_safety-design-test-parameters.md")]),
+    ("按产品类型", [("25", "25_product-type-cards.md"),
+                ("17", "17_safety-design-test-parameters.md")]),
     ("化学品与州法", [("05", "05_chemicals.md"),
                 ("19", "19_tsca-federal-chemicals.md"),
                 ("07", "07_state-laws.md"),
@@ -44,11 +51,8 @@ PARTS = [
                     ("13b", "13b_packaging-epr.md")]),
     ("召回", [("24", "24_recall-procedures.md")]),
     ("法规基础", [("01", "01_framework.md"),
-              ("02", "02_childrens-product-definition.md"),
-              ("03", "03_age-band-matrix.md"),
               ("04", "04_certification-testing.md"),
-              ("04b", "04b_testing-procedures-and-cpsc-guidance.md"),
-              ("06", "06_general-use-products.md")]),
+              ("04b", "04b_testing-procedures-and-cpsc-guidance.md")]),
     ("附录", [("91", "91_glossary.md"),
             ("92", "92_regulatory-tracking-sources.md"),
             ("sources", "sources.md"),
@@ -57,6 +61,19 @@ PARTS = [
             ("readme", "README.md")]),
 ]
 # 不收录：10（范围外，仅存档）、12（手册结构草案，内部用）
+
+AGE_FIRST = "02"  # 导读页插在这一章前面
+# 年龄定位导读：只放链接，不改写资料库内容。(步骤, 看什么, [(文件 key, 二级标题开头；None = 整章)])
+AGE_GUIDE = [
+    ("定义", "什么算“儿童产品”：12 岁线、标签不是决定因素、收藏品条款",
+     [("02", "1."), ("02", "2."), ("02", "4.")]),
+    ("年龄判定", "CPSC 怎么判断产品面向几岁：年龄判定指南和消费者认知",
+     [("04b", "5."), ("02", "3."), ("02", "8.")]),
+    ("14+ 的风险和案例", "行业为什么标 14+、这个做法的风险、CPSC 的执法案例",
+     [("08", "A."), ("08", "B."), ("08", "C."), ("09", None)]),
+    ("标 14+ 后仍适用", "定位为一般用途产品后仍要满足的规定，以及各年龄段对照",
+     [("06", "6."), ("03", None), ("08", "D.")]),
+]
 
 # 速览：从资料库原样摘出的小节（文件 key, 小节标题开头）
 OVERVIEW = [
@@ -80,7 +97,7 @@ TOKEN_RE = re.compile(
     r"(?P<url>https?://[^\s<>\"'，；。、（）【】「」]+[^\s<>\"'，；。、（）【】「」.,;:)])|"
     r"(?P<src>(?<![A-Za-z0-9-])" + SRC_PREFIX + r"-\d{1,3}(?![0-9A-Za-z]))"
     r"|(?P<q>(?<![A-Za-z0-9-])" + Q_PREFIX + r"-\d{1,3}(?![0-9A-Za-z]))"
-    r"|(?P<fref>(?<![\w.\-:/–~])(?:0\d|1\d|2[0-4]|9[0-2])[abc]?(?=\s?(?:文件|§)))"
+    r"|(?P<fref>(?<![\w.\-:/–~])(?:0\d|1\d|2[0-6]|9[0-2])[abc]?(?=\s?(?:文件|§)))"
     r"|(?P<emo>⚠️|✅|🟡|❓|💡|⛔|⭐|✔|❌)"
 )
 CODE_FILE_RE = re.compile(r"^(\d\d[abc]?)_[\w.\-]+\.md$|^(sources|README)\.md$")
@@ -400,6 +417,9 @@ def main():
 {re.sub(r"^2\. ", "- ", rule2)}""",
         """## 怎么用
 
+- **先定年龄**：左侧“年龄定位”板块按“定义 → 年龄判定 → 14+ 的风险和案例 → 标 14+ 后仍适用”的顺序排列，第一页是阅读顺序。
+- **按产品类型查**：“按产品类型 → 25”有毛绒、搪胶、盲盒、金属挂件、磁吸、发光发声、捏捏乐 7 张卡，每张链接到原文。
+- **核对标签和包装**：“评审工作台 → 26”把各章的标签、警示和声明收成一张总表，另有盲盒外盒一节。
 - **评审一个产品**：从左侧“评审工作台 → 11”开始，按 5 步勾选。打分、勾选和结论会保存在本机浏览器里，最后在“评审记录”处打印或存 PDF。
 - **查某个问题**：用顶部搜索框，搜全部章节。
 - **区分事实和判断**：顶部“标出 💡”会把含 💡（推理 / 建议，非法规事实）的段落和表格行标黄；“标出 ❓”标出尚未查清的内容。
@@ -432,7 +452,7 @@ def main():
         f'<p class="lede">{inline(scope)}</p>'
         f'<p class="sub">读者：{inline(reader)}</p>'
         f'<p class="sub">资料库版本 {kb_date}　本文件生成 {date.today().isoformat()}</p>'
-        '<div class="hero-go"><a class="btn" href="#c-11">开始评审一个产品</a><a class="btn ghost" href="#c-ov">一页速览</a></div></div>'
+        '<div class="hero-go"><a class="btn" href="#c-11">开始评审一个产品</a><a class="btn ghost" href="#c-age">先定年龄</a><a class="btn ghost" href="#c-25">按产品类型查</a><a class="btn ghost" href="#c-ov">一页速览</a></div></div>'
         f'<div class="figs">{fig_html}<p class="figs-n">✅🟡❓💡 为资料库中标记出现的次数</p></div>'
         '</div>'
         '<section class="hsec"><h2 id="home-age">年龄分界线</h2>'
@@ -507,6 +527,37 @@ def main():
             entries.append((key, CTX.titles[key], toc))
         nav.append((part, entries))
 
+    # ---- 年龄定位导读（放在“年龄定位”板块最前）
+    tocs = {k: toc for _, ents in nav for k, _, toc in ents}
+    steps_html = ""
+    for i, (step, what, refs) in enumerate(AGE_GUIDE, 1):
+        links = []
+        for k, prefix in refs:
+            if prefix is None:
+                links.append(f'<a class="fref" href="#{chap_id(k)}">{html.escape(CTX.titles[k])}</a>')
+                continue
+            hit = [(t, hid) for lvl, t, hid in tocs[k] if lvl == 2 and t.startswith(prefix)]
+            if not hit:
+                raise SystemExit(f"年龄定位导读：{k} 找不到以“{prefix}”开头的二级标题，请更新 AGE_GUIDE")
+            t, hid = hit[0]
+            # 链接文字取原文标题行（目录里的标题会去掉 💡 等标记，留下空括号）
+            m = re.search(r"^## " + re.escape(prefix) + r"(.*)$", texts[k], re.M)
+            label = prefix + re.sub(r"[*`]", "", m.group(1)) if m else t
+            label = re.sub(r"\s*[✅🟡]+\s*$", "", label)
+            links.append(f'<a class="fref" href="#{hid}">{html.escape(k)} §{html.escape(label.strip())}</a>')
+        steps_html += (f'<li><b>第 {i} 步：{html.escape(step)}</b><div class="guide-what">{html.escape(what)}</div>'
+                       f'<div class="guide-links">{"".join(links)}</div></li>')
+    age_html = ('<header class="chead"><div class="crumb">年龄定位</div>'
+                '<div class="ctl"><h1 id="age-h1">先定年龄：阅读顺序</h1></div>'
+                '<p class="cdesc">同一个产品按儿童产品（≤12 岁）还是 14+ 一般用途产品处理，后面要查的东西完全不同。'
+                '按下面四步读；各步链接到资料库原文的小节，本页不另写内容。</p></header>'
+                f'<div class="md"><ol class="guide">{steps_html}</ol></div>')
+    first_age = next(i for i, (k, _, _) in enumerate(sections) if k == AGE_FIRST)
+    sections.insert(first_age, ("age", "先定年龄：阅读顺序", age_html))
+    for part, ents in nav:
+        if part == "年龄定位":
+            ents.insert(0, ("age", "先定年龄：阅读顺序", []))
+
     # ---- 上一章 / 下一章
     seq = [k for k, _, _ in sections]
     titles = {k: t for k, t, _ in sections}
@@ -527,7 +578,7 @@ def main():
     # ---- 组装
     nav_html = []
     for gi, (part, entries) in enumerate(nav, 1):
-        # 每个板块一个分组，颜色在 handbook.css 的 .g1–.g9
+        # 每个板块一个分组，颜色在 handbook.css 的 .g1–.g10
         if gi > 1:
             nav_html.append('</div>')
         nav_html.append(f'<div class="ng g{gi}"><div class="np">{html.escape(part)}</div>')
