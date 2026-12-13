@@ -27,23 +27,23 @@
 
 | 文件 | 内容 | 状态 |
 |---|---|---|
-| `00_project-status.md` | **项目进度总表**：已完成 / 待定 / 没做 | 2026-12-09 |
-| `sources.md` | 主来源登记表（S-01…S-39） | ✅ |
+| `00_project-status.md` | **项目进度总表**：已完成 / 待定 / 没做 | 2026-12-13 |
+| `sources.md` | 主来源登记表（S-01…S-39；另有 F963、Toy Association 等未编号行） | ✅ |
 | `01_framework.md` | 法律框架：CPSA / FHSA / CPSIA / Reese's Law、主要 CFR 部分 | ✅ 初版 |
 | `02_childrens-product-definition.md` | “儿童产品”定义、四要素、**收藏品条款原文 + 2010 序言评论回应** | ✅ 原文已核 |
 | `03_age-band-matrix.md` | 各年龄段要求矩阵（18 月 / 36 月 / 3–6 / <8 / ≤12 / <14 / 14+），13 岁灰色带 | ✅ 初版 |
 | `04_certification-testing.md` | CPC / GCC 七要素、F963 版本表、1107 周期测试、追踪标签、小批量、**年龄判定指南 2020（收藏行为）**、eFiling 细节与 Disclaim、15(b) 报告、罚款上限、GCC 法规清单（2026-12-13 由原 04 和 04b 两个文件合并） | ✅（原 04b 部分为子研究，34 来源） |
 | `05_chemicals.md` | 联邦化学：基材铅 100 ppm、涂层铅 90 ppm、邻苯、F963 重金属、水珠丙烯酰胺 | ✅（子研究，23 来源） |
 | `06_general-use-products.md` | 标 14+ 后仍逃不掉的要求 + 总对照表 | ✅ |
-| `07_state-laws.md` | 州法：Prop 65、WA、VT、ME、OR、MN、NY 等 + 年龄口径汇总表 | ✅ / 🟡 部分（子研究，30 来源） |
-| `07b_state-laws-supplement.md` | 州法补充：RI、CO、CT、IL、MD、NM、WA Safer Products、NH、NJ + 汇总表 | ✅ / 🟡（子研究，SS- 前缀 29 来源；IL、NM 主研究已抽查原文） |
+| `07_state-laws.md` | 州法：Prop 65、WA、VT、ME、OR、MN、NY 等 + 年龄口径汇总表、单个物质查询记录 | ✅ / 🟡 部分（ST- 前缀 73 来源） |
+| `07b_state-laws-supplement.md` | 州法补充：RI、CO、CT、IL、MD、NM、WA Safer Products、NH、NJ + 汇总表 | ✅ / 🟡（子研究，SS- 前缀 40 来源；IL、NM、NJ 主研究已核原文） |
 | `07c_stuffed-toy-laws.md` | 州毛绒玩具法：俄亥俄（不分年龄）、宾夕法尼亚、马萨诸塞 | ✅（主研究，ST2- 前缀） |
 | `08_chaowan-risk.md` | ⭐ 潮玩 14+ 策略风险分析、自检打分表、策略选项 | ✅ 初版 |
 | `09_enforcement-cases.md` | 仿冒 Labubu 警告、Buckyballs、2025–2026 召回案例 | ✅ |
 | `10_platform-rules.md` | Amazon 等平台规则 | ⛔ 范围外，仅存档 |
 | `13_epr-overview.md` | **EPR 专章总览**：电池 + 包装生产者责任，谁是生产者、时间轴、向供应商收集的数据 | ✅ |
 | `13a_battery-epr.md` | 电池 EPR：WA、IL（已生效）、CT、CO、CA SB 1215（内置电池）等 | ✅（主研究，BT- 前缀） |
-| `13b_packaging-epr.md` | 包装 EPR：CA、CO、ME、OR、MN、MD、WA（全部 7 州）+ 汇总表 | ✅（子研究写各州正文，主研究补结论和汇总表，并抽查俄勒冈原文；PK- 前缀 44 来源） |
+| `13b_packaging-epr.md` | 包装 EPR：CA、CO、ME、OR、MN、MD、WA（全部 7 州）+ 汇总表 | ✅（子研究写各州正文，主研究补结论和汇总表，并抽查俄勒冈原文；PK- 前缀 49 来源） |
 | `14_country-of-origin-marking.md` | 原产国标识：19 U.S.C. 1304、19 CFR 134、CBP 玩具裁定、实质性改变、de minimis 暂停、FTC Made in USA | ✅（CO- 前缀 24 来源） |
 | `15_fcc-wireless.md` | FCC：分类、15.103 豁免、SDoC / Certification、进口规则、2025–2026 bad labs 与平台新规、决策表 | ✅（FC- 前缀 34 来源） |
 | `16_ip-counterfeit.md` | 知识产权与仿冒：CBP 边境执法、商标 / 版权 / 外观专利三条线、Ty v. Pop Mart 等案例、红黄绿筛查 | ✅（主研究，IP- 前缀 15 来源） |
@@ -56,11 +56,11 @@
 | `24_recall-procedures.md` | **召回程序**：第 15(b)、37、102 条三种报告，危害分级，Fast-Track，纠正措施计划与同意令，强制召回，召回通知必备内容，召回后禁售、监测、防回流、记录 | ✅（RC- 前缀；16 CFR 1115/1116/1117 + CPSA + CPSC 召回手册） |
 | `25_product-type-cards.md` | **按产品类型速查卡**：毛绒、搪胶 / PVC / 树脂、盲盒、金属挂件、磁吸、发光发声带电池、捏捏乐 7 张卡；只汇总各章内容并给出处，不登记新来源 | 2026-12-13 |
 | `26_labeling-master-table.md` | **标签与包装总表**：项目、适用条件、位置、文字 / 格式、依据；分联邦儿童产品、联邦不分年龄、州法三组，另有盲盒外盒一节；不登记新来源 | 2026-12-13 |
-| `27_state-law-by-obligation.md` | **州法按义务类型**：州 × 义务总表（化学品、PFAS、毛绒玩具法、包装有毒物质、电池 EPR、包装 EPR、环保声明），每格链接到 07、07b、07c、20、13、13a、13b、23 的原文小节；不新增事实和来源 |
-| `28_compliance-calendar.md` | **年度合规日历**：每年固定日期、2026-12 起的一次性节点、按事件计时的期限；每行指向原文小节，不新增事实和来源（2026-12-13） |
+| `27_state-law-by-obligation.md` | **州法按义务类型**：州 × 义务总表（化学品、PFAS、毛绒玩具法、包装有毒物质、电池 EPR、包装 EPR、环保声明），每格链接到 07、07b、07c、20、13、13a、13b、23 的原文小节；不新增事实和来源 | 2026-12-13 |
+| `28_compliance-calendar.md` | **年度合规日历**：每年固定日期、2026-12 起的一次性节点、按事件计时的期限；每行指向原文小节，不新增事实和来源 | 2026-12-13（部分日期待查） |
 | `18_lab-report-review.md` | **测试报告解读与审核**：4 个年龄字段、三份潮玩报告案例（SGS / Intertek）、本次报告的写法差异、审核清单、疑点记录 | ✅ 案例原文已读（TR- 前缀） |
 | `11_supplier-review-checklist.md` | ⭐ **供应商产品合规评审清单**（5 步：定年龄 → 选测试项 → 审文件 → 红旗 → 结论） | ✅ 初版 |
-| `12_handbook-outline.md` | HTML 手册结构草案 | 待确认 |
+| `12_handbook-outline.md` | HTML 手册结构草案（历史记录；实际编排以 `handbook/build_handbook.py` 的 `PARTS` 为准） | 已按方案生成，手册 2026-12-13 上线 |
 | `90_open-questions.md` | 待查清单 | 持续更新 |
 | `91_glossary.md` | **术语和缩写表**（辅助工具，不是法规；每条指向资料库中的出处） | 2026-12-09 |
 | `92_regulatory-tracking-sources.md` | **法规变化跟踪来源清单**：各机构公告和订阅渠道（逐个核实）、近期节点索引 | 2026-12-09 |
@@ -71,7 +71,7 @@
 ## 读者定位（2026-12-07 确认）
 美国品牌方采购办（质量 / 产品安全 / 法律合规），自用，场景是**评审供应商提交的产品是否合规**。品牌方 / 进口商是 CPC/GCC 的出证方，承担法律责任。
 
-## 下一步建议（地基 → 手册）
+## 下一步建议
 1. 人工抽查 ✅ 项（尤其 02、08、11 中引用的原文）
-2. 关闭高优先级待查项：州法一手原文（Q-25）、未覆盖的州（Q-26）、1303 年龄范围（Q-24）、律师意见（Q-18/Q-22）
-3. 确认 12 文件中的手册结构，再生成 HTML
+2. 请律师处理 90 文件 B 部分（Q-18、Q-22、L-01～L-12），专业方确认 P-01～P-05
+3. 剩余待查项见 `90_open-questions.md`（含 E5 / Q-60 官方链接待查）；HTML 手册已上线，资料库更新后重跑 `handbook/build_handbook.py`
