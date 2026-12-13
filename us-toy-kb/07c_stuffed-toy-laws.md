@@ -51,7 +51,7 @@
 - 注册有效期一年，须续期；**不承认其他州的注册号**。
 - 🟡 2024-06-28 州长签署 HB 1333，解除了毛绒玩具使用再生材料的禁令 [ST2-08]
 
-**法条原文 Stuffed Toy Manufacturing Act（Act of Jul. 25, 1961, P.L. 857, No. 372，含 2024 年 Act 30 修订）** ✅ [ST2-17]（用户下载，本地存档）
+**法条原文 Stuffed Toy Manufacturing Act（Act of Jul. 25, 1961, P.L. 857, No. 372，含 2024 年 Act 30 修订）** ✅ [ST2-17]（原件未公开存档，以官方来源为准）
 - §1：“The provisions herein set forth shall be construed to cover and apply to the manufacture, sale and distribution of all stuffed toys and filled playthings of all types which are intended for sale, gift or use in the Commonwealth.”
 - §2：“The term "stuffed toy" shall mean any article intended for use by infants or children as a plaything which is filled with or contains any fiber, chemical or other stuffing.”（1978 年修订）
 - §5：所有材料须为新料或再生料，不得含危险或有害化学品；“Stuffed toys shall also be subjected to a flammability test and any stuffed toy determined by the department to be highly inflammable and dangerous shall not be approved.”
@@ -78,7 +78,7 @@
   - “''Stuffed toy'', any article intended for use by infants or children as a toy and which is filled with or contains any cotton, wool or kapok fibers, garnetted clippings, hair, feathers or down or any other material or chemicals.”
   - “''Filling material'', cotton, wool, kapok, feathers, down, hair, sisal, jute, glass fiber, rubber, silk, rayon, or any other material or any combination thereof, loose, carded, felted or in batting form, pads or in any other prefabricated form, concealed or not concealed, to be used or which can be used in articles of bedding, upholstered furniture or in stuffed toys.”
   - 本条未出现 foam、gel
-- ✅ **105 CMR 620.001 的 Filling Material**（本地存档全文）[ST2-19]：定义与法条相同，并写明 “Filling Material includes the following classifications, which are provided by the International Association of Bedding and Furniture Law Officials (IABFLO)”，共 10 类，其中第 (4) 类为 **Foam**，(8) 为 Rubber；未出现 gel
+- ✅ **105 CMR 620.001 的 Filling Material**（全文；原件未公开存档，以官方来源为准）[ST2-19]：定义与法条相同，并写明 “Filling Material includes the following classifications, which are provided by the International Association of Bedding and Furniture Law Officials (IABFLO)”，共 10 类，其中第 (4) 类为 **Foam**，(8) 为 Rubber；未出现 gel
 
 ### 1A. 俄亥俄实施规则 OAC Chapter 4101:6-1（2026-12-09 读原文）✅ [ST2-12]
 
@@ -138,7 +138,7 @@
 | ST2-04 | A | ORC 3713.06 Biannual report by importer or manufacturer | https://codes.ohio.gov/ohio-revised-code/section-3713.06 |
 | ST2-05 | A | ORC 3713.04 Superintendent powers and duties | https://codes.ohio.gov/ohio-revised-code/section-3713.04 |
 | ST2-06 | A | ORC 3713.99 Penalties | https://codes.ohio.gov/ohio-revised-code/section-3713.99 |
-| ST2-07 | B | The Toy Association, 2025 State Legislative Review（本地存档：`美国潮玩合规手册/state-leg-review.pdf`） | https://www.toyassociation.org/common/Uploaded%20files/toyassociation/advocacy/state-leg-review.pdf |
+| ST2-07 | B | The Toy Association, 2025 State Legislative Review（原件未公开存档，以官方来源为准） | https://www.toyassociation.org/common/Uploaded%20files/toyassociation/advocacy/state-leg-review.pdf |
 | ST2-08 | B | SGS SafeGuardS 112/24: Pennsylvania updates Stuffed Toy Manufacturing Act（检索摘要） | https://www.sgs.com/en/news/2024/07/safeguards-11224-pennsylvania-updates-stuffed-toy-manufacturing-act-to-permit-use-of-recycled-materials |
 | ST2-09 | A | PA Department of Labor & Industry: Stuffed Toys（含 FAQ） | https://www.pa.gov/agencies/dli/programs-services/labor-management-relations/bureau-of-occupational-and-industrial-safety/stuffed-toys |
 | ST2-10 | A | 105 CMR 620.001 Definitions（LII 镜像） | https://www.law.cornell.edu/regulations/massachusetts/105-CMR-620-001 |
@@ -147,7 +147,7 @@
 | ST2-13 | A | Texas DSHS: FAQs – Hazardous Consumer Products Registration，2026-12-09 读 | https://www.dshs.texas.gov/faqs-hazardous-consumer-products-registration |
 | ST2-15 | A | Ohio Adm. Code 4101:6-1-15 Foam and rubber fillers（2026-12-10 读） | https://codes.ohio.gov/ohio-administrative-code/rule-4101:6-1-15 |
 | ST2-16 | A | Ohio Adm. Code 4101:6-1-17 Miscellaneous fillers（2026-12-10 读） | https://codes.ohio.gov/ohio-administrative-code/rule-4101:6-1-17 |
-| ST2-17 | A | Pennsylvania Stuffed Toy Manufacturing Act, Act of Jul. 25, 1961, P.L. 857, No. 372（州议会官网 PDF，4 页，含 2024 年 P.L.417, No.30 修订）——**本地存档** `美国潮玩合规手册/捏捏乐/0372.pdf` | https://www.legis.state.pa.us/WU01/LI/LI/US/PDF/1961/0/0372..PDF（用户下载） |
+| ST2-17 | A | Pennsylvania Stuffed Toy Manufacturing Act, Act of Jul. 25, 1961, P.L. 857, No. 372（州议会官网 PDF，4 页，含 2024 年 P.L.417, No.30 修订）——原件未公开存档，以官方来源为准 | https://www.legis.state.pa.us/WU01/LI/LI/US/PDF/1961/0/0372..PDF（用户下载） |
 | ST2-18 | A | M.G.L. c.94 §270 Definitions applicable to Secs. 270 to 277（马萨诸塞州议会官网，2026-12-10 读；页面无修订日期） | https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXV/Chapter94/Section270 |
-| ST2-19 | A | 105 CMR 620.000 Bedding, Upholstered Furniture and Related Products（5 页全文）——**本地存档** `美国潮玩合规手册/捏捏乐/105cmr620.pdf` | 用户下载 |
-| ST2-14 | A | 34 Pa. Code Chapter 47 Subchapter H Stuffed Toys（§§ 47.311–47.322，Pennsylvania Code & Bulletin 官网），2026-12-10 读；用户另下载打印件 **本地存档** `美国潮玩合规手册/捏捏乐/stuffedtoy.pdf` | https://www.pacodeandbulletin.gov/Display/pacode?file=/secure/pacode/data/034/chapter47/subchapHtoc.html |
+| ST2-19 | A | 105 CMR 620.000 Bedding, Upholstered Furniture and Related Products（5 页全文）——原件未公开存档，以官方来源为准 | https://www.mass.gov/regulations/105-CMR-62000-bedding-upholstered-furniture-and-related-products（官方链接 2026-12-13 补登） |
+| ST2-14 | A | 34 Pa. Code Chapter 47 Subchapter H Stuffed Toys（§§ 47.311–47.322，Pennsylvania Code & Bulletin 官网），2026-12-10 读；另有官网打印件，原件未公开存档，以官方来源为准 | https://www.pacodeandbulletin.gov/Display/pacode?file=/secure/pacode/data/034/chapter47/subchapHtoc.html |

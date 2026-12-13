@@ -90,7 +90,7 @@
 
 ## 案例 7 CPSC 违规通知书（NOV）数据中的潮玩相关条目 ✅ [S-39]
 
-**数据来源**：CPSC Violations 页面写明，Office of Compliance 认定公司违反强制标准时发出 Notice of Violation（NOV），该页列出 “violative sampled products for which the Office of Compliance sent NOVs to importers and manufacturers”。下载 Excel 版（页面标 “Updated December 1, 2026”，文件名 CPSC-NOV-DATA-2026-11-25 v2.xlsx；本地存档 `美国潮玩合规手册/CPSC/CPSC-NOV-DATA-2026-11-25_v2.xlsx`），主表 “NOV Data” 共 42,197 行，最早约 2009 年。2026-12-09 按产品名检索 labubu、pop mart / popmart、blind box、collectible、vinyl figure、art toy、plush keychain / pendant。
+**数据来源**：CPSC Violations 页面写明，Office of Compliance 认定公司违反强制标准时发出 Notice of Violation（NOV），该页列出 “violative sampled products for which the Office of Compliance sent NOVs to importers and manufacturers”。下载 Excel 版（页面标 “Updated December 1, 2026”，文件名 CPSC-NOV-DATA-2026-11-25 v2.xlsx；原件未公开存档，以官方来源为准〔S-39〕），主表 “NOV Data” 共 42,197 行，最早约 2009 年。2026-12-09 按产品名检索 labubu、pop mart / popmart、blind box、collectible、vinyl figure、art toy、plush keychain / pendant。
 
 **说明**：
 - 下表只照录数据表字段（日期、产品名、违规类别、引用条款、要求的措施、原产国）。企业名称不录入本库。
@@ -133,11 +133,12 @@
 
 ### 8.1 NOV 数据统计 [S-39]
 
-**检索方法**（2026-12-10，本地存档 `CPSC-NOV-DATA-2026-11-25_v2.xlsx`）：
+**检索方法**（2026-12-10；数据版本：CPSC Violations 页面 Excel 版 CPSC-NOV-DATA-2026-11-25 v2，页面标 “Updated December 1, 2026”，主表 “NOV Data” 42,197 行；原件未公开存档，以官方来源为准〔S-39〕）：
 - 捏捏乐：产品名含 squish、squeez、stress ball 或 mochi，且不含 slime、magnet
 - slime：产品名含 slime，且不含 magnet
 - 按产品名关键词归类，**数字为近似值**：可能混入非捏捏乐产品（如名称含 squeeze 的其他玩具），也会漏掉名称里没有这些词的捏捏乐
 - 与案例 7 相同，只统计数据表字段，不录企业名称；数据表**没有写明**适用年龄，本库不作推断
+- 复核：到 https://www.cpsc.gov/Recalls/violations 下载当前 Excel 版，在主表 “NOV Data” 的产品名列按上面的关键词筛选，再按 NOV 日期年份、VIO 1 DESC、ACTION REQUESTED、原产国列分组计数。CPSC 会定期替换该文件，新版会增加 2026-11-25 以后的记录，数字可能与下表不同
 
 **总数**
 

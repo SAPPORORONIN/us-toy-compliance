@@ -187,8 +187,8 @@
 |---|---|---|---|---|
 | EC-01 | A | 16 CFR Part 260 Guides for the Use of Environmental Marketing Claims（260.1–260.4、.6–.10、.12、.13），LII 转载 eCFR | https://www.law.cornell.edu/cfr/text/16/part-260 | 2026-12-09 |
 | EC-02 | A | CalRecycle: SB 343 Accurate Recycling Labels（含 2026-07-14 初步禁令说明） | https://calrecycle.ca.gov/wcs/recyclinglabels/ | 2026-12-09 |
-| EC-03 | A | CalRecycle: SB 343 Frequently Asked Questions（2025-08-13，5 页）——**本地存档** `美国潮玩合规手册/加州/CalRecycle_SB343_FAQ_2025-08-13.pdf` | https://www2.calrecycle.ca.gov/Docs/Web/131148 | 2026-12-09 |
+| EC-03 | A | CalRecycle: SB 343 Frequently Asked Questions（2025-08-13，5 页）——原件未公开存档，以官方来源为准 | https://www2.calrecycle.ca.gov/Docs/Web/131148 | 2026-12-09 |
 | EC-04 | A | Minn. Stat. 325E.046（2026 Minnesota Statutes） | https://www.revisor.mn.gov/statutes/cite/325E.046 | 2026-12-09 |
-| EC-06 | A | Order Granting Motion for Preliminary Injunction, California League of Food Producers v. Bonta, S.D. Cal. No. 3:26-cv-01675-WQH, ECF No. 24（2026-07-14，67 页）——**本地存档** `美国潮玩合规手册/加州/2026-07-14-Order-Granting-Motion-for-PI-CLFP-v.-Bonta.pdf` | 用户下载 | 2026-12-09 |
-| EC-07 | A | California SB 343（2021–2022，Chapter 507）Environmental advertising: recycling symbol: recyclability: products and packaging（leginfo 打印件 7 页，扫描件；2021 通过时文本）——**本地存档** `美国潮玩合规手册/加州/Senate Bill No. 343.pdf` | 用户下载 | 2026-12-09 |
+| EC-06 | A | Order Granting Motion for Preliminary Injunction, California League of Food Producers v. Bonta, S.D. Cal. No. 3:26-cv-01675-WQH, ECF No. 24（2026-07-14，67 页）——原件未公开存档，以官方来源为准 | 待查（法院官方链接未找到，见 Q-60；2026-12-13） | 2026-12-09 |
+| EC-07 | A | California SB 343（2021–2022，Chapter 507）Environmental advertising: recycling symbol: recyclability: products and packaging（leginfo 打印件 7 页，扫描件；2021 通过时文本）——原件未公开存档，以官方来源为准 | https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202120220SB343（官方链接 2026-12-13 补登） | 2026-12-09 |
 | EC-05 | A | Federal Register API：FTC 名下含 “Green Guides” 的文件（按日期倒序） | https://www.federalregister.gov/documents/2023/03/07/2023-04589/public-workshop-examining-guides-for-the-use-of-environmental-marketing-claims | 2026-12-09 |

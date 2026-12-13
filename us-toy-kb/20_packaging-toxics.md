@@ -132,7 +132,7 @@
 | TP-03 | A- | TPCH Package Definition | https://toxicsinpackaging.org/model-legislation/package-definition/ | 2026-12-08 |
 | TP-04 | A | RCW 70A.222 全章（70A.222.005–.070） | https://app.leg.wa.gov/RCW/default.aspx?cite=70A.222&full=true | 2026-12-08 |
 | TP-05 | A | Minn. Stat. 115A.965（2026 Minnesota Statutes） | https://www.revisor.mn.gov/statutes/cite/115A.965 | 2026-12-08 |
-| TP-06 | A | California AB 455（2003，Chapter 679）Toxics in Packaging Prevention Act，chaptered 文本 9 页——**本地存档** `美国潮玩合规手册/加州/ab_455_bill_20031009_chaptered.pdf` | 用户下载 | 2026-12-09 |
+| TP-06 | A | California AB 455（2003，Chapter 679）Toxics in Packaging Prevention Act，chaptered 文本 9 页——原件未公开存档，以官方来源为准 | https://www.leginfo.ca.gov/pub/03-04/bill/asm/ab_0451-0500/ab_455_bill_20031009_chaptered.pdf（官方链接 2026-12-13 补登并核对） | 2026-12-09 |
 | TP-07 | A- | Cal. H&SC §§25214.11–25214.26 现行文本（california.public.law 法典转载，各节注明 leginfo 更新年份；25214.25 页面 404） | https://california.public.law/codes/ca_health_and_safety_code_section_25214.13 （其余同格式） | 2026-12-09 |
 | — | A | N.Y. ECL §37-0209（仅该节读到；纽约参议院网站其余各节当日出现人机验证） | https://www.nysenate.gov/legislation/laws/ENV/37-0209 | 2026-12-08 |
 

@@ -248,7 +248,7 @@
 
 ## 新泽西 New Jersey — Protecting Against Forever Chemicals Act（P.L. 2025, c.202）+ 服装 / 尿布修订（P.L. 2026, c.76）✅
 
-> 2026-12-09 读用户提供的原文（本地存档 `美国潮玩合规手册/新泽西/`）：P.L. 2025, c.202 法律文本 8 页〔SS-37〕；P.L. 2026, c.76（S.B.1281 委员会替代案第二次重印本）法律文本 4 页〔SS-38〕；S.B.1281 立法财政评估 3 页〔SS-39〕。原先依 SGS 汇总〔SS-29〕记录的内容，经原文核对一致。
+> 2026-12-09 读法律原文（原件未公开存档，以官方来源为准）：P.L. 2025, c.202 法律文本 8 页〔SS-37〕；P.L. 2026, c.76（S.B.1281 委员会替代案第二次重印本）法律文本 4 页〔SS-38〕；S.B.1281 立法财政评估 3 页〔SS-39〕。原先依 SGS 汇总〔SS-29〕记录的内容，经原文核对一致。
 
 **P.L. 2025, c.202**（2026-01-12 签署；第 17 条 “This act shall take effect immediately”）〔SS-37〕
 - **禁售范围**（C.56:3-56 至 56:3-58，均为 “Beginning two years after the effective date of this act”，即 **2028-01-12 起**）：含有意添加 PFAS 的化妆品、地毯或织物处理剂、食品包装（以纸、纸板或植物纤维为主的非耐用包装）。技术上不可避免的微量 PFAS 不构成违法。化妆品一条另排除 PFAS 只存在于电子元件或内部部件中的产品。
@@ -398,14 +398,14 @@ Safer States “Adopted + Children's Products” 列表中，下列州的法律�
 | SS-27 | A | WA Ecology, WAC 173-337 Cycle 1.5 amendatory rule text for filing（RDS-6288.3） | https://ecology.wa.gov/getattachment/7bc8d9a4-cbba-4305-93c8-e0d671b38e72/337_C1-5_c_RDS-6288-3ForFiling.pdf | 2026-12-07 |
 | SS-28 | A | N.H. RSA 149-M:64 | https://gc.nh.gov/rsa/html/X/149-M/149-M-64.htm | 2026-12-07 |
 | SS-29 | B | SGS SafeGuardS 013/26, New Jersey, USA, Regulates PFAS in Specified Products（2026-02-03） | https://www.sgs.com/en/news/2026/02/safeguards-01326-new-jersey-usa-regulates-pfas-in-specified-products | 2026-12-07 |
-| SS-30 | A | NMED, Manufacturer Frequently Asked Questions (FAQs) Associated with the PFAS Protection Act and 20.13.2 NMAC（Version 1.0，2026-07，20 页）——**本地存档** `美国潮玩合规手册/新墨西哥/Compiled_Formatted_Manufacturer FAQs_508.pdf` | env.nm.gov/pfas/manufacturers/（用户下载） | 2026-12-08 |
-| SS-31 | A | NMED, Labeling Guidance for Consumer Products With Intentionally Added PFAS in New Mexico（2026-07，13 页）——**本地存档** `美国潮玩合规手册/新墨西哥/PFAS Label Use Guidelines_508.pdf` | env.nm.gov/pfas/manufacturers/（用户下载） | 2026-12-08 |
+| SS-30 | A | NMED, Manufacturer Frequently Asked Questions (FAQs) Associated with the PFAS Protection Act and 20.13.2 NMAC（Version 1.0，2026-07，20 页）——原件未公开存档，以官方来源为准 | https://www.env.nm.gov/pfas/manufacturers/ | 2026-12-08 |
+| SS-31 | A | NMED, Labeling Guidance for Consumer Products With Intentionally Added PFAS in New Mexico（2026-07，13 页）——原件未公开存档，以官方来源为准 | https://www.env.nm.gov/pfas/manufacturers/ | 2026-12-08 |
 | SS-32 | A | RIDEM: PFAS in Consumer Products（含 FAQ） | https://dem.ri.gov/pfas-products | 2026-12-09 |
 | SS-33 | A | Rhode Island 2026 -- H 7734（法案文本，通过与否未核） | https://webserver.rilegislature.gov/BillText26/HouseText26/H7734.htm | 2026-12-09 |
 | SS-34 | A | CT DEEP: PFAS in Products 页；“Helpful Info_PFAS in Products” PDF（2 页） | https://portal.ct.gov/deep/p2/pfas-in-products | 2026-12-09 |
 | SS-35 | A | CDPHE: Guidance for PFAS in consumer products | https://cdphe.colorado.gov/pfas/health/consumer-products | 2026-12-09 |
 | SS-36 | A | WSR 25-24-007（WAC 173-337 修订，Ecology Order 23-07） | https://lawfilesext.leg.wa.gov/law/wsr/2025/24/25-24-007.htm | 2026-12-09 |
-| SS-37 | A | New Jersey P.L. 2025, Chapter 202（Protecting Against Forever Chemicals Act，8 页，2026-01-12 批准）——**本地存档** `美国潮玩合规手册/新泽西/202_.pdf` | 用户下载 | 2026-12-09 |
-| SS-38 | A | New Jersey P.L. 2026, Chapter 76（SCS for S1281 第二次重印本，4 页，2026-08-27 批准）——**本地存档** `美国潮玩合规手册/新泽西/76_.pdf` | 用户下载 | 2026-12-09 |
-| SS-39 | A | NJ OLS Legislative Fiscal Estimate, [Second Reprint] SCS for S1281（2026-07-02，3 页）——**本地存档** `美国潮玩合规手册/新泽西/1281_E2.pdf` | 用户下载 | 2026-12-09 |
-| SS-40 | A | 20.13.2 NMAC（New Mexico Register Vol. XXXVII, Issue 9, 2026-05-05，13 页）——**本地存档** `美国潮玩合规手册/新墨西哥/20.13.2new.pdf` | 用户下载 | 2026-12-09 |
+| SS-37 | A | New Jersey P.L. 2025, Chapter 202（Protecting Against Forever Chemicals Act，8 页，2026-01-12 批准）——原件未公开存档，以官方来源为准 | https://pub.njleg.gov/Bills/2024/PL25/202_.HTM（官方链接 2026-12-13 补登） | 2026-12-09 |
+| SS-38 | A | New Jersey P.L. 2026, Chapter 76（SCS for S1281 第二次重印本，4 页，2026-08-27 批准）——原件未公开存档，以官方来源为准 | https://pub.njleg.gov/Bills/2026/S1500/1281_R2.HTM（第二次重印本文本；P.L.2026 c.76 章法律页直链待查，见 Q-60；2026-12-13 补登） | 2026-12-09 |
+| SS-39 | A | NJ OLS Legislative Fiscal Estimate, [Second Reprint] SCS for S1281（2026-07-02，3 页）——原件未公开存档，以官方来源为准 | 待查（新泽西立法机构官网上的财政评估直链未找到，见 Q-60；2026-12-13） | 2026-12-09 |
+| SS-40 | A | 20.13.2 NMAC（New Mexico Register Vol. XXXVII, Issue 9, 2026-05-05，13 页）——原件未公开存档，以官方来源为准 | 待查（New Mexico Register 官方链接未找到，见 Q-60；2026-12-13） | 2026-12-09 |
