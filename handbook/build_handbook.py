@@ -9,6 +9,7 @@ import html
 import json
 import re
 import sys
+from urllib.parse import unquote
 from datetime import date
 from pathlib import Path
 
@@ -34,21 +35,23 @@ PARTS = [
                 ("18", "18_lab-report-review.md")]),
     ("按产品类型", [("25", "25_product-type-cards.md"),
                 ("17", "17_safety-design-test-parameters.md")]),
-    ("化学品与州法", [("05", "05_chemicals.md"),
-                ("19", "19_tsca-federal-chemicals.md"),
-                ("07", "07_state-laws.md"),
-                ("07b", "07b_state-laws-supplement.md"),
-                ("07c", "07c_stuffed-toy-laws.md"),
-                ("20", "20_packaging-toxics.md")]),
-    ("标识、声明与进口", [("14", "14_country-of-origin-marking.md"),
-                  ("23", "23_environmental-claims-recycling-labels.md"),
-                  ("15", "15_fcc-wireless.md"),
-                  ("21", "21_lithium-battery-transport.md"),
-                  ("22", "22_uflpa-forced-labor.md"),
-                  ("16", "16_ip-counterfeit.md")]),
-    ("生产者责任（EPR）", [("13", "13_epr-overview.md"),
-                    ("13a", "13a_battery-epr.md"),
-                    ("13b", "13b_packaging-epr.md")]),
+    ("联邦化学品", [("05", "05_chemicals.md"),
+               ("19", "19_tsca-federal-chemicals.md")]),
+    # 州法按义务类型排：总表 → 化学品和 PFAS → 毛绒玩具法 → 包装有毒物质 → 电池 / 包装 EPR → 环保声明
+    ("州法", [("27", "27_state-law-by-obligation.md"),
+            ("07", "07_state-laws.md"),
+            ("07b", "07b_state-laws-supplement.md"),
+            ("07c", "07c_stuffed-toy-laws.md"),
+            ("20", "20_packaging-toxics.md"),
+            ("13", "13_epr-overview.md"),
+            ("13a", "13a_battery-epr.md"),
+            ("13b", "13b_packaging-epr.md"),
+            ("23", "23_environmental-claims-recycling-labels.md")]),
+    ("标识与进口", [("14", "14_country-of-origin-marking.md"),
+               ("15", "15_fcc-wireless.md"),
+               ("21", "21_lithium-battery-transport.md"),
+               ("22", "22_uflpa-forced-labor.md"),
+               ("16", "16_ip-counterfeit.md")]),
     ("召回", [("24", "24_recall-procedures.md")]),
     ("法规基础", [("01", "01_framework.md"),
               ("04", "04_certification-testing.md"),
@@ -97,7 +100,7 @@ TOKEN_RE = re.compile(
     r"(?P<url>https?://[^\s<>\"'，；。、（）【】「」]+[^\s<>\"'，；。、（）【】「」.,;:)])|"
     r"(?P<src>(?<![A-Za-z0-9-])" + SRC_PREFIX + r"-\d{1,3}(?![0-9A-Za-z]))"
     r"|(?P<q>(?<![A-Za-z0-9-])" + Q_PREFIX + r"-\d{1,3}(?![0-9A-Za-z]))"
-    r"|(?P<fref>(?<![\w.\-:/–~])(?:0\d|1\d|2[0-6]|9[0-2])[abc]?(?=\s?(?:文件|§)))"
+    r"|(?P<fref>(?<![\w.\-:/–~])(?:0\d|1\d|2[0-7]|9[0-2])[abc]?(?=\s?(?:文件|§)))"
     r"|(?P<emo>⚠️|✅|🟡|❓|💡|⛔|⭐|✔|❌)"
 )
 CODE_FILE_RE = re.compile(r"^(\d\d[abc]?)_[\w.\-]+\.md$|^(sources|README)\.md$")
@@ -117,6 +120,9 @@ class Ctx:
         self.unresolved = {}  # token -> count
         self.counts = {k: 0 for k in STATUS.values()}
         self.cur = None      # 当前渲染章节 key
+        self.nolink = False  # 正在渲染链接文字：不再套链接
+        self.heads = {}      # key -> [(id, 级别, 标题纯文本)]
+        self.sec_used = []   # (目标, 解析到的标题)
 
 
 CTX = Ctx()
@@ -161,6 +167,8 @@ def plain(s):
 def link_token(m):
     g = m.lastgroup
     t = m.group(0)
+    if CTX.nolink and g in ("url", "src", "q", "fref"):
+        return t
     if g == "src":
         rec = CTX.src.get(t)
         if not rec:
@@ -189,7 +197,10 @@ def link_token(m):
 
 
 def render_text(self, tokens, idx, options, env):
-    return TOKEN_RE.sub(link_token, escapeHtml(tokens[idx].content))
+    CTX.nolink = bool(tokens[idx].meta.get("nolink"))
+    out = TOKEN_RE.sub(link_token, escapeHtml(tokens[idx].content))
+    CTX.nolink = False
+    return out
 
 
 def render_code_inline(self, tokens, idx, options, env):
@@ -208,12 +219,53 @@ MD.add_render_rule("text", render_text)
 MD.add_render_rule("code_inline", render_code_inline)
 
 
+def index_headings(key, text):
+    """预先登记每章的标题和 id（与 render_md 的编号规则一致），供“#sec:”小节链接解析。"""
+    tokens = MD.parse(text)
+    out = []
+    for i, tok in enumerate(tokens):
+        if tok.type == "heading_open":
+            out.append((f"{key}-h{len(out) + 1}", int(tok.tag[1]), plain(tokens[i + 1].content).strip()))
+    CTX.heads[key] = out
+
+
+def resolve_sec(target):
+    """#sec:KEY/标题开头[::下级标题开头] → 标题 id。先按“开头是”匹配，再按“包含”匹配；找不到就报错。"""
+    key, _, path = target.partition("/")
+    heads = CTX.heads.get(key)
+    if heads is None:
+        raise SystemExit(f"小节链接：没有这一章 {key}（{target}）")
+    start, hit = 0, None
+    for needle in path.split("::"):
+        found = next((j for j in range(start, len(heads)) if heads[j][2].startswith(needle)), None)
+        if found is None:
+            found = next((j for j in range(start, len(heads)) if needle in heads[j][2]), None)
+        if found is None:
+            raise SystemExit(f"小节链接找不到标题：{target}")
+        start, hit = found + 1, heads[found]
+    CTX.sec_used.append((target, hit[2]))
+    return hit[0]
+
+
 def render_md(text, key, toc):
     """渲染一个 md；给标题、来源行、待查行加锚点；收集 h2/h3 目录。"""
     CTX.cur = key
     tokens = MD.parse(text)
     n = 0
     for i, tok in enumerate(tokens):
+        if tok.type == "inline" and tok.children:
+            depth = 0
+            for ch in tok.children:
+                if ch.type == "link_open":
+                    depth += 1
+                    href = unquote(ch.attrGet("href") or "")
+                    if href.startswith("#sec:"):
+                        ch.attrSet("href", "#" + resolve_sec(href[5:]))
+                        ch.attrSet("class", "fref")
+                elif ch.type == "link_close":
+                    depth -= 1
+                elif depth and ch.type == "text":
+                    ch.meta["nolink"] = True
         if tok.type == "heading_open":
             n += 1
             hid = f"{key}-h{n}"
@@ -387,6 +439,8 @@ def main():
             order.append(key)
             part_of[key] = part
     scan_registries(texts)
+    for k in order:
+        index_headings(k, texts[k])
     lawyer = lawyer_items()
     src_count = {}
     for sid, rec in CTX.src.items():
@@ -648,6 +702,7 @@ def main():
     broken = sorted({h for h in hrefs if h not in set(ids)})
     print(f"内部链接 {len(hrefs)}，坏链接 {len(broken)}", broken[:30])
     print("重复的 id：", dup_ids[:20] or "无")
+    print(f"小节链接（#sec:）{len(CTX.sec_used)} 个，全部解析成功")
 
 
 if __name__ == "__main__":
