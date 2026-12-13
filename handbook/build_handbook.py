@@ -23,7 +23,7 @@ OUT = HERE / "美国玩具潮玩测试合规手册.html"
 # ---------------------------------------------------------------- 章节编排
 # (key, 文件名)；key 用于锚点和“NN 文件”“NN §”引用
 PARTS = [
-    # 阅读顺序：先定年龄 → 按产品类型 → 评审工作台 → 联邦法规 → 州法 → 进口与上市 → 上市后 → 附录。
+    # 阅读顺序：先定年龄 → 按产品类型 → 评审工作台 → 联邦法规 → 州法 → 进口与上市 → 上市后义务 → 附录。
     # 各部分依次编为第 1–8 部分，章编号“部分.序号”（如 5.2）由脚本按此处顺序生成；资料库文件编号不变。
     # 年龄定位：定义 → 年龄判定 → 14+ 的风险和案例 → 标 14+ 后仍适用什么；第一页导读由脚本生成（见 AGE_GUIDE）
     ("年龄定位", [("02", "02_childrens-product-definition.md"),
@@ -40,22 +40,24 @@ PARTS = [
               ("04", "04_certification-testing.md"),  # 2026-12-13 原 04 与 04b 合并
               ("05", "05_chemicals.md"),
               ("19", "19_tsca-federal-chemicals.md")]),
-    # 州法按义务类型排：总表 → 化学品和 PFAS → 毛绒玩具法 → 包装有毒物质 → 电池 / 包装 EPR → 环保声明
+    # 州法按义务类型排：总表 → 化学品和 PFAS → 毛绒玩具法 → 包装有毒物质 → 环保声明（EPR 移到“上市后义务”）
     ("州法", [("27", "27_state-law-by-obligation.md"),
             ("07", "07_state-laws.md"),
             ("07b", "07b_state-laws-supplement.md"),
             ("07c", "07c_stuffed-toy-laws.md"),
             ("20", "20_packaging-toxics.md"),
-            ("13", "13_epr-overview.md"),
-            ("13a", "13a_battery-epr.md"),
-            ("13b", "13b_packaging-epr.md"),
             ("23", "23_environmental-claims-recycling-labels.md")]),
     ("进口与上市", [("14", "14_country-of-origin-marking.md"),
                 ("15", "15_fcc-wireless.md"),
                 ("21", "21_lithium-battery-transport.md"),
                 ("22", "22_uflpa-forced-labor.md"),
                 ("16", "16_ip-counterfeit.md")]),
-    ("上市后", [("24", "24_recall-procedures.md")]),
+    # 上市后义务：年度合规日历 → 召回 → 生产者责任（EPR）
+    ("上市后义务", [("28", "28_compliance-calendar.md"),
+               ("24", "24_recall-procedures.md"),
+               ("13", "13_epr-overview.md"),
+               ("13a", "13a_battery-epr.md"),
+               ("13b", "13b_packaging-epr.md")]),
     ("附录", [("91", "91_glossary.md"),
             ("92", "92_regulatory-tracking-sources.md"),
             ("sources", "sources.md"),
@@ -507,6 +509,7 @@ def main():
 - **按产品类型查**：{NUM["25"]} 有毛绒、搪胶、盲盒、金属挂件、磁吸、发光发声、捏捏乐 7 张卡，每张链接到原文。
 - **核对标签和包装**：{NUM["26"]} 把各章的标签、警示和声明收成一张总表，另有盲盒外盒一节。
 - **查州法**：{NUM["27"]} 是州 × 义务总表，每格链接到原文小节。
+- **查截止日期**：{NUM["28"]} 是年度合规日历，按月份列出每年要做的申报、注册和缴费，另列一次性节点。
 - **评审一个产品**：从 {NUM["11"]} 开始，按 5 步勾选。打分、勾选和结论会保存在本机浏览器里，最后在“评审记录”处打印或存 PDF。
 - **查某个问题**：用顶部搜索框，搜全部章节。
 - **区分事实和判断**：顶部“标出 💡”会把含 💡（推理 / 建议，非法规事实）的段落和表格行标黄；“标出 ❓”标出尚未查清的内容。

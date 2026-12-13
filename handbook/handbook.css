@@ -74,7 +74,7 @@ pre code{background:none;padding:0;font-size:inherit;overflow-wrap:normal}
 .g5{--pc:#5c6630;--pi:#55602b}  /* 第 4 部分 联邦法规：苔绿 */
 .g6{--pc:#3d6a48;--pi:#3d6a48}  /* 第 5 部分 州法：森林绿 */
 .g7{--pc:#82622a;--pi:#7a5b25}  /* 第 6 部分 进口与上市：赭黄 */
-.g8{--pc:#63467a;--pi:#63467a}  /* 第 7 部分 上市后：梅紫 */
+.g8{--pc:#63467a;--pi:#63467a}  /* 第 7 部分 上市后义务：梅紫 */
 .g9{--pc:#6b5a4a;--pi:#6b5a4a}  /* 第 8 部分 附录：赭褐 */
 @media (prefers-color-scheme:dark){
   :root:not([data-theme=light]) #nav{--tint:16%}
