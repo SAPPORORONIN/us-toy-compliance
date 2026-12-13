@@ -2,6 +2,7 @@
 """从 us-toy-kb/*.md 生成离线单文件 HTML 手册。
 
 用法：python handbook/build_handbook.py           生成并覆盖 HTML
+      python handbook/build_handbook.py --internal  内部版：附录保留 00 进度表，不改写工作说明（默认是公开版）
       python handbook/build_handbook.py --check   只检查：仓库里的 HTML 是否与资料库一致（忽略“本文件生成”日期），
                                                   不一致或有坏链接时退出码为 1，不写文件
 输出：同目录下 美国玩具潮玩测试合规手册.html（构建产物，禁止手改；改内容请改 us-toy-kb/*.md 后重跑本脚本）
@@ -22,6 +23,44 @@ HERE = Path(__file__).resolve().parent
 KB = HERE.parent / "us-toy-kb"
 OUT = HERE / "美国玩具潮玩测试合规手册.html"
 CHECK = "--check" in sys.argv
+# 公开版（默认，GitHub Pages 发布的就是公开版）：附录不收 00 进度表；90 改名“未决问题”；
+# 资料库里记录资料来路的工作说明（如“用户下载的”“用户提供的正本”）在渲染时改为中性措辞。资料库 md 不改。
+PUBLIC = "--internal" not in sys.argv
+PUBLIC_TITLES = {"90": "90 未决问题"}
+# (正则, 替换)，按顺序执行；只处理工作痕迹，不碰“用户手册”“用户拆卸”“最终用户清单”等正文用语
+PUBLIC_REWORD = [
+    (r"等待用户提供资料", "等待补充资料"),
+    (r"需要用户决定", "需要决定"),
+    (r"用户同意后下载", "下载"),
+    (r"用户从", "从"),
+    (r"用户提供的研究摘要", "一份二手研究摘要"),
+    (r"用户已提供正本", "已取得正本"),
+    (r"用户提供原文：", "原文："),
+    (r"用户提供：", "原文："),
+    (r"用户提供的", ""),
+    (r"用户购买的正本|用户购买正本", "购买的正本"),
+    (r"由用户下载", "需人工取得"),
+    (r"用户下载被拦截", "人工取得被拦截"),
+    (r"；用户下载）", "）"),
+    (r"（用户下载）", ""),
+    (r"用户下载的", ""),
+    (r"用户下载", "取得"),
+    (r"用户粘贴", "转贴文本"),
+    (r"用户(决定|确定|确认)", r"\1"),
+    (r"用户若有", "如有"),
+    (r"由用户 (20\d\d-\d\d-\d\d) 决定", r"于 \1 决定"),
+    (r"用户 (20\d\d-\d\d-\d\d) ", r"\1 "),
+]
+
+
+PUBLIC_NOTE = ("\n- 这是公开版：附录不收项目进度表；资料库里记录资料来路的工作说明（谁下载、谁提供了原文）"
+               "改为中性措辞，事实、数值和来源编号不变。") if PUBLIC else ""
+
+
+def public_text(text):
+    for pat, rep in PUBLIC_REWORD:
+        text = re.sub(pat, rep, text)
+    return text
 GEN_DATE = re.compile(r"本文件生成 \d{4}-\d{2}-\d{2}")
 
 # ---------------------------------------------------------------- 章节编排
@@ -69,6 +108,8 @@ PARTS = [
             ("00", "00_project-status.md"),
             ("readme", "README.md")]),
 ]
+if PUBLIC:
+    PARTS = [(part, [(k, f) for k, f in items if k != "00"]) for part, items in PARTS]
 # 不收录：10（范围外，仅存档）、12（手册结构草案，内部用）
 
 AGE_FIRST = "02"  # 导读页插在这一章前面
@@ -470,9 +511,13 @@ def main():
             if not p.exists():
                 raise SystemExit(f"缺文件：{p}")
             texts[key] = p.read_text(encoding="utf-8")
+            if PUBLIC:
+                texts[key] = public_text(texts[key])
             CTX.files[key] = fn
             m = re.search(r"^# (.+)$", texts[key], re.M)
             CTX.titles[key] = plain(m.group(1)) if m else fn
+            if PUBLIC and key in PUBLIC_TITLES:
+                CTX.titles[key] = PUBLIC_TITLES[key]
             order.append(key)
             part_of[key] = part
     scan_registries(texts)
@@ -487,7 +532,7 @@ def main():
     sections = []  # (key, title, html)
 
     # ---- 首页
-    status_text = texts["00"]
+    status_text = texts["00"] if "00" in texts else (KB / "00_project-status.md").read_text(encoding="utf-8")
     kb_date = meta_line(status_text, "更新")[:10]
     scope = meta_line(status_text, "范围")
     reader = meta_line(status_text, "读者")
@@ -496,7 +541,7 @@ def main():
     info_md = [
         f"""## 这本手册怎么来的
 
-- 全部内容由 `us-toy-kb` 资料库的 Markdown 文件自动生成，没有另外改写。资料库更新后重新运行 `handbook/build_handbook.py` 即可。
+- 全部内容由 `us-toy-kb` 资料库的 Markdown 文件自动生成，没有另外改写。资料库更新后重新运行 `handbook/build_handbook.py` 即可。{PUBLIC_NOTE}
 - 每章开头的“截至”日期是该章内容的核对日期。法规会变，引用前请看日期。
 - 来源编号（如 S-01、SD-04）可以点击，跳到所在章节末尾的来源表；鼠标停在编号上会显示来源标题。
 - 待查和待律师意见的编号（如 Q-18、L-02）可以点击，跳到附录“{disp_title("90")}”。

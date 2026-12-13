@@ -69,6 +69,7 @@ python handbook/build_handbook.py
 - `validate_kb.py` 检查来源编号是否都已登记、登记表是否有链接和访问日期、有没有指向已删除文件或本地路径的引用、内部链接是否有效、❓ 是否在 `90_open-questions.md` 中有对应。错误使退出码非零，警告只列出。
 - `build_handbook.py` 把 `us-toy-kb/` 下的 Markdown 生成为 `handbook/美国玩具潮玩测试合规手册.html`，并打印自检结果（坏链接、未登记的来源编号、章节模板顺序等）。
 - **手册 HTML 是构建产物，禁止手改。** 改内容请改资料库，再重新构建并把 HTML 一起提交。依赖版本固定，同一份资料库重新构建，结果只有首页的“本文件生成”日期不同。
+- 默认生成**公开版**（GitHub Pages 发布的就是这一版）：附录不收 `00_project-status.md` 进度表，`90_open-questions.md` 显示为“未决问题”，资料库里记录资料来路的工作说明（如“用户下载的”）渲染时改为中性措辞，事实、数值和来源编号不变；资料库 Markdown 本身不改。加 `--internal` 生成内部版，只在本地看，不要提交。
 - `python handbook/build_handbook.py --check` 只检查不写文件：仓库里的 HTML 与资料库不一致（忽略生成日期）或有坏链接时，退出码为 1。
 
 每次推送和拉取请求，GitHub Actions 会自动运行上面的校验和检查（`.github/workflows/validate.yml`），只检查，不部署。手册网站由 GitHub Pages 从 `main` 分支直接发布。
