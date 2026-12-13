@@ -28,7 +28,7 @@ CLAUDE.md                 协作约定（交接规则）
 handbook/
   build_handbook.py       构建脚本：us-toy-kb/*.md → 手册 HTML
   handbook.css, handbook.js  手册样式和交互
-  美国玩具潮玩测试合规手册.html  构建产物，不要手改
+  美国玩具潮玩测试合规手册.html  构建产物，禁止手改
   交接.md                 手册的交接记录
 us-toy-kb/
   README.md               资料库规则与文件目录
@@ -39,6 +39,9 @@ us-toy-kb/
   91_glossary.md          术语和缩写表
   92_regulatory-tracking-sources.md  法规变化跟踪来源
 捏捏乐/交接.md            捏捏乐（含 slime）专题的交接记录
+scripts/validate_kb.py    资料库校验脚本（只用 Python 标准库）
+requirements.txt          构建依赖（版本固定）
+.github/workflows/validate.yml  自动检查：每次推送和拉取请求时校验资料库并试构建
 ```
 
 ## 证据规则
@@ -55,14 +58,20 @@ us-toy-kb/
 
 ## 本地构建手册
 
-需要 Python 3.10 以上和 `markdown-it-py`：
+需要 Python 3.10 以上。在仓库根目录运行：
 
 ```
-python -m pip install markdown-it-py
+python -m pip install -r requirements.txt
+python scripts/validate_kb.py
 python handbook/build_handbook.py
 ```
 
-脚本把 `us-toy-kb/` 下的 Markdown 生成为 `handbook/美国玩具潮玩测试合规手册.html`，并打印自检结果（坏链接、未登记的来源编号、章节模板顺序等）。手册是构建产物：改内容请改资料库，然后重新构建。
+- `validate_kb.py` 检查来源编号是否都已登记、登记表是否有链接和访问日期、有没有指向已删除文件或本地路径的引用、内部链接是否有效、❓ 是否在 `90_open-questions.md` 中有对应。错误使退出码非零，警告只列出。
+- `build_handbook.py` 把 `us-toy-kb/` 下的 Markdown 生成为 `handbook/美国玩具潮玩测试合规手册.html`，并打印自检结果（坏链接、未登记的来源编号、章节模板顺序等）。
+- **手册 HTML 是构建产物，禁止手改。** 改内容请改资料库，再重新构建并把 HTML 一起提交。依赖版本固定，同一份资料库重新构建，结果只有首页的“本文件生成”日期不同。
+- `python handbook/build_handbook.py --check` 只检查不写文件：仓库里的 HTML 与资料库不一致（忽略生成日期）或有坏链接时，退出码为 1。
+
+每次推送和拉取请求，GitHub Actions 会自动运行上面的校验和检查（`.github/workflows/validate.yml`），只检查，不部署。手册网站由 GitHub Pages 从 `main` 分支直接发布。
 
 ## 报告错误
 

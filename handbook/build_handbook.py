@@ -1,8 +1,10 @@
 # -*- coding: utf-8 -*-
 """从 us-toy-kb/*.md 生成离线单文件 HTML 手册。
 
-用法：python build_handbook.py
-输出：同目录下 美国玩具潮玩测试合规手册.html
+用法：python handbook/build_handbook.py           生成并覆盖 HTML
+      python handbook/build_handbook.py --check   只检查：仓库里的 HTML 是否与资料库一致（忽略“本文件生成”日期），
+                                                  不一致或有坏链接时退出码为 1，不写文件
+输出：同目录下 美国玩具潮玩测试合规手册.html（构建产物，禁止手改；改内容请改 us-toy-kb/*.md 后重跑本脚本）
 资料库是唯一内容来源：本脚本只做排版、链接和交互，不改写内容。
 """
 import html
@@ -19,6 +21,8 @@ from markdown_it.common.utils import escapeHtml
 HERE = Path(__file__).resolve().parent
 KB = HERE.parent / "us-toy-kb"
 OUT = HERE / "美国玩具潮玩测试合规手册.html"
+CHECK = "--check" in sys.argv
+GEN_DATE = re.compile(r"本文件生成 \d{4}-\d{2}-\d{2}")
 
 # ---------------------------------------------------------------- 章节编排
 # (key, 文件名)；key 用于锚点和“NN 文件”“NN §”引用
@@ -733,10 +737,16 @@ def main():
 <button id="totop" aria-label="回到顶部" hidden>↑</button>
 <script>{js}</script>
 </body></html>"""
-    OUT.write_text(page, encoding="utf-8")
+    stale = False
+    if CHECK:
+        old = OUT.read_text(encoding="utf-8") if OUT.exists() else ""
+        stale = GEN_DATE.sub("", old) != GEN_DATE.sub("", page)
+        print(f"检查模式：未写文件；仓库中的 HTML {'与资料库不一致，请重跑本脚本并提交' if stale else '与资料库一致'}")
+    else:
+        OUT.write_text(page, encoding="utf-8")
 
     # ---- 自检报告
-    print(f"输出：{OUT}  ({OUT.stat().st_size/1024:.0f} KB)")
+    print(f"输出：{OUT}  ({len(page.encode('utf-8'))/1024:.0f} KB)")
     print(f"章节 {len(sections)}；来源登记 {len(CTX.src)}；待查登记 {len(CTX.q)}")
     print("资料库标记计数：", json.dumps(tot, ensure_ascii=False))
     print("各章 ✅🟡❓💡 等标记与原文数量不一致（多为代码块内不着色）：", MISMATCH or "无")
@@ -765,6 +775,8 @@ def main():
         if None in pos or pos != sorted(pos):
             bad.append(f"{k}:{['缺' + w if q is None else w for w, q in zip(TPL, pos)]}")
     print("统一模板顺序不符的章：", bad or "无")
+    if CHECK and (stale or broken or dup_ids):
+        sys.exit(1)
 
 
 if __name__ == "__main__":
