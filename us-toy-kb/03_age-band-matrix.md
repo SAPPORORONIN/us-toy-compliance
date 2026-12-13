@@ -5,7 +5,7 @@
 
 ---
 
-## 0. 先记住几条“年龄分界线”（都来自原文）
+## 0. 一页结论：先记住几条“年龄分界线”（都来自原文）
 
 | 分界线 | 法规 | 作用 | 状态 |
 |---|---|---|---|
@@ -28,6 +28,10 @@
 - 标 **13+**：仍落在 F963 “玩具”范围内（<14），要符合 F963，但不强制第三方测试、不需 CPC。
 - 标 **14+**：跳出 F963 “玩具”定义，也跳出“儿童产品”—— **这正是潮玩行业爱用 14+/15+ 的法律原因**。
 - 但这一切都以“标签合理”为前提，见 02 文件 §2 和本文件 §3。
+
+## 适用范围
+
+本章按年龄段列出联邦强制要求（16 CFR 1250、1501、1500.19、1500.48–1500.53、1505 等），回答“某个年龄标签会触发哪些规则”。“儿童产品”的定义本身见 02 文件；化学要求见 05 文件；测试参数见 17 文件。
 
 ## 1. ASTM F963 中“玩具”的定义与排除项（CPSC 页面转述）[S-11] ✅
 
@@ -101,10 +105,24 @@
   - 乳胶气球：“…CHOKING HAZARD—Children under 8 yrs. can choke or suffocate on uninflated or broken balloons. Adult supervision required. Keep uninflated balloons from children. Discard broken balloons at once.”
   - 格式与字号要求见 17 文件 §6.11 [SD-12]
 
-## 5. 其他年龄相关强制规定（待补）
+## 5. 其他年龄相关强制规定
 
 - ✅ 16 CFR 1505 电动玩具（2026-12-09 读 eCFR [S-32]）：1505.1(a)(1) 定义为 “any toy, game, or other article designed, labeled, advertised, or otherwise intended for use by children which is intended to be powered by electrical current from nominal 120 volt (110-125 v.) branch circuits”。**条文没有数字年龄。** 定义同时排除：“components which are powered by circuits of 30 volts r.m.s. (42.4 volts peak) or less, articles designed primarily for use by adults which may be used incidentally by children, or video games”。
   - CPSC 总法律顾问 1974-10-16 咨询意见 #143：由 30 V r.m.s. 以下电路供电的玩具或部件，不受 1505.6 性能测试约束（见 02 文件 §9）[S-34]
 - ✅ 16 CFR 1500.49 锐边（2026-12-09 读 eCFR [S-31]）：标题即 “… toys and other articles intended for use by children under 8 years of age”；可触及性按年龄选探头：3 岁及以下用探头 A，3 岁以上至 8 岁用探头 B，跨两个年龄段的两种都用（(c)(2)）。豁免：功能性锐边的玩具（如玩具剪刀、玩具工具套装）须在销售时有醒目标签；儿童溜冰鞋、儿童餐具等非玩具功能性物品（(b)(2)）。
 - 16 CFR 1250.4 水珠（water beads）玩具 — ✅ 2025-12-12 发布（90 FR 57855），含尺寸、丙烯酰胺限值（≤325 µg）、警示标签要求 [S-06]
 - 16 CFR 1250.5 颈部浮圈（neck floats，≤4 岁）— ✅ 90 FR 58134（2025-12-15），禁止囤货期 2025-12-15 至 2026-06-15 [S-06]
+
+## 对评审的含义
+
+- 定年龄时用 §0 的分界线，见 11 第 1 步；列测试项时用 §2 的清单，见 11 第 2 步。
+- 窒息警示和年龄标识的印刷位置见 26 文件 的标签总表。
+
+## 待查问题
+
+- L-04：13 岁灰色带。CPSC 原话是 13 岁产品 “might be subject to” F963，但不强制第三方测试；品牌方按什么标准执行，见 90 文件。
+- 水珠规则（16 CFR 1250.4）的 Federal Register 页码：§5 记为 90 FR 57855，05 文件 §5 和 CPSC 指南标题记为 90 FR 57820，待对照 Federal Register 原文统一（❓）。
+
+## 来源
+
+主来源见本章开头；本章来源编号的登记见附录《来源登记》（sources.md）。

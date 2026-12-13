@@ -37,8 +37,7 @@ PARTS = [
                 ("26", "26_labeling-master-table.md"),
                 ("18", "18_lab-report-review.md")]),
     ("联邦法规", [("01", "01_framework.md"),
-              ("04", "04_certification-testing.md"),
-              ("04b", "04b_testing-procedures-and-cpsc-guidance.md"),
+              ("04", "04_certification-testing.md"),  # 2026-12-13 原 04 与 04b 合并
               ("05", "05_chemicals.md"),
               ("19", "19_tsca-federal-chemicals.md")]),
     # 州法按义务类型排：总表 → 化学品和 PFAS → 毛绒玩具法 → 包装有毒物质 → 电池 / 包装 EPR → 环保声明
@@ -72,7 +71,7 @@ AGE_GUIDE = [
     ("定义", "什么算“儿童产品”：12 岁线、标签不是决定因素、收藏品条款",
      [("02", "1."), ("02", "2."), ("02", "4.")]),
     ("年龄判定", "CPSC 怎么判断产品面向几岁：年龄判定指南和消费者认知",
-     [("04b", "5."), ("02", "3."), ("02", "8.")]),
+     [("04", "5."), ("02", "3."), ("02", "8.")]),
     ("14+ 的风险和案例", "行业为什么标 14+、这个做法的风险、CPSC 的执法案例",
      [("08", "A."), ("08", "B."), ("08", "C."), ("09", None)]),
     ("标 14+ 后仍适用", "定位为一般用途产品后仍要满足的规定，以及各年龄段对照",
@@ -750,6 +749,19 @@ def main():
     print(f"内部链接 {len(hrefs)}，坏链接 {len(broken)}", broken[:30])
     print("重复的 id：", dup_ids[:20] or "无")
     print(f"小节链接（#sec:）{len(CTX.sec_used)} 个，全部解析成功")
+    # 统一章节模板：一页结论 → 适用范围 → 要求 → 对评审的含义 → 待查 → 来源
+    # 工作台（11、18、25、26）和附录不套模板。
+    TPL = ["一页结论", "适用范围", "对评审的含义", "待查", "来源"]
+    TPL_SKIP = {"11", "18", "25", "26", "91", "92", "sources", "90", "00", "readme"}
+    bad = []
+    for k in [k for _p, items in PARTS for k, _f in items if k not in TPL_SKIP]:
+        h2 = re.findall(r"^## (.+)$", texts[k], re.M)
+        pos = [next((i for i, h in enumerate(h2) if w in h), None) for w in TPL[:-1]]
+        # “来源”取最后一个（正文标题里可能出现“官方来源”等字样）
+        pos.append(next((i for i in range(len(h2) - 1, -1, -1) if "来源" in h2[i]), None))
+        if None in pos or pos != sorted(pos):
+            bad.append(f"{k}:{['缺' + w if q is None else w for w, q in zip(TPL, pos)]}")
+    print("统一模板顺序不符的章：", bad or "无")
 
 
 if __name__ == "__main__":

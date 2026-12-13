@@ -7,7 +7,7 @@
 
 1. **每条事实都要有来源 ID**，对应来源登记表（URL + 访问日期 + 来源等级）。
    - `S-xx` → `sources.md`（主研究）
-   - `B-xx` → `04b` 文件末尾（测试程序/年龄判定指南/eFiling 子研究）
+   - `B-xx` → `04` 文件末尾（测试程序/年龄判定指南/eFiling 子研究）
    - `A-xx` → `05` 文件末尾（联邦化学子研究）
    - `ST-xx` → `07` 文件末尾（州法子研究）
    - `SS-xx` → `07b` 文件末尾（州法补充子研究）
@@ -32,8 +32,7 @@
 | `01_framework.md` | 法律框架：CPSA / FHSA / CPSIA / Reese's Law、主要 CFR 部分 | ✅ 初版 |
 | `02_childrens-product-definition.md` | “儿童产品”定义、四要素、**收藏品条款原文 + 2010 序言评论回应** | ✅ 原文已核 |
 | `03_age-band-matrix.md` | 各年龄段要求矩阵（18 月 / 36 月 / 3–6 / <8 / ≤12 / <14 / 14+），13 岁灰色带 | ✅ 初版 |
-| `04_certification-testing.md` | CPC / GCC 七要素、eFiling 生效日、F963 版本表 | ✅ |
-| `04b_testing-procedures-and-cpsc-guidance.md` | 1107 周期测试、追踪标签、小批量、**年龄判定指南 2020（收藏行为）**、eFiling 细节与 Disclaim、15(b) 报告、罚款上限、GCC 法规清单 | ✅（子研究，34 来源） |
+| `04_certification-testing.md` | CPC / GCC 七要素、F963 版本表、1107 周期测试、追踪标签、小批量、**年龄判定指南 2020（收藏行为）**、eFiling 细节与 Disclaim、15(b) 报告、罚款上限、GCC 法规清单（2026-12-13 由原 04 和 04b 两个文件合并） | ✅（原 04b 部分为子研究，34 来源） |
 | `05_chemicals.md` | 联邦化学：基材铅 100 ppm、涂层铅 90 ppm、邻苯、F963 重金属、水珠丙烯酰胺 | ✅（子研究，23 来源） |
 | `06_general-use-products.md` | 标 14+ 后仍逃不掉的要求 + 总对照表 | ✅ |
 | `07_state-laws.md` | 州法：Prop 65、WA、VT、ME、OR、MN、NY 等 + 年龄口径汇总表 | ✅ / 🟡 部分（子研究，30 来源） |

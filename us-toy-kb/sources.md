@@ -31,7 +31,7 @@
 | — | B | The Toy Association, 2025 State Legislative Review（17 页，已读全文） | https://www.toyassociation.org/common/Uploaded%20files/toyassociation/advocacy/state-leg-review.pdf | 2026-12-07 | **本地存档**：`美国潮玩合规手册/state-leg-review.pdf`；行业协会（倡导立场），只作线索和完整性交叉检查；07c 中编号 ST2-07 |
 | — | — | **07b 用 SS- 前缀、07c 用 ST2- 前缀，见各文件末尾** | — | — | |
 | — | A | ASTM F963-23 Standard Consumer Safety Specification for Toy Safety（用户购买正本，94 页） | 本地文件 | 2026-12-08 | **本地存档**：`美国潮玩合规手册/ASTM F963-23.pdf`；受版权保护，资料库只摘要点与数值；17 文件中编号 SD-12 |
-| — | — | **04b 文件内来源以 B- 前缀登记（B-01…B-34），见该文件末尾** | — | — | 子研究产出 |
+| — | — | **04 文件内来源以 B- 前缀登记（B-01…B-34），见该文件末尾** | — | — | 子研究产出 |
 | S-26 | A | CPSC List of CPSC-Accepted Testing Laboratories（实验室查询） | https://www.cpsc.gov/cgi-bin/labsearch/ | 2026-12-07 | 按测试范围认可；含 INACTIVE（受不利处理）实验室名单 |
 | S-27 | A | 16 CFR 1500.20 — Labeling requirement for advertising toys and games（LII 镜像） | https://www.law.cornell.edu/cfr/text/16/1500.20 | 2026-12-07 | (b) 写明 CPSIA 将警示要求延伸至 Internet advertisements，2008-12-12 起 |
 | S-28 | A | 16 CFR 1303.2 — Definitions（LII 镜像） | https://www.law.cornell.edu/cfr/text/16/1303.2 | 2026-12-07 | (b)(3) 儿童物品定义无数字年龄；(b)(1) 排除印刷油墨 |

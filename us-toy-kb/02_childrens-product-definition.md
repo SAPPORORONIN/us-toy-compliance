@@ -4,6 +4,18 @@
 
 ---
 
+## 0. 一页结论
+
+- “儿童产品”是**主要**为 12 岁及以下儿童设计或预期使用的消费品；按四个法定要素**整体**判断 —— 16 CFR 1200.2(a)(1)、(c) [S-01]（§1）。
+- 制造商的年龄标签只是四要素之一，而且须“合理”；产品主要吸引力在 ≤12 岁儿童时，“不面向儿童”的声明不妨碍它被认定为儿童产品 [S-01]（§2）。
+- 成人收藏品可以靠三类特征区分：不适合儿童的主题；阻止儿童在游戏中使用的特征（高价、限量、易碎、展示功能）；不与儿童产品一起营销 —— 1200.2(d)(2) [S-01]（§4）。
+- 对青少年吸引力递减、但 ≤12 岁儿童在用的产品，很可能被认定为儿童产品 —— 1200.2(b) [S-01]（§5）。
+- 标了 8 岁及以下年龄、或受小零件规则和 F963 约束的玩具，都落在儿童产品定义内（§6）。
+
+## 适用范围
+
+本章讲联邦法下“儿童产品”的定义和年龄判定（16 CFR Part 1200 和 CPSC《年龄判定指南》）。这个判断决定 CPSIA 全套要求（第三方测试、CPC、追踪标签、铅、邻苯）是否适用；各年龄段的具体要求见 03 文件，标 14+ 的风险分析见 08 文件。
+
 ## 1. 法定定义（12 岁线）
 
 > “a children's product means a consumer product designed or intended **primarily** for children **12 years of age or younger**.” — 16 CFR 1200.2(a)(1)，源自 CPSA §3(a)(2)（15 U.S.C. 2052(a)(2)）[S-01] ✅
@@ -96,7 +108,7 @@ CPSC 在发布 1200 时对公众意见做了回应，这些回应揭示了 CPSC 
 ## 8. 年龄判定指南（Age Determination Guidelines）
 
 - 法规引用 2002 年 9 月版“及其后继版本”。
-- ✅ CPSC 2020 年 1 月版（书名 *Age Determination Guidelines: Relating Consumer Product Characteristics to the Skills, Play Behaviors, and Interests of Children*，357 页；2002 版书名才是 “Relating Children's Ages to Toy Characteristics and Play Behavior”）关于收藏品、玩偶、毛绒的原文摘录见 04b §5 [B-10]。2026-12-09 已逐条对照 PDF 原文复核引文和页码（文档页码 = PDF 页 − 6），全部一致（Q-02、Q-23 关闭）。
+- ✅ CPSC 2020 年 1 月版（书名 *Age Determination Guidelines: Relating Consumer Product Characteristics to the Skills, Play Behaviors, and Interests of Children*，357 页；2002 版书名才是 “Relating Children's Ages to Toy Characteristics and Play Behavior”）关于收藏品、玩偶、毛绒的原文摘录见 04 §5 [B-10]。2026-12-09 已逐条对照 PDF 原文复核引文和页码（文档页码 = PDF 页 − 6），全部一致（Q-02、Q-23 关闭）。
 
 ## 9. CPSC 总法律顾问旧咨询意见（索引中“Toys / Stuffed Toys”条目）
 
@@ -118,3 +130,16 @@ CPSC 在发布 1200 时对公众意见做了回应，这些回应揭示了 CPSC 
 - 引 1969 年参议院听证记录：“children” 是一个灵活的用语，“the type of danger presented and the ability of that individual using the object to appreciate the danger and to avoid it” 会影响 FHSA 的解释。
 - “Manufacturers must make the initial determination of whether or not a toy is covered by the Federal Hazardous Substances Act. Use patterns and marketing practices, rather than the mere intention of the manufacturer, would be the proper factors to be considered on the question of usage by children.”
 - “we believe that any doubts should be resolved by a finding that FHSA jurisdiction does exist.”
+
+## 对评审的含义
+
+- 评审第一步就是本章的判断，见 11 第 1 步（决策树和“14+”合理性审查）。
+- 💡 把 §3 的消费者认知特征和 §4 的收藏品特征逐条对照产品的造型、尺寸、价格、渠道和营销；任何一项明显指向儿童，都按 08 文件 的风险 1 处理。
+
+## 待查问题
+
+- P-05：年龄判定指南和收藏品条款对具体产品的适用，可以向 CPSC 小企业监察员咨询（非约束性），见 90 文件。
+
+## 来源
+
+本章来源编号的登记见附录《来源登记》（sources.md）；主来源见本章开头。

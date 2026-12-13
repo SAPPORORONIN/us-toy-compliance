@@ -71,13 +71,13 @@
 | Section 102 报告 | 《儿童安全保护法》第 102 条：弹珠、小球、乳胶气球、小零件窒息事故 24 小时内报告，儿童不论年龄（16 CFR 1117） | 24 |
 | Consent order agreement | 同意令协议；企业与工作人员签署、经委员会接受的命令（16 CFR 1115.20(b)） | 24 |
 | NOV | Notice of Violation，违规通知书；CPSC 合规办公室认定违反强制标准时发出 | 09 |
-| eFiling | 证书数据随进口申报电子提交；2026-07-08 起生效 | 04、04b |
-| Disclaim | eFiling 中声明产品不需要证书的选项；示例 A 为“成人收藏玩具” | 04b、08 |
-| 追踪标签 Tracking label | CPSIA 要求儿童产品和包装上的永久标记（F963 5.1.2） | 04b、18 |
-| 周期测试 Periodic testing | 儿童产品按 1 / 2 / 3 年频率持续测试 | 04b |
-| 小批量 Small batch | 符合条件的小批量生产商可免部分第三方测试（Group B），须注册 | 04b |
+| eFiling | 证书数据随进口申报电子提交；2026-07-08 起生效 | 04 |
+| Disclaim | eFiling 中声明产品不需要证书的选项；示例 A 为“成人收藏玩具” | 04、08 |
+| 追踪标签 Tracking label | CPSIA 要求儿童产品和包装上的永久标记（F963 5.1.2） | 04、18 |
+| 周期测试 Periodic testing | 儿童产品按 1 / 2 / 3 年频率持续测试 | 04 |
+| 小批量 Small batch | 符合条件的小批量生产商可免部分第三方测试（Group B），须注册 | 04 |
 | CPSC 认可实验室 | CPSC-accepted laboratory，按测试范围认可 | 04、11 |
-| 15(b) 报告 | 发现产品可能有缺陷或不合规时须向 CPSC 报告（CPSA §15(b)） | 04b |
+| 15(b) 报告 | 发现产品可能有缺陷或不合规时须向 CPSC 报告（CPSA §15(b)） | 04 |
 | ACE | Automated Commercial Environment，CBP 的进出口电子系统 | 92 |
 | CSMS | Cargo Systems Messaging Service，CBP 向贸易方发布系统消息的渠道 | 92 |
 | CTPAT | Customs Trade Partnership Against Terrorism，CBP 的自愿贸易伙伴计划 | 22 |
