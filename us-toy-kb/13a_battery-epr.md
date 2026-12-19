@@ -1,6 +1,6 @@
 # 13a 电池生产者责任法（Battery EPR / Battery Stewardship）
 
-截至：2026-12-07（主研究亲自读取 WA、IL、CT、CA 官方文本或官方摘要）
+截至：2026-12-07（主研究亲自读取 WA、IL、CT、CA 官方文本或官方摘要）；2026-12-19 复查加州内置电池产品年度通知日期（§5.1）
 来源 ID 前缀 **BT-**，见文末。
 
 ---
@@ -108,6 +108,7 @@ CalRecycle 官方页 [BT-08]：
 - 排除：特定医疗器械、已纳入的视频显示设备、特定储能系统、电子烟。**玩具不在排除名单上。**
 - 时间线：
   - 2025-07-01 起：**制造商**须每年向加州零售商和 CalRecycle 发通知，列出覆盖产品和豁免产品
+  - ✅ 2026-12-19 复查通知日期：CalRecycle 时间线只写 “By July 1, 2025”；其通知指南页说依据是 PRC §42466.2，未写每年日期 [BT-28]。PRC §42466.2(c)(1)(2)（非官方转载）写覆盖产品和豁免产品的通知都是 “On or before July 1, 2025, and every year thereafter”；(a) 通知发给销售该产品的零售商，按品牌和型号列出，(b) 副本交 CalRecycle [BT-29]。→ **每年 7 月 1 日前**。官方法规网站 leginfo 对本工具打不开，转载待用户下载原文核对（❓ Q-62）。
   - **2026-01-01 起：消费者在购买时支付回收费**；**产品须标明制造商名称或品牌及电池化学成分**，或把这些信息放在制造商网站上
   - 2027-07-01 前：制造商开始向 CalRecycle 提交年度报告
 - ✅ 费率（2026-12-09 读 CDTFA、CalRecycle 页面 [BT-15][BT-16]）：
@@ -229,3 +230,5 @@ CalRecycle 官方页 [BT-10]：
 | BT-25 | A | California AB 2440（2021–2022，Chapter 351）Responsible Battery Recycling Act of 2022（leginfo 打印件 15 页，扫描件）——原件未公开存档，以官方来源为准 | https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202120220AB2440（官方链接 2026-12-13 补登） |
 | BT-26 | A | New York Assembly Bill A.4641-A（2025–2026 Regular Sessions，4 页）——原件未公开存档，以官方来源为准 | https://legislation.nysenate.gov/pdf/bills/2025/a4641a（官方链接 2026-12-13 补登） |
 | BT-27 | A | New York State Assembly 法案查询：A04641（2025）、A09504（2025–2026，含 Text 页） | https://nyassembly.gov/leg/?bn=A04641&term=2025&Summary=Y&Actions=Y ；https://nyassembly.gov/leg/?bn=A09504&term=2025&Text=Y |
+| BT-28 | A | CalRecycle: Manufacturer Notice Guidance（SB 1215，2026-12-19 读） | https://calrecycle.ca.gov/electronics/embeddedbatteries/noticeguide |
+| BT-29 | A- | Cal. Pub. Res. Code §42466.2（california.public.law 非官方转载，2026-12-19 读；leginfo 官方页打不开） | https://california.public.law/codes/public_resources_code_section_42466.2 |

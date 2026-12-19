@@ -1,6 +1,6 @@
 # 13b 州包装 EPR（生产者延伸责任）法律 — 纸 / 塑料 / 包装材料
 
-> 截至 2026-12-07。各州正文由后台子研究写成（PK- 来源均为一手），§0、汇总表、待查由主研究补写。
+> 截至 2026-12-07；2026-12-19 复查科罗拉多会费日期和小生产者门槛、缅因时间表。各州正文由后台子研究写成（PK- 来源均为一手），§0、汇总表、待查由主研究补写。
 >
 >
 > 标记：✅ 已读一手文本（州法条 / 州法规 / 州机构或 PRO 官方页面）；🟡 二手（律所、实验室、行业协会）；❓ 未查到 / 待核实。
@@ -155,6 +155,7 @@ PRC §42081(a)(1)：行政民事罚款 **“not to exceed fifty thousand dollars
     - §1.8.2 原文：“As of July 1, 2024, a producer is exempt … if the producer is a person with less than five million, five hundred six thousand, two hundred dollars ($5,506,200) in realized gross total revenue, not including on-premises alcohol sales, during the prior calendar year.”
     - 该转载页的修订记录最后一条为 “47 CR 13, July 10, 2024, effective 7/30/2024”。2025、2026 年是否又作调整，本库未在州务卿官方 CCR 核对（❓）。
     - 2023 年拟议规则的 $5,320,000 是更早的数额。
+  - 2026-12-19 再查（仍 ❓，Q-38）：州务卿官方 CCR 的 6 CCR 1007-2 Part 1 PDF 对本工具打不开 [PK-54]；LII 转载页太长，读取到 §1.6 就截断，读不到 §1.8；Justia 只有 §18（“Current through Register Vol. 48, No. 11, June 10, 2025”），§18.1.6 和 §18.2.3(A) 只是引用 §1.8.2，不写数额 [PK-52]；CAA 2026 年 3 月版生产者指南也只引用 §1.8.2 [PK-55]。CDPHE 的委员会听证页列出 2025-05-20 前后的四项规则听证，其中一项是 “6 CCR 1007-2: Part 1, Section 18, Producer Responsibility”，引 C.R.S. 25-17-713 [PK-53]；这次是否同时调整了 §1.8.2 的数额，本库未读到规则文本。现行数额仍以 2024-07-01 的 $5,506,200 为最后核实值。
 - (b) 上一日历年在科州销售/分销产品所用 covered materials **< 1 吨**；
 - (c)–(g) 政府、非营利组织、小型农业雇主、单店餐饮、建筑商等。
 
@@ -162,7 +163,8 @@ PRC §42081(a)(1)：行政民事罚款 **“not to exceed fifty thousand dollars
 - **参加计划（禁售条款）**：§25-17-708(1)：“**Effective July 1, 2025, a producer shall not sell or distribute any products that use covered materials in the state unless the producer is participating in the program** …”。
 - **注册**：CAA 页面列出的规则截止日为 2024-10-01 向 CAA 注册；CDPHE 页面：所有包装/纸制品生产者应向 CAA 注册并提交 supply report（供应数据报告）。
 - **申报**：可使用按比例折算的全国数据（“may use prorated national data if state-specific data is not available”，§25-17-708(1)）；2025-07-31 为 CAA 数据申报截止。
-- **缴费**：生产者 2026-01-01 前向 CAA 缴纳会费（dues），此后每年 1 月；CAA 官网已发布“2027 CO Dues Schedule”（未读费率）。2025-11 规则加入 eco-modulation（可回收/可重复使用性好的包装费率更低）。
+- **缴费**：生产者 2026-01-01 前向 CAA 缴纳会费（dues），此后每年 1 月；CAA 官网已发布“2027 CO Dues Schedule”（未读费率）。
+  - ✅ 2026-12-19 复查缴费日：C.R.S. 25-17-709(1)(a) 写 “by a date determined by the organization that is no later than January 1, 2026, and annually thereafter by a date determined by the organization” [PK-50]；规则 §18.2.4(C) 同样写 “No later than January 1, 2026, and annually thereafter by a date determined by the PRO”（Justia 转载）[PK-52]；CDPHE 页面写会费 “annually to the program in January 2026” 以及 “each year thereafter” [PK-14]。CAA 资源页写 2026 年会费发票预计 2026 年 1 月开出，分两期各 50%，按 2025-07-31 年度供应报告（2024 年数据）计算；2026 年的年度供应报告（2025 年数据）2026-05-31 截止，用于 2027 年会费 [PK-51]。→ **法条没有固定日历日期，由 CAA 每年确定**；2027 年会费的开票和付款日期，CAA 资源页未写，CAA 科罗拉多页对本工具打不开（❓ Q-62）。2025-11 规则加入 eco-modulation（可回收/可重复使用性好的包装费率更低）。
 - 无标签要求（本法）；减量/再生料目标通过 PRO 计划实施。
 
 ### 6. 关键日期
@@ -172,7 +174,8 @@ PRC §42081(a)(1)：行政民事罚款 **“not to exceed fifty thousand dollars
 | **2025-07-01** | 未参加计划的生产者**不得在科州销售/分销**使用 covered materials 的产品 | ✅ PK-12 |
 | 2025-07-31 | CAA 数据申报截止 | ✅ PK-15 |
 | 2025-12-09 | CAA 最终计划获批 | ✅ PK-15 |
-| 2026-01-01 | 首期会费缴纳，此后每年 | ✅ PK-14/PK-15 |
+| 2026-01-01 | 首期会费缴纳期限；此后每年按 CAA 定的日期 | ✅ PK-14/PK-15/PK-50 |
+| 2026-05-31 | CAA 年度供应报告（2025 年数据，用于 2027 年会费） | ✅ PK-51 |
 | 2029-01-01 | 起可申请指定额外 PRO | ✅ PK-12 |
 
 ### 7. 罚则（§25-17-710）✅ [PK-11]
@@ -198,6 +201,7 @@ PRC §42081(a)(1)：行政民事罚款 **“not to exceed fifty thousand dollars
     - 附录 A 列出各包装材料类型，并标注是否 “Readily Recyclable”。
 - **机构**：Maine DEP（Department of Environmental Protection）。
 - **“Stewardship Organization（SO）”**：缅因模式是 DEP **招标签约**一家 SO（不是生产者自组 PRO）。**截至 2026-10-28，SO 尚未签约**：首轮 RFP **无人投标**，DEP 已修改 RFP 送州采购办公室重新发布。✅ [PK-18]
+  - 2026-12-19 复查：DEP 2026-10-28 通讯写 “The Department will provide a new implementation timeline following the contracting process with an awarded bidder”，并说 2025、2026 年回收的材料不向市镇补偿 [PK-18]；DEP 项目页仍停在“Contracting an SO”这一步，写选定 SO 后与 SO 一起定新时间表 [PK-17]。检索未见 10-28 之后的新通讯或新时间表。→ 缅因执行日期仍待查（Q-62）。
 
 ### 2. 谁是“生产者”（§2146(1)(O)，PL 2025 c. 383 重写）✅ [PK-16]
 (1) 在缅因**实体零售店**销售的产品：
@@ -477,7 +481,7 @@ DEQ：“Failing to register or become a member of a producer responsibility org
 2. 科罗拉多条文对“品牌所有人自己委托代工”只写 licensee 的适用问题（看 CDPHE 规则 / CAA FAQ）。
 3. 收藏级展示盒能否适用“5 年以上长期保护”排除（CA、CO、ME、MD、WA），各州机构有无认定先例。
 4. 马里兰 Hallmark & Crayola 排除申请（2026-11-16）的内容与结果。
-5. 科罗拉多小生产者门槛的现行 CPI 调整数额（检索摘要约 $5,506,200，未读原文）。
+5. 科罗拉多小生产者门槛的现行 CPI 调整数额：2024-07-01 起为 $5,506,200（§4 已读规则原文转载）；2025、2026 年是否调整，2026-12-19 仍未读到官方 CCR 现行文本（Q-38）。
 6. 第三方仓配（3PL）是否算电商运输包装的“打包发货人”。
 7. 各州费率表（CAA 公布）——属执行细节，是否纳入手册待定。
 
@@ -534,4 +538,10 @@ DEQ：“Failing to register or become a member of a producer responsibility org
 | PK-47 | A | CalRecycle, SB 54 Regulations – Office of Administrative Law Approved Regulation Text（14 CCR 18980 起，169 页，本地提取文字阅读） | https://www2.calrecycle.ca.gov/Docs/Web/138757 | 2026-12-09 |
 | PK-48 | A- | 6 CCR 1007-2 Part 1 §1（含 §1.8 Producer Responsibility Authorization and Dollar Limit Exemption），LII 转载 | https://www.law.cornell.edu/regulations/colorado/6-CCR-1007-2-1 | 2026-12-09 |
 | PK-49 | A | Maine DEP Rule Chapter 428: Stewardship Program for Packaging（Word 版；effective 2024-12-25，amended 2026-03-03）——原件未公开存档，以官方来源为准 | https://www.maine.gov/sos/sites/maine.gov.sos/files/inline-files/096c428-2026-056%20(AMD).docx（缅因州务卿网站规则 Word 版，2026 年修订；未与存档版逐字比对；2026-12-13 补登） | 2026-12-09 |
+| PK-50 | A | C.R.S. §25-17-709 Producer responsibility dues（colorado.public.law 镜像） | https://colorado.public.law/statutes/crs_25-17-709 | 2026-12-19 |
+| PK-51 | A | Circular Action Alliance — Producer Resource Center（PRO 官方，科罗拉多会费与申报时间） | https://circularactionalliance.org/resources | 2026-12-19 |
+| PK-52 | A- | 6 CCR 1007-2 Part 1 §18 Producer Responsibility Regulations（Justia 转载，“Current through Register Vol. 48, No. 11, June 10, 2025”） | https://regulations.justia.com/states/colorado/1000/1007/rule-6-ccr-1007-2/part-1/part-b/section-6-ccr-1007-2-18 | 2026-12-19 |
+| PK-53 | A | CDPHE — Solid and Hazardous Waste Commission rulemaking hearings 页面 | https://cdphe.colorado.gov/shwc-rulemaking-hearings | 2026-12-19 |
+| PK-54 | A | Code of Colorado Regulations 6 CCR 1007-2 Part 1（州务卿官方 PDF，本工具打不开，待用户下载） | https://www.sos.state.co.us/CCR/6%20CCR%201007-2%20Part%201.pdf?ruleVersionId=12362&fileName=6+CCR+1007-2+Part+1 | 2026-12-19 |
+| PK-55 | A | Circular Action Alliance — Colorado Producer Guidance 2026（Revised March 2026，PRO 官方） | https://static1.squarespace.com/static/64260ed078c36925b1cf3385/t/69c43013ec3ba0263271e3c4/1774465043268/Colorado+Producer+Guidance+2026.pdf | 2026-12-19 |
 | （未读） | — | MPCA — Extended producer responsibility for packaging（Radware CAPTCHA 拦截，未绕过） | https://www.pca.state.mn.us/air-water-land-climate/extended-producer-responsibility-for-packaging | 2026-12-07 |

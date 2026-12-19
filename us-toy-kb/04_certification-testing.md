@@ -338,7 +338,7 @@
 | 规则 | 引用 | 对潮玩的触发条件 | 等级 |
 |---|---|---|---|
 | 磁体 | 16 CFR part 1262 | "subject magnet product" 指 "intended to be used for entertainment, jewelry (including children's jewelry), mental stimulation, stress relief" 并含可分离磁体的产品；hazardous magnet 指能完全放入 1501.4 小零件圆筒、且 flux index ≥ 50 kG²mm² 的磁体（§1262.2）；适用于 2022-10-21 以后生产的产品；**受 16 CFR 1250 约束的玩具豁免**（§1262.1(c)）。带吸磁底座或磁吸配件的成人摆件需要评估 | ✅ [B-31] |
-| 纽扣/硬币电池 | 15 U.S.C. 2056e；16 CFR 1263.3、1263.4 | "consumer products containing button cell or coin batteries"，例如**发光挂件、发光底座、音乐盒**；符合 1250 电池要求的 14 岁以下玩具豁免（§1263.1(c)）；锌空电池除外。**新动态**：直接最终规则 91 FR 74086（2026-11-18）把标准更新为 ANSI/UL 4200A-2026，若无重大反对意见，**2027-02-13 生效** | ✅ [B-32][B-33] |
+| 纽扣/硬币电池 | 15 U.S.C. 2056e；16 CFR 1263.3、1263.4 | "consumer products containing button cell or coin batteries"，例如**发光挂件、发光底座、音乐盒**；符合 1250 电池要求的 14 岁以下玩具豁免（§1263.1(c)）；锌空电池除外。**新动态**：直接最终规则 91 FR 74086（2026-11-18）把标准更新为 ANSI/UL 4200A-2026，若无重大反对意见，**2027-02-13 生效**；如收到重大反对意见，CPSC 须在生效日前在联邦公报公告撤回。2026-12-19 复查：评论期 2026-12-18 截止；联邦公报检索 CPSC 自 2026-11-01 起的全部文件（至 2026-12-18 一期），除这份规则外没有涉及纽扣电池的文件，未见撤回；regulations.gov 显示该文件有 3 条评论（内容未读，是否属重大反对意见不明）。生效前（2027-02-13）须再查一次 | ✅ [B-32][B-33][B-35] |
 | 含铅油漆 | 16 CFR part 1303 | 范围是消费者用油漆（1303.1(a)）、"Toys and other articles intended for use by children"（(a)(1)）、"Furniture articles for consumer use"（(a)(2)）。**成人摆件若不属于儿童用品或家具，一般不在范围内**。注意：清单脚注 [1] 说明禁令类规则是否需要认证见 78 FR 28080 | ✅ [B-34] |
 | 玩具、仿真枪 | 16 CFR part 1272 | 仅当潮玩带仿真枪配件时适用 | ✅（列表）|
 | 服装纺织品可燃性 | 16 CFR part 1610 | 公仔娃衣、毛绒外衣如果作为服装销售才适用（一般不适用）；成人服装按 1610.1(d) 享受执法裁量 | ✅（列表）|
@@ -410,5 +410,6 @@
 | B-30 | ✅ A | CPSC: Rules Requiring a GCC – General Use Products | https://www.cpsc.gov/Business--Manufacturing/Testing-Certification/Lab-Accreditation/Rules-Requiring-a-General-Certificate-of-Conformity |
 | B-31 | ✅ A | 16 CFR 1262.1、1262.2（LII） | https://www.law.cornell.edu/cfr/text/16/1262.1 ；https://www.law.cornell.edu/cfr/text/16/1262.2 |
 | B-32 | ✅ A | 16 CFR 1263.1（LII） | https://www.law.cornell.edu/cfr/text/16/1263.1 |
-| B-33 | ✅ A | Button Cell or Coin Batteries DFR, 91 FR 74086（2026-11-18）（FR API 元数据） | https://www.federalregister.gov/api/v1/documents/2026-23435.json |
+| B-33 | ✅ A | Button Cell or Coin Batteries DFR, 91 FR 74086（2026-11-18）（FR API 元数据；2026-12-19 复读：effective_on 2027-02-13，comments_close_on 2026-12-18，无更正或撤回记录） | https://www.federalregister.gov/api/v1/documents/2026-23435.json |
 | B-34 | ✅ A | 16 CFR 1303.1（LII） | https://www.law.cornell.edu/cfr/text/16/1303.1 |
+| B-35 | ✅ A | Federal Register API：CPSC 文件列表（2026-11-01 以后，按 “button cell” 检索仅 1 份；全部 CPSC 文件最新至 2026-12-18），2026-12-19 读 | https://www.federalregister.gov/api/v1/documents.json?conditions[agencies][]=consumer-product-safety-commission&order=newest |

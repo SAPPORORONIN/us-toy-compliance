@@ -202,6 +202,7 @@
   - ✅ RCW 70A.430.060：含高优先级化学品的儿童产品制造商须**每年**通知 Ecology（化学品名称/CAS、产品描述、功能、每件含量）。〔ST-12〕
   - ✅ WAC 173-334-080：有意添加的 CHCC 超过 PQL 即须报告；污染物超过 100 ppm 须报告（有生产控制程序并尽职尽责的可免）；可由行业协会代报。〔ST-13〕
   - ✅ Ecology 页面：报告通过 HPCDS 系统提交，**2026 年产品的报告截止 2027-01-31**；CSPA“Limits the presence of lead, cadmium, phthalates, and flame retardants”。〔ST-14〕
+  - ✅ 2026-12-19 复查：WAC 173-334-100(1) 写 “On January 31, 2019, and annually thereafter”，(1)(c) 写 2020 年起每年 1 月 31 日的报告覆盖上一日历年销售；Ecology 报告页写 “Reports are due Jan. 31 each year”，9 月 15 日起可提交。→ **每年 1 月 31 日**，报上一日历年。〔ST-74〕〔ST-75〕
 - **Safer Products for Washington（RCW 70A.350）**：不以年龄划界，可能涉及一般消费品中的 PFAS、邻苯等；本次未读一手文本，❓。
 - **对 14+ 收藏品**：CSPA 不直接适用（<12）；但若被认定为“toy”（供儿童玩耍），则 90/40/1000（合计）ppm 全部适用。
 
@@ -248,6 +249,7 @@
 - ✅ OHA 页面〔ST-24〕：
   - 范围：“marketed to or intended for children under 12 years of age”。
   - **双年度报告（Biennial Notice）**：含 HPCCCH 达到 de minimis（有意添加 ≥PQL；污染物 ≥100 ppm）的产品须通过 HPCDS 报告；2026 报告期起按“brand name, product model”报告，覆盖 2024–2025 年销售，截止 **2026-01-31**。
+  - ✅ 2026-12-19 复查：OAR 333-016-2060(4) 写 “manufacturer reports are due on January 31st of even numbered years”，覆盖前两年的通知期（现行版 PH 119-2024，2025-01-01 生效；LII 转载）。→ 下一期 **2028-01-31**，覆盖 2026–2027 年销售。OHA 页面本身没写下一期日期。〔ST-76〕
   - **移除/替代义务（OAR 333-016-3010）**：适用于“mouthable”、儿童化妆品、以及供 **3 岁以下**儿童的产品；同一产品类别+化学品被报告三次后，在第四个双年度通知期的 1 月 31 日生效，除非已申请替代、豁免或 waiver。
   - 员工 ≤25 人的制造商可申请两年延期。
 - **对 14+ 收藏品**：不适用（<12）。
@@ -419,7 +421,7 @@
 | CA | AB 652 PFAS juvenile products（H&SC 108945） | designed for <12；**现行为封闭清单，不含玩具** | 禁售：有意添加 PFAS **或总有机氟 ≥100 ppm**；DTSC 注册 2029-07-01 / 执法 2030-07-01（AB 347 原文 ✅ ST-44） | 2023-07-01 | 否 | ST-40 ✅（2021 原文）；ST-42、ST-43 ✅（现行文字，镜像）；AB 347 🟡 |
 | CA | 玩具邻苯法（H&SC 108935–108939） | “toy” 无数字年龄；DINP / DIDP / DnOP 仅 <3 岁可入口产品 | DEHP / DBP / BBP ≤0.1%（所有玩具和儿童护理用品）；DINP / DIDP / DnOP ≤0.1%（<3 岁可入口） | 2009-01-01 | 🟡 条文无年龄上限；是否被联邦优先待律师确认（据称有 2008 AG 信，原文未见） | ST-41 ✅（2007 原文）；ST-42、ST-43 ✅（现行文字一致） |
 | CA | **首饰铅镉法 H&SC 25214.1–25214.4.2** | ⭐ **children = under 15**；成人首饰另有限值 | 儿童首饰：铅 100 / 涂层 90 ppm、镉 300 ppm / 可溶 75 ppm；成人首饰：塑料铅 <200、金属与涂层 <500 ppm；合规证书 | 2020-06-01（现行版） | **是**（成人首饰限值不分年龄；14 岁仍属“儿童”） | ST-35 ✅ |
-| WA | CSPA RCW 70A.430 / WAC 173-334 | <12（WAC“child” under twelve） | 禁：铅 90、镉 40、邻苯合计 1000 ppm；5 种阻燃剂 >1000 ppm；CHCC 年报 | 2009-07-01 / 2017-07-01；2026 年产品报告截止 2027-01-31 | 否（除非被认定为 toy） | ST-09–ST-14 ✅ |
+| WA | CSPA RCW 70A.430 / WAC 173-334 | <12（WAC“child” under twelve） | 禁：铅 90、镉 40、邻苯合计 1000 ppm；5 种阻燃剂 >1000 ppm；CHCC 年报 | 2009-07-01 / 2017-07-01；每年 1 月 31 日报上一年产品（2026 年产品截止 2027-01-31） | 否（除非被认定为 toy） | ST-09–ST-14 ✅ |
 | VT | 18 V.S.A. ch. 38A | <12 | CHCC 年度通知，$200/份 | 每年 8 月 31 日 | 否 | ST-15–ST-17 ✅ |
 | VT | 9 V.S.A. §2494e–f PFAS | <12，婴幼儿清单（不含玩具） | 禁售有意添加 PFAS | 2026-01-01；TOF 门槛 2027-07-01 起 50 ppm | 否 | ST-18, ST-19 ✅ |
 | ME | 38 MRSA ch. 16-D | <12 | 优先化学品（BPA、邻苯、镉、汞、砷、甲醛、PFOS 等）30 天内报告 + 缴费；BPA 部分禁售 | 2011–2020 各规则 | 否 | ST-20, ST-21 ✅ |
@@ -532,4 +534,7 @@
 | ST-71 | A | M.G.L. c. 94B §1 Definitions | https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXV/Chapter94B/Section1 | 2026-12-11 |
 | ST-72 | A | Wis. Admin. Code ch. ATCP 139 Consumer Product Safety（已读 139.01–139.055 及 139.06 前段；139.055 history 至 Register August 2009 No. 644） | https://docs.legis.wisconsin.gov/code/admin_code/atcp/090/139 ；https://docs.legis.wisconsin.gov/document/administrativecode/ATCP%20139.055 | 2026-12-11 |
 | ST-73 | A- | Tex. Health & Safety Code §501.001、501.002、501.022、501.0231、501.023（texas.public.law 非官方转载，“Verified: May 26, 2025”；官方页面只返回导航） | https://texas.public.law/statutes/tex._health_&_safety_code_title_6_subtitle_d_chapter_501 | 2026-12-11 |
+| ST-74 | A | WAC 173-334-100 When must manufacturers report and for what time period?（州议会官网，history 至 WSR 11-16-008） | https://lawfilesext.leg.wa.gov/Law/WAC/WAC%20173%20%20TITLE/WAC%20173%20-334%20%20CHAPTER/WAC%20173%20-334%20-100.htm | 2026-12-19 |
+| ST-75 | A | WA Ecology: Children's Safe Products Act reporting | https://ecology.wa.gov/regulations-permits/reporting-requirements/childrens-safe-products-act-reporting | 2026-12-19 |
+| ST-76 | A- | OAR 333-016-2060 Notification Requirements（LII 转载，history 至 PH 119-2024，2025-01-01 生效） | https://www.law.cornell.edu/regulations/oregon/Or-Admin-Code-SS-333-016-2060 | 2026-12-19 |
 | ST-63 | A | NYSDEC, Toxic Chemicals in Children's Products Program: Chemicals and Practical Quantitation Limits Under Consideration, Draft Update, Feb. 2023（115 页；“Not a Final Agency Determination”）——原件未公开存档，以官方来源为准 | https://dec.ny.gov/sites/default/files/2026-06/nystccpchemicallist.pdf | 2026-12-11 |

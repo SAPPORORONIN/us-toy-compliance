@@ -1,6 +1,6 @@
 # 19 联邦 TSCA 化学品规则（EPA）：持久性有毒物质禁令、PFAS 申报、复合木材甲醛、进口认证
 
-截至：2026-12-08
+截至：2026-12-08；§3 申报期起点 2026-12-19 复查
 来源 ID 前缀 **TS-**，见文末。标记：✅ 已读一手原文；🟡 仅二手来源；❓ 未查到 / 待核。
 
 ---
@@ -10,7 +10,7 @@
 1. 本文件所列 TSCA 规则的条文**不以儿童或年龄为适用条件**，适用对象是化学品本身以及含该化学品的“product”或“article”。
 2. **PIP (3:1)**：含 PIP (3:1) 的物品，**2024-10-31 之后禁止加工**，**2026-10-31 之后禁止在商业中分销**（另有例外，§2.2）。✅
 3. **decaBDE**：含 decaBDE 的产品或物品，**2022-01-06 之后禁止在商业中分销**（另有例外，§2.1）。✅
-4. **PFAS 申报（TSCA §8(a)(7)）**：2011-01-01 至 2022-12-31 之间进口过含 PFAS 的物品的，属于申报义务人；申报窗口**最早于 2027-01-31 开始**（§3）。✅
+4. **PFAS 申报（TSCA §8(a)(7)）**：2011-01-01 至 2022-12-31 之间进口过含 PFAS 的物品的，属于申报义务人；申报窗口**最早于 2027-01-31 开始**；2026-12-19 复查未见 EPA 通知或实体修订终稿，按条文起点就是 2027-01-31（§3）。✅
 5. **复合木材甲醛（TSCA Title VI）**：含硬木胶合板、中密度纤维板、刨花板的成品适用排放标准、标签和进口记录要求（§4）。✅
 
 ## 适用范围
@@ -59,7 +59,7 @@
 - **申报时间（2026-04-13 修订，91 FR 18789）** —— 705.20：
   - 一般申报人：申报期自 **2027-01-31** 或 EPA 在联邦公报公布日期后 60 天（**取较早者**）开始，持续 **6 个月**
   - **仅以物品进口商身份申报、且属于小型制造商（40 CFR 704.3 定义）的**：同一起点，持续 **12 个月**
-  - EPA 表示将在联邦公报公布申报期日期
+  - EPA 表示将在联邦公报公布申报期日期（2026-12-19 复查：未见，起点按 2027-01-31，见下文 705.20 一条）
 - **记录**：保留与申报信息相关的记录，自申报期最后一天起 **5 年** —— 705.25
 - **违法后果**：未按要求申报或保存记录，属 TSCA §15(3) 违法，适用 §16 民事罚款和刑事追诉 —— 705.1(b)（罚款金额本库未查，❓）
 
@@ -91,7 +91,9 @@
   - § 705.18(a)：进口含 PFAS 物品的进口商可用简化表格，报告 2011-01-01 以来每年在物品中进口的 PFAS，限于已知或可合理获知的信息。
 - **705.20 申报期**（91 FR 18789，2026-04-13）[TS-07]：
   - 一般申报期始于 **2027-01-31 或 (c) 款所述日期后 60 天，以较早者为准**，为期 6 个月；只作为物品进口商申报、且属小型制造商的，为期 12 个月。
-  - (c) 款原文：“EPA intends to publish a document in the Federal Register announcing the submission period date and revising or removing this paragraph (c).” 截至 2026-12-09，eCFR 现行文本仍保留 (c) 款。本库未检索到 EPA 宣布申报期日期的通知（❓）。
+  - (c) 款原文：“EPA intends to publish a document in the Federal Register announcing the submission period date and revising or removing this paragraph (c).” 截至 2026-12-09，eCFR 现行文本仍保留 (c) 款。
+  - ✅ 2026-12-19 复查：91 FR 18786 规则摘要写申报期始于 2027-01-31，或“forthcoming final rule”（对实体要求的修订）生效后 60 天，以较早者为准 [TS-08]。联邦公报 API 按 40 CFR 705 检索 EPA 文件，2026-04-13 这份之后没有新文件；对应的修订只有 2025-11-13 的拟议规则（FR Doc 2025-19882），终稿未发布；2026-04-14 之后也没有提到 PFAS 申报期的 EPA 文件 [TS-09]。即使终稿今天发布并立即生效，60 天后也已晚于 2027-01-31。→ **除非 EPA 再修改规则，申报期从 2027-01-31 开始**：一般申报人 6 个月，只作为物品进口商申报的小型制造商 12 个月。
+  - EPA 的 TSCA 8(a)(7) 专题页（最后更新 2026-04-16）仍写 2026-10-13 / 2027-04-13 的旧截止日，没有反映 2026-04 规则后的日期 [TS-10]；以规则条文为准。
 - **PIP (3:1) 条文差异**（40 CFR 751.407，eCFR 直读复核）[TS-06]：
   - (a)(2)(x) 禁令写的是 2034-11-20 之后禁止用于 “new commercial electronic equipment” 等的零件。
   - (e)（Downstream notification）规定的 SDS / 标签措辞中，(10) 写的是 “new commercial electronic equipment, and new consumer electronic equipment before November 20, 2034”。
@@ -107,7 +109,7 @@
 
 1. ~~TSCA §16 民事罚款的现行金额~~ ✔ 2026-12-09（§5A）
 2. ~~LCPFAC SNUR 进口物品条款~~ ✔ 2026-12-09（§5A）。其他涉及进口物品的 SNUR 未逐一查
-3. ~~705 “importer” 定义~~ ✔（未单设定义，见 §5A）；EPA 宣布申报期日期的联邦公报通知：截至 2026-12-09 未见 ❓
+3. ~~705 “importer” 定义~~ ✔（未单设定义，见 §5A）；~~EPA 宣布申报期日期的联邦公报通知~~ ✔ 2026-12-19：未见通知，也未见实体修订终稿，按 705.20 申报期从 2027-01-31 开始（§3）
 4. ~~PIP (3:1) 差异~~ 已用 eCFR 复核，记录于 §5A；含义 ❓
 
 ---
@@ -123,3 +125,6 @@
 | TS-05 | A | eCFR 40 CFR 19.4（民事罚款通胀调整表） | https://www.ecfr.gov/current/title-40/chapter-I/subchapter-A/part-19/section-19.4 | 2026-12-09 |
 | TS-06 | A | eCFR 40 CFR 721.10536、751.407 | https://www.ecfr.gov/current/title-40/part-721/section-721.10536 ；https://www.ecfr.gov/current/title-40/part-751/section-751.407 | 2026-12-09 |
 | TS-07 | A | eCFR 40 CFR 705.3、705.18、705.20 | https://www.ecfr.gov/current/title-40/part-705 | 2026-12-09 |
+| TS-08 | A | Federal Register API：2026-07062 Modification to the Start of the Submission Period for PFAS Reporting（91 FR 18786，2026-04-13）元数据和摘要 | https://www.federalregister.gov/api/v1/documents/2026-07062.json | 2026-12-19 |
+| TS-09 | A | Federal Register API：EPA 关于 40 CFR 705 的文件列表（共 9 份，最新 2026-04-13） | https://www.federalregister.gov/api/v1/documents.json?conditions[agencies][]=environmental-protection-agency&conditions[cfr][title]=40&conditions[cfr][part]=705&order=newest | 2026-12-19 |
+| TS-10 | A | EPA: TSCA Section 8(a)(7) Reporting and Recordkeeping Requirements for PFAS（Last updated April 16, 2026） | https://www.epa.gov/assessing-and-managing-chemicals-under-tsca/tsca-section-8a7-reporting-and-recordkeeping | 2026-12-19 |

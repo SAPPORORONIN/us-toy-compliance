@@ -1,6 +1,6 @@
 # 07c 州毛绒玩具法（Stuffed Toy Laws）—— 毛绒类潮玩专项
 
-截至：2026-12-07（主研究亲自读取）
+截至：2026-12-07（主研究亲自读取）；2026-12-19 复查俄亥俄年报频率、马萨诸塞许可续期（§1、§3）
 来源：本文件来源 ID 前缀 **ST2-**，见文末。
 
 ---
@@ -11,7 +11,7 @@
 |---|---|---|---|---|
 | **俄亥俄 OH** | “**any article intended for use as a plaything or for an educational or recreational purpose** that is wholly or partially stuffed” —— **没有年龄或“儿童”限定** | 进口商、制造商、批发商**注册**；每件须有**法定标签**（填充物成分 + 注册号）；填充材料须在州指定实验室**测试**；**年报数量并按每件 $0.04 缴费**；违法为轻罪 | ⚠️ **很可能覆盖**：条文按“玩物 / 娱乐用途”定义，不看年龄 | ✅ |
 | **宾夕法尼亚 PA** | “All items intended for **children** to utilize in play that has filling content”（州劳工与工业部 FAQ） | 制造或进口进入 PA 须**注册**（每个工厂一个号）；须**寄送样品** + **实验室报告**（美国本土实验室或 CPSC 认可实验室，测可燃性等）；白色法定标签须写 “All New Material” / “All Recycled Material” / “Blend of New and Recycled Material” + PA 注册号；每年续期 | 仅在被认定为儿童玩物时（“children”，未给数字年龄） | ✅ |
-| **马萨诸塞 MA** | “any article intended for use by **infants or children** as a toy and which is filled with any filling material” | 制造和销售须**取得 DPH 许可证**（每个设施 $300 🟡）；法定标签；材料须为新料、不含有害化学物；含动物源填充物须消毒 | 仅在被认定为儿童玩具时（未给数字年龄） | ✅ 定义；🟡 费用 |
+| **马萨诸塞 MA** | “any article intended for use by **infants or children** as a toy and which is filled with any filling material” | 制造和销售须**每年取得 DPH 许可证**（每个设施 $300/年 ✅）；法定标签；材料须为新料、不含有害化学物；含动物源填充物须消毒 | 仅在被认定为儿童玩具时（未给数字年龄） | ✅ |
 
 > 💡 关键点：
 > 1. **俄亥俄是唯一一个按字面不分年龄的**。成人收藏毛绒、毛绒挂件只要是“玩物或娱乐用途”，都可能需要俄亥俄注册和法定标签。
@@ -35,6 +35,7 @@
   - (A) 注册的制造商、批发商须在销售前，把产品的**材料成分**送到 superintendent 指定的实验室测试分析。
   - (B) 每件出售的毛绒玩具都须贴标签，写明**填充物成分**、**注册号**及其他要求的识别信息。
 - **年报与缴费** ORC 3713.06 [ST2-04]：进口到俄亥俄或在俄亥俄制造、用于零售的，**每年报告数量**，并按**每件 4 美分**缴费；须保存记录。
+  - ✅ 2026-12-19 复查频率：ORC 3713.06 标题写 “Biannual report”，但 (A) 款正文是每年一次；实施规则 OAC 4101:6-1-03 写 “shall make a report to the director every twelve months”，缴费与报告同时进行。→ **每年一次**。两处都**没有日历截止日**；注册 “shall expire one year from the date of issuance and is renewable annually”。报告是否按注册周年日计，规则未写（❓ Q-62）。[ST2-04][ST2-12]
 - **主管部门可接受他州标签**：ORC 3713.04(B)(2) 允许在对等基础上接受他州的标签和实验室分析 [ST2-05]
 - **罚则** ORC 3713.99 [ST2-06]：违反 3713.02(A)(B)(D) 为四级轻罪；虚假标签（(C)）为三级轻罪；收到通知后继续违法，每日最高罚 $500。
 
@@ -73,6 +74,12 @@
 - ✅ **定义**（105 CMR 620.001）：“Stuffed Toy means any article intended for use by infants or children as a toy and which is filled with any filling material. All materials used in stuffed toys shall be new and free from dangerous or harmful chemicals or other substances. Manufacturers using filling material in stuffed toys containing products of animal origin shall have said material sterilized in accordance with Massachusetts law.” [ST2-10]
 - ✅ 标签（Label）定义：须附在软垫家具、床上用品和 stuffed animals 上的标签，样式见 IABFLO 网站 [ST2-10]
 - 🟡 DPH 许可：每个生产设施单独申请，申请时附法定标签或样标，每份 $300（检索摘要，未读申请表原文）[ST2-11]
+- ✅ **许可期限与续期**（2026-12-19 复查）：
+  - 法条 M.G.L. c.94 §271：制造商 “shall annually obtain a manufacturer's license from the department”；批发商、填充料供应商同样每年取得；州外向马萨诸塞发货的须先取得许可。条文未写到期日。[ST2-20]
+  - 州费率规章 801 CMR 4.02（公共卫生部一节）第 (10) 项：“Bedding and Upholstered Furniture And Stuffed Toys 300 annual”。[ST2-21]
+  - mass.gov 申请页：每个生产设施单独申请、单独缴费，费用 $300；“Your license is still valid one month after the expiration date”。[ST2-22]
+  - 105 CMR 620.004 只写许可证须张贴备查，没有期限或费用条款（Mass Register 1322，2016-09-23 生效，LII 转载）。[ST2-23]
+  - → **每年续一次，每年 $300（按设施）**；到期日按各自许可证，规章没有统一日期。
 - ⚠️ 注意定义里写的是“materials … shall be **new**”—— 💡 等于要求填充物用新料。
 - ✅ **法条 M.G.L. c.94 §270**（2026-12-10 读）[ST2-18]：
   - “''Stuffed toy'', any article intended for use by infants or children as a toy and which is filled with or contains any cotton, wool or kapok fibers, garnetted clippings, hair, feathers or down or any other material or chemicals.”
@@ -124,7 +131,7 @@
 
 ## 待查
 1. 俄亥俄实施规则（OAC 1301:3 系列）中关于再生材料、标签格式的条文原文。
-2. 马萨诸塞 DPH 许可费用与续期规则原文。
+2. ~~马萨诸塞 DPH 许可费用与续期规则原文~~ ✔ 2026-12-19（§3：每年取得，$300/年/设施）。
 3. 玩具协会《stuffed toy licensing and labeling laws》汇总，确认是否只有这三州。
 4. 俄亥俄对“成人收藏毛绒”的执法实践（是否有书面解释）。
 
@@ -150,4 +157,8 @@
 | ST2-17 | A | Pennsylvania Stuffed Toy Manufacturing Act, Act of Jul. 25, 1961, P.L. 857, No. 372（州议会官网 PDF，4 页，含 2024 年 P.L.417, No.30 修订）——原件未公开存档，以官方来源为准 | https://www.legis.state.pa.us/WU01/LI/LI/US/PDF/1961/0/0372..PDF（用户下载） |
 | ST2-18 | A | M.G.L. c.94 §270 Definitions applicable to Secs. 270 to 277（马萨诸塞州议会官网，2026-12-10 读；页面无修订日期） | https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXV/Chapter94/Section270 |
 | ST2-19 | A | 105 CMR 620.000 Bedding, Upholstered Furniture and Related Products（5 页全文）——原件未公开存档，以官方来源为准 | https://www.mass.gov/regulations/105-CMR-62000-bedding-upholstered-furniture-and-related-products（官方链接 2026-12-13 补登） |
+| ST2-20 | A | M.G.L. c.94 §271 Licenses（马萨诸塞州议会官网，2026-12-19 读；页面无修订日期） | https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXV/Chapter94/Section271 |
+| ST2-21 | A | 801 CMR 4.00 Rates（州务卿规章出版物 PDF，2026-12-19 读第 4.02 节公共卫生部费率；文件未显示版本日期） | https://www.sec.state.ma.us/reg_pub/pdf/800/801004.pdf |
+| ST2-22 | A | mass.gov: Apply for a license to manufacture and sell stuffed toys, bedding, upholstered furniture, and related products（2026-12-19 读页面本身） | https://www.mass.gov/how-to/apply-for-a-license-to-manufacture-and-sell-stuffed-toys-bedding-upholstered-furniture-and-related-products |
+| ST2-23 | A- | 105 CMR 620.004 Licensing（LII 转载，Mass Register 1322，2016-09-23 生效；2026-12-19 读） | https://www.law.cornell.edu/regulations/massachusetts/105-CMR-620-004 |
 | ST2-14 | A | 34 Pa. Code Chapter 47 Subchapter H Stuffed Toys（§§ 47.311–47.322，Pennsylvania Code & Bulletin 官网），2026-12-10 读；另有官网打印件，原件未公开存档，以官方来源为准 | https://www.pacodeandbulletin.gov/Display/pacode?file=/secure/pacode/data/034/chapter47/subchapHtoc.html |
