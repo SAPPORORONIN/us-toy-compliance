@@ -73,7 +73,12 @@
   - (a) 本分部授权按 ICAO Technical Instructions、IMDG Code、Transport Canada TDG Regulations、IAEA Regulations 托运和运输危险材料，“with certain conditions and limitations”。
   - (b) 按国际规则运输的，须符合该国际规则，“and (2) Must conform to all applicable requirements of this subpart”。
   - (c) 被 HMR 列为危险材料、但被国际规则豁免的，须按 HMR 全部适用要求运输。
-  - 本次只读了 171.22 开头的 (a)–(e)。其后各款的具体条件，以及 171.1 适用范围原文，未读。
+  - 2026-12-09 只读了 (a)–(e)；**2026-12-19 补读 (f)–(g) 和 171.1**（Q-46）[LB-03]：
+  - 171.22(f)(1)：**进口商**须向托运人和美国入境口岸的货运代理及时、完整地**书面**提供本分章对该货物的要求；(f)(2) 托运人须向美国首程承运人提供 §172.204 的托运人证明；(f)(3) 运输单证信息和包件标记须用**英文**，可中英双语；(f)(4) 运输单证副本须保存（§172.201(e)）。
+  - 171.22(g)：在美国境内运输时还须满足应急响应信息（172 G 分部）、培训（172 H 分部，含按国际规则的岗位培训）、安保（172 I 分部）、事故报告（171.15、171.16）、出口包装通用要求（173.24、173.24a、173.28）、注册（107 G 分部）。171.22 本身没有提锂电池。
+  - 171.1(b)：HMR 适用于托运、促使运输或运输危险材料并负责“运输前职能”的每个人；(b)(10) 原文 “For each person importing a hazardous material into the United States, providing the shipper with timely and complete information as to the HMR requirements that will apply to the transportation of the material within the United States.” 171.1(d) 列出不适用 HMR 的情形，含受美国邮政法规管辖的事项。eCFR 页面 “up to date as of 12/17/2026”。
+  - 锂电池按国际规则运输时的具体条件在 171.24、171.25：171.24(d)(1)(ii) “Lithium metal cells and batteries (UN3090) and lithium ion cells and batteries (UN3480) are forbidden for transport as cargo aboard passenger-carrying aircraft”；(d)(1)(iii) 每年不超过 100 个、未经 UN 38.3 型号验证的小批量或原型锂电池，空运前须经 PHMSA 批准；171.25(b)(3) 海运按 IMDG 特殊规定 188 标记。
+  - 💡 对潮玩进口商：171.1(b)(10) 和 171.22(f)(1) 都把“向境外托运人书面告知美国要求”放在**进口商**身上。
 - **培训**（49 CFR 172.702、172.704）：
   - 危险材料雇主须确保每名 hazmat employee 接受培训并经测试（172.702(a)、(d)）。
   - 培训内容包括一般认知、岗位专项、安全、安保意识（172.704(a)）；新员工的安保意识培训须在入职后 90 天内完成。
@@ -90,7 +95,7 @@
 - 💡 评审时确认电芯 / 电池按 §2 完成分类与测试，并按 §3–§5 确认包装方式或适用的例外。
 
 ## 7. 本文件未覆盖 / 待查 ❓
-1. ~~国际运输入境~~ 部分 ✔ 2026-12-09（§6A，171.22 前几款）；171.1 及 171.22 其余条件 ❓
+1. ~~国际运输入境~~ ✔ 2026-12-09 / 12-19（§6A，171.1、171.22 全文及 171.24、171.25 锂电池条件）
 2. ~~第 172 部分 H 分部培训和罚款金额~~ ✔ 2026-12-09（§6A）
 3. 空运的 ICAO 技术细则、海运的 IMDG 规则（国际规则，不是美国法律本身）
 4. 常见纽扣电池（如 CR2032）的锂含量数值（条文未列，本库未查）
@@ -103,3 +108,4 @@
 |---|---|---|---|---|
 | LB-01 | A | 49 CFR 173.185 Lithium cells and batteries，LII 转载 eCFR | https://www.law.cornell.edu/cfr/text/49/173.185 | 2026-12-08 |
 | LB-02 | A | eCFR 49 CFR 171.22、172.702、172.704、107.329 | https://www.ecfr.gov/current/title-49/part-172/section-172.704 （其余同格式） | 2026-12-09 |
+| LB-03 | A | eCFR 49 CFR 171.1（up to date as of 12/17/2026）、171.22(f)–(g)、171.24、171.25 | https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-171/subpart-A/section-171.1 （171.22–171.25 见 https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-171/subpart-C） | 2026-12-19 |

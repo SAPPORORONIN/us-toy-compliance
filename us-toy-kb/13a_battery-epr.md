@@ -26,14 +26,14 @@
 | **康涅狄格 CT** | **2027-01-01** | 2028-07-01 | 2028-01-01 标生产者；2030-01-01 标化学成分等 | ✅（官方摘要） |
 | **科罗拉多 CO** | 2027-08-01 | 2029-07-01 | **2028-01-01 同时标生产者 + 化学成分 + 不得作生活垃圾**（比 WA / CT 早两年要求化学成分） | ✅ 原文（2026-12-08） |
 | **内布拉斯加 NE** | 2028-01-01 | 2028-01-01（零售商以名单为准） | 2028-01-01 标生产者；2029-01-01 标化学成分等 | ✅ 原文（2026-12-09） |
-| **威斯康星 WI** | 2027-01-01 前须入会 | — | — | ✅ DNR 页面 |
+| **威斯康星 WI** | 2027-01-01 前须入会 | — | 2027-01-01 标生产者；2029-01-01 标化学成分等 | ✅ DNR 页面 + 法案登记文本 |
 | **佛蒙特 VT** | 已实施 | 2026-01-01 | — | ✅ 原文 |
 | **缅因 ME** | 首个计划获批后 180 天 | — | 首个计划获批 2 年后；2030-01-01 起纳入内置电池 | ✅ 原文 |
 | **俄勒冈 OR** | 计划 2029-07-01 前运行 | — | — | ✅ 法案登记版 |
 | **加州 CA（内置电池产品）** | — | — | 产品须标品牌 + 电池化学成分（或放官网） | ✅（2026-01-01 起收费） |
 | **加州 CA（可拆卸电池）** | 法规制定中 | — | — | ✅ 状态 |
 | 华盛顿特区、纽约 | 见 §6 | | | ✅ / ◐ |
-| 肯塔基 | 未查 | | | ❓ |
+| 肯塔基 KY | 自愿参加，无销售禁令 | — | 只对参加者 | ✅ 法案文本 |
 
 ## 适用范围
 
@@ -153,10 +153,10 @@ CalRecycle 官方页 [BT-10]：
 | **佛蒙特 VT** | 10 V.S.A. ch. 168（2023 No. 152 修订，2024-07-01 生效） | “Battery-containing product” = “an electronic product that contains primary or rechargeable batteries that are easily removable or is packaged with rechargeable or primary batteries”；“easily removable” = 不用工具或用常见家用工具可取下；不易拆卸的电池不属于 primary / rechargeable battery | 生产者须加入获批计划（§7582）；零售商自 **2026-01-01** 起不得销售未入会或未获豁免生产者的产品（§7584，含库存例外）；2026-01-01 后新进入的充电电池 / 含电池产品生产者须先通知主管部门 | 本次读取文本中未见标识条款 | [BT-19] | ✅ |
 | **华盛顿特区 DC** | D.C. Code § 8-771.01 起 | “Battery-containing product” = “a product that contains or is packaged with a rechargeable or primary battery”。排除项为：受管电子设备；电池由已入会生产者供应并书面证明的产品；部分医疗器械；机动车部件。**定义中未见“不易拆卸”排除** | 所有在 DC 销售（含零售、批发、B2B、网上）的 covered battery 和 covered battery-containing product 生产者须为电池管理组织成员（§8-771.02(a)）；只销售 2021-10-01 前进口产品的除外 | 本次未见 | [BT-20] | ✅ |
 | **纽约 NY** | ECL Article 27, Title 18（2010 年立法，DEC 页面称 2025 年修订） | DEC 页面：法律覆盖充电电池（含电池组、电动滑板车和电助力自行车电池）；**不覆盖一次性电池**，也不覆盖 “batteries for memory backup that is an integral component of an electronic device” 等；零售商销售充电电池或含充电电池产品的，须回收消费者交回的旧充电电池 | DEC 页面只写明充电电池制造商须出资回收；未写含电池产品生产者的入会义务 | 页面未提及 | [BT-21] | ◐（2025 修订法条原文未读） |
-| **威斯康星 WI** | 2025 Wisconsin Acts 170、171（s. 287.175 Wis. Stats.） | DNR 页面：“The law only applies to batteries intended or designed to be easily removed from products using common household tools. Products with batteries that cannot be easily removed are not covered by the law.” | DNR 页面：“Producers that have not joined a battery stewardship organization by Jan. 1, 2027, cannot sell covered batteries or battery-containing products in Wisconsin.”；2028-01-01 起多类电池禁止填埋 | 页面未提及 | [BT-22] | ✅（主管机构页面；法条原文未读） |
+| **威斯康星 WI** | 2025 Wisconsin Acts 170、171（s. 287.175 Wis. Stats.） | DNR 页面：“The law only applies to batteries intended or designed to be easily removed from products using common household tools. Products with batteries that cannot be easily removed are not covered by the law.” | DNR 页面：“Producers that have not joined a battery stewardship organization by Jan. 1, 2027, cannot sell covered batteries or battery-containing products in Wisconsin.”；2028-01-01 起多类电池禁止填埋 | 2026-12-19 读 AB 713 登记文本 [BT-30]：(2)(b) 2027-01-01 起电池须标生产者；(2)(c) **2029-01-01** 起须标化学成分和 “should not be disposed of as household waste”（DNR：小于 0.5 英寸的除外） | [BT-22][BT-30] | ✅（DNR 页面 + 法案登记文本；s. 287.175(1)(a) “Battery containing product” = “a product that contains or is packaged with a covered battery”，(1)(d) covered battery 须 “capable of being easily removed, using common household tools”；(12)(a) 每次违法罚没 ≤$7,000，(12)(d) “A retailer is not subject to any penalty under this section.”；立法机构现行条文页未能打开核对，Act 号来自 DNR） |
 | **缅因 ME** | 38 M.R.S. § 1617（PL 2025, c. 608） | “Embedded battery” = 含于产品中、不打算或未设计为易拆卸的电池；**2030-01-01 前** covered battery 不含 embedded battery，**2030-01-01 起包括**。另：自 **2027-03-01** 起（该款 2030-01-01 废止），入会生产者销售含内置电池的产品，须每年向计划运营方提供该电池和产品的信息 | 首个电池管理计划获批后 **180 天**起，未入会生产者不得销售 covered battery 或 covered battery-containing product（具体日期取决于批准日） | 首个计划获批 **2 年后**：半英寸及以上的电池须标生产者、化学成分和不得作生活垃圾 | [BT-23] | ✅ |
 | **俄勒冈 OR** | HB 4144（2026，登记版 13 页） | “Battery-containing product” = 含有或附带 covered battery 的产品（受管电子设备除外）；covered battery 排除 “not intended or designed to be easily removable from the product” 的电池 | §3：covered producer 不参加电池生产者责任组织的，不得销售 covered product；计划须在 **2029-07-01** 前运行 | 本次读取文本中未见 | [BT-24] | ✅（法案登记版；签署日期未在文本中核对） |
-| 肯塔基 | 据报道为自愿参加 | 检索摘要 | — | — | — | ❓（未查） |
+| 肯塔基 KY | SB 49（2026 Acts ch. 87，2026-04-10 签署），在 KRS ch. 224 第 50 分章新增两节 | covered battery 排除 “In a product that is not intended or designed to be easily removable from the product”；battery-containing product = 含有或附带 covered battery 的产品（电脑、电视、游戏机等除外） | **生产者参加是自愿的**（“voluntary battery stewardship organizations”），**无销售禁令**；**2027-06-30** 起禁止把 covered battery 放进生活垃圾或回收容器；主管机构 2027-03-31 前建立计划 | 参加计划的制造商须在电池上标身份、化学成分、不得作生活垃圾 | [BT-31] | ✅ 法案文本（2026-12-19） |
 | 新泽西 | 2024 年电动车电池 EPR | PSI [BT-12] | — | — | — | 与玩具无关，未查 |
 
 - **纽约 A.4641-A**（2026-12-09 读用户下载的法案第二次修订本，4 页）[BT-26]：
@@ -195,7 +195,7 @@ CalRecycle 官方页 [BT-10]：
 ## 待查
 1. ~~伊利诺伊 §65 电池标识要求原文与日期~~ ✔ 2026-12-09（§2）
 2. ~~科罗拉多 SB25-163 签署版定义原文~~ ✔ 2026-12-08（§4）
-3. ~~内布拉斯加、佛蒙特、华盛顿特区、纽约、威斯康星、缅因、俄勒冈~~ ✔ 2026-12-09（§6）。剩余：纽约 2025 修订法条原文；威斯康星 s. 287.175 原文；俄勒冈 HB 4144 签署日期；肯塔基。
+3. ~~内布拉斯加、佛蒙特、华盛顿特区、纽约、威斯康星、缅因、俄勒冈~~ ✔ 2026-12-09（§6）。剩余：纽约 2025 修订法条原文；~~威斯康星 s. 287.175 原文~~ ✔ 2026-12-19 读法案登记文本（立法机构现行条文页未打开）；俄勒冈 HB 4144 签署日期；~~肯塔基~~ ✔ 2026-12-19（自愿参加）。
 4. AB 2440 生产者定义 ✔ 2026-12-09（§5.2，法案原文）；~~加州 SB 1215 费率与上限~~ ✔ 2026-12-09（§5.1，费率在 14 CCR 18660.40，本库读的是 CDTFA / CalRecycle 页面，规则条文本身未读）。AB 2440 中含电池产品的生产者定义：CalRecycle 电池管理页未写明，leginfo 拦截，❓。
 5. 各州电池管理组织（如 Call2Recycle）的入会流程与费用——属执行细节，是否纳入手册待定。
 
@@ -232,3 +232,5 @@ CalRecycle 官方页 [BT-10]：
 | BT-27 | A | New York State Assembly 法案查询：A04641（2025）、A09504（2025–2026，含 Text 页） | https://nyassembly.gov/leg/?bn=A04641&term=2025&Summary=Y&Actions=Y ；https://nyassembly.gov/leg/?bn=A09504&term=2025&Text=Y | 2026-12-19 |
 | BT-28 | A | CalRecycle: Manufacturer Notice Guidance（SB 1215，2026-12-19 读） | https://calrecycle.ca.gov/electronics/embeddedbatteries/noticeguide | 2026-12-19 |
 | BT-29 | A- | Cal. Pub. Res. Code §42466.2（california.public.law 非官方转载，2026-12-19 读；leginfo 官方页打不开） | https://california.public.law/codes/public_resources_code_section_42466.2 | 2026-12-19 |
+| BT-30 | A- | 2025 Wisconsin Assembly Bill 713 登记文本（州长办公室 2026-04-02 发布的附件，Act 号空白；同文参议院法案 SB 702） | https://content.govdelivery.com/attachments/WIGOV/2026/04/02/file_attachments/3605241/ab713.pdf （SB 702 https://docs.legis.wisconsin.gov/2025/related/proposals/sb702） | 2026-12-19 |
+| BT-31 | A | Kentucky SB 49（2026 RS）立法记录与 Acts 2026 ch. 87 文本 | https://apps.legislature.ky.gov/record/26RS/sb49.html （文本 https://apps.legislature.ky.gov/law/acts/26RS/documents/0087.pdf） | 2026-12-19 |

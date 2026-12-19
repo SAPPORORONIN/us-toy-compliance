@@ -150,6 +150,30 @@
 - **主动披露**：依 19 U.S.C. 1592，在 CBP 或 ICE / HSI 发现并通知之前主动申报违规的，可减轻或全额免除罚款。涉及强迫劳动的，向所属 Center 或 FLD（ForcedLabor@cbp.dhs.gov）提交。
 - **召回交货**（Redelivery，Form 4647）：CBP 可要求将已放行货物在 30 天内退回口岸，要求最迟可在放行后 30 天或附条件放行期结束后 30 天内发出，以较晚者为准。未退回的，可按货物入境价值的 **3 倍**收取违约赔偿金，并可依 19 U.S.C. 1595a(b)、1592、1641 处罚。
 
+## 5C. 19 U.S.C. 1592、1595a（2026-12-19 读 govinfo U.S. Code 2024 版）✅ [FL-10][FL-11]
+
+这两条是海关的一般罚则，不是 1307 条本身的罚则；CBP 指引（§5B）提到的主动披露、召回交货违约就引用 1592。
+
+**19 U.S.C. 1592（欺诈、重大过失、过失）**
+- (a)(1)：任何人不得 “by fraud, gross negligence, or negligence” 以重大虚假的单证、陈述或重大遗漏使货物入境或试图入境。
+- (c) 罚款上限：
+  - 欺诈：“not to exceed the domestic value of the merchandise”；
+  - 重大过失：国内价值与少缴税费 “four times” 的较低者；不影响关税的，为 “40 percent of the dutiable value”；
+  - 过失：国内价值与少缴税费 2 倍的较低者；不影响关税的，为 “20 percent of the dutiable value”。
+- (c)(4) 主动披露（调查开始前披露）：“merchandise shall not be seized”；欺诈的罚款上限为少缴税费的 100%（不影响关税的为完税价格 10%）；过失、重大过失只收少缴税费的利息。
+- (c)(14) 扣押：当事人无力偿付或不在美国管辖内，或为 “prevent the introduction of prohibited or restricted merchandise” 所必需的，可扣押；**禁止进口的货物不发还**。
+- (d)：无论是否罚款，少缴的税费都须补缴。
+- (e) 在国际贸易法院：欺诈由美国以 “clear and convincing evidence” 证明；过失由被诉方证明其行为 “did not occur as a result of negligence”。
+
+**19 U.S.C. 1595a(c)（违法进口的货物）**
+- (c)(1) **应当**扣押没收：被盗、走私或秘密进口的货物，以及未依法进口的管制物质等。
+- (c)(2) **可以**扣押没收，与潮玩相关的几项：(A) 进口受与健康、安全或资源保护相关的法律限制或禁止而未遵守的；(C) 侵犯版权、商标、商号（含包装）的；(E) 故意违反 19 U.S.C. 1304 原产地标记的；(F) 进口商已收到同一供应商同类货物曾错误标记的书面通知的。
+- (c)(5)：部长可减免没收或准予出口，但放行会损害健康、安全的除外。
+- (b)：指使、资助或参与非法进口的人，罚款 “equal to the value of the article or articles”。
+- 💡 对评审：强迫劳动货物本身走 1307 + 19 CFR 12.42–12.44 的扣留 / 排除 / 没收程序（§5A）；1592 管的是申报不实，1595a(c)(2) 管不合规的安全类、知识产权类和原产地标记类货物（16、14 文件）。
+
+**UFLPA 战略第 VI 节**〔FL-12〕：2026-12-19 只读到目录（“VI. Guidance to Importers ... 40”）和执行摘要。执行摘要写指引涵盖 “due diligence, effective supply-chain tracing, and supply-chain management measures” 以及证据的 “type, nature, and extent”，与 §5A 法条一致；第 VI 节正文（含 CBP 指引引用的 VI.B 第 49–50 页证据清单）未读到 ❓。DHS 原件 PDF 在本环境被拒（403）。2025-08-19 更新（USTR 新闻稿）只写新增 78 个实体和新的高优先级行业，未提修改进口商指引；更新 PDF 未能打开。
+
 ## 对评审的含义
 
 - 06 §6 小结表把强迫劳动进口禁令列为不分年龄的要求。
@@ -157,8 +181,8 @@
 
 ## 6. 本文件未覆盖 / 待查 ❓
 1. ~~UFLPA 法条原文~~ ✔ 2026-12-09（§5A，§2(d)(2)(B) 与 §3）
-2. ~~CBP《进口商操作指引》~~ ✔ 2026-12-09 读 2026-06 新版（§5B）；UFLPA 战略 PDF 第 VI 节原文仍未读 ❓（指引附录 E 引用了“UFLPA Strategy, Section VI, B, pages 49-50”）
-3. 违反 1307 条的处罚：12.44 规定扣押、没收程序 ✔；1307 条以外的罚款条款（如 19 U.S.C. 1592、1595a）本库未读 ❓
+2. ~~CBP《进口商操作指引》~~ ✔ 2026-12-09 读 2026-06 新版（§5B）；UFLPA 战略 PDF 第 VI 节原文仍未读 ❓（指引附录 E 引用了“UFLPA Strategy, Section VI, B, pages 49-50”；2026-12-19 DHS PDF 在本环境被拒，见 §5C，待用户下载）
+3. 违反 1307 条的处罚：12.44 规定扣押、没收程序 ✔；~~1307 条以外的罚款条款（19 U.S.C. 1592、1595a）~~ ✔ 2026-12-19（§5C）
 4. ~~19 CFR 12.42–12.45 原文~~ ✔ 2026-12-09（§5A）
 
 ---
@@ -176,3 +200,6 @@
 | FL-07 | A | Public Law 117-78（UFLPA），govinfo HTML | https://www.govinfo.gov/content/pkg/PLAW-117publ78/html/PLAW-117publ78.htm | 2026-12-09 |
 | FL-08 | A | eCFR 19 CFR 12.42–12.45 | https://www.ecfr.gov/current/title-19/chapter-I/part-12 | 2026-12-09 |
 | FL-09 | A | CBP Forced Labor Enforcement Operational Guidance for Importers（Publication No. 5560-0526，2026-06-09，79 页，本地提取文字阅读） | https://www.cbp.gov/sites/default/files/2026-06/fld_importer_guidance_final_06092026_0.pdf | 2026-12-09 |
+| FL-10 | A | 19 U.S.C. 1592 Penalties for fraud, gross negligence, and negligence（govinfo，U.S. Code 2024 Edition） | https://www.govinfo.gov/link/uscode/19/1592?link-type=html | 2026-12-19 |
+| FL-11 | A | 19 U.S.C. 1595a Aiding unlawful importation（govinfo，U.S. Code 2024 Edition） | https://www.govinfo.gov/link/uscode/19/1595a?link-type=html | 2026-12-19 |
+| FL-12 | A | DHS, Strategy to Prevent the Importation of Goods Mined, Produced, or Manufactured with Forced Labor in the PRC（2022-06-17；只读到目录和执行摘要，第 VI 节未读）；USTR 2025-08-19 新闻稿 | https://www.dhs.gov/sites/default/files/2022-06/22_0617_fletf_uflpa-strategy.pdf （新闻稿 https://ustr.gov/about/policy-offices/press-office/press-releases/2025/august/forced-labor-enforcement-task-force-release-2025-update-uflpa-strategy） | 2026-12-19 |

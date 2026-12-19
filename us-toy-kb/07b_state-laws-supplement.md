@@ -349,12 +349,13 @@ Safer States “Adopted + Children's Products” 列表中，下列州的法律�
      - “Apparel and accessories” = “articles of clothing worn or intended to be worn by a person”；
      - 规则文本中未出现 toy 一词。
    - **新墨西哥** “textile” 按材料定义，见上文 §（SS-23）。
+   - 2026-12-19 再看（Q-28，维持 ❓）：康涅狄格 DEEP PFAS in Products 页（Content last updated September 23, 2026）[SS-34] 列 “Juvenile products”“Textile furnishings”“Apparel”，未提玩具、毛绒，也未定义 juvenile products；罗德岛 DEM PFAS Products 页（last updated October 29, 2026）[SS-32] 列 “Juvenile products”“Textile articles”，未提玩具、毛绒，也未提 2026 年修订。科罗拉多、华盛顿本次未再查。
 2. **罗德岛**：2026 年 P.L. 2026 ch. 230/231 修订的具体内容（现行 § 23-18.18-4(b) 只剩人造草坪与户外服，原法案是否曾有“2029 年所有产品”条款）未核对修订法案。
 3. **康涅狄格**：2026 年会期是否修改 § 22a-903c（本次读取的是修订至 2026-01-01 的 2026 Supplement）。
 4. **科罗拉多**：2025–2026 年是否有新修订；CDPHE 是否发布 textile article 范围指南。
 5. **新墨西哥**：~~标签指南、FAQ、费用标准、2026-10-31 CUU / 标签豁免截止日~~ ✔ 2026-12-08 已依 NMED 官方文件核实（SS-30、SS-31）。剩余：“总氟 >100 ppm 推定”的规则原文条款（NMED 两份文件均未提及）；NMED FAQ 中“未申报不得销售”的日期前后不一致（2027 还是 2028），需以 20.13.2.12 原文或向 NMED 确认。
 6. **华盛顿**：app.leg.wa.gov 与 lawfilesext.leg.wa.gov 导航被拒绝；现行 WAC 173-337 全文及 Cycle 1 非 PFAS 限制、Cycle 2 进展待核实。
-7. ~~**新泽西**：P.L. 2025 c.202 原文、S.B.1281 是否成法~~ ✔ 2026-12-09 用户提供原文：c.202 已读；S.B.1281 已成为 P.L. 2026 c.76（2026-08-27 批准）。剩余：消费者事务处是否已发布实施规章或认证表格 ❓
+7. ~~**新泽西**：P.L. 2025 c.202 原文、S.B.1281 是否成法~~ ✔ 2026-12-09 用户提供原文：c.202 已读；S.B.1281 已成为 P.L. 2026 c.76（2026-08-27 批准）。剩余：消费者事务处是否已发布实施规章或认证表格 ❓。2026-12-19 再查（Q-33）：WebSearch 和新泽西立法机构网站未见消费者事务处或 DEP 的实施规章草案或认证表格，只有法律文本和律所文章（法律授权 DEP 和消费者事务处制定规则）；消费者事务处规则提案页 https://www.njconsumeraffairs.gov/proposals/Pages/default.aspx 在本环境打不开，待用户打开核对。顺带：P.L. 2025 c.373 是消防员防护装备 PFAS 法，与玩具无关
 8. **马里兰**：TCEP（2013 HB 99）在成文法中的位置与年龄口径未查到。
 9. **伊利诺伊**：410 ILCS 45 “lower standard … established by federal law” 是否被州机构解释为直接适用 CPSIA 100 ppm；§ 6(c) 对成人收藏品的执法实践。
 10. **加州（Prop 65 以外）、内华达、DC、马萨诸塞、密歇根、明尼苏达阻燃剂/甲醛/首饰镉**：仅有 Safer States 线索，原文未读。

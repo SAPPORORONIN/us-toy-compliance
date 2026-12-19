@@ -1,6 +1,6 @@
 # 20 包装有毒物质法（Toxics in Packaging）
 
-截至：2026-12-08
+截至：2026-12-08（2026-12-19 补 §2.4 其余各州）
 来源 ID 前缀 **TP-**，见文末。标记：✅ 已读一手原文；🟡 仅州际协调机构或二手来源；❓ 未查到 / 待核。
 
 ---
@@ -11,7 +11,8 @@
 2. 受限物质：**铅、镉、汞、六价铬**四种金属。示范法口径：**不得有意添加任何量**；非有意存在的四种金属**合计不得超过 100 ppm**。🟡〔TP-01〕
 3. 条文**不以产品年龄为条件**，适用对象是“package”和“packaging component”，包括**油墨、标签、涂层、封口件、缓冲材料**。✅（华盛顿、明尼苏达原文）
 4. 2021 年示范法更新增加了 PFAS 和邻苯类，但据 TPCH，**没有任何州整体采纳更新版**；已知各州的“包装 PFAS”立法多针对**食品包装**。🟡〔TP-01〕〔TP-02〕
-5. 各州原文措辞不完全相同（§3）；本库只读了华盛顿和明尼苏达两州原文。
+5. 各州原文措辞不完全相同（§3）。2026-12-19 起已读 16 州的官方条文或主管机构页面（§2.1–§2.4）；康涅狄格条文正文、佐治亚、宾夕法尼亚仍只有转载或节标题 ❓。
+6. **合规证书不是每个州都有**：威斯康星 §100.285、密苏里 §260.822 / .824 条文里没有证书条款；佛蒙特是主管部门要求时才证明；其余已读各州有证书条款，保存期各州不同（§2.4）。✅
 
 ## 适用范围
 
@@ -30,7 +31,7 @@
 - **豁免**：为符合联邦健康安全要求而添加重金属的（2 年，需批准）；因添加回收料而超标的，四种金属合计不超过 100 ppm（新罕布什尔为 200 ppm）
 - **执法**：由各州自行决定；TPCH 成员州之间共享违规信息
 
-## 2. 已读原文的两个州 ✅
+## 2. 已读原文的各州 ✅
 
 ### 2.1 华盛顿 RCW 70A.222〔TP-04〕
 - **限值（70A.222.020）**：包装或包装组件中铅、镉、汞、六价铬**浓度合计不得超过 100 ppm**（1995-07-01 起）；条文写明该节**只适用于制造或分销过程中有意引入的**这四种元素
@@ -97,6 +98,29 @@
       - 前三年内已有两次以上违规的，不适用此抗辩。
     - 另有：25214.23、.24 主管部门检查和取样；25214.26 主管部门可制定规章。
 
+### 2.4 其余各州（2026-12-19 读官方条文或主管机构页面）✅
+
+| 州 | 法条 | 四金属 100 ppm | 合规证书 | 包装 PFAS / 邻苯 | 来源 |
+|---|---|---|---|---|---|
+| 纽约 | ECL §37-0201–0215 | §37-0205(3) “The sum of the concentration levels … shall not exceed … 100 parts per million”，1994-01-01 起 | §37-0211(2)：善意依赖包装制造商书面保证可免责，保证 “shall take the form of a certificate of compliance”；DEC 页面写制造商、分销商 “must maintain a Certificate of Compliance”；罚则首次 ≤$10,000、再犯 ≤$25,000 | §37-0209 仅食品包装 PFAS | TP-08 |
+| 爱荷华 | Iowa Code §455D.19（2026 版） | 按四金属列限值，100 ppm 自 1994-07-01；**条文未写 sum**，合计还是逐项文字不明确 ❓ | subsec.6：应要求向购买方、主管部门、公众提供；改配方须更新 | 无 | TP-09 |
+| 缅因 | 32 M.R.S. §1731 起 | §1733(3) 合计，1994-04-01 起 100 ppm | §1735：制造商制作交购买方，应 DEP 要求提供 | §1733(3-A) 食品包装有意添加邻苯 2022 起禁；(3-B) 食品包装 PFAS 由 DEP 规则禁止 | TP-10 |
+| 新罕布什尔 | RSA 149-M:32–39 | 149-M:34 III 合计 100 ppm | 149-M:36：“The purchaser shall retain the certificate of compliance for as long as the package or packaging component is in use.” | 本节无（消费品 PFAS 另见 07b） | TP-11 |
+| 威斯康星 | Wis. Stat. §100.285 | sub.(2) “total concentration”，1994-06-01 起 100 ppm | **条文无证书条款**；且 “A person who violates sub. (2) is not subject to a penalty.” | 无 | TP-12 |
+| 佛蒙特 | 10 V.S.A. §6620a | (e) 合计 100 ppm | (g)：部长怀疑不合规时可要求制造商（含进口商）证明合规 | 无 | TP-13 |
+| 罗德岛 | R.I. Gen. Laws ch. 23-18.13 | §23-18.13-4(c) 合计 100 ppm | §23-18.13-6：交购买方，购买方在包装使用期间保留，应 DEM 要求提供 | §23-18.13-4(d) 2025-01-01 起食品包装 PFAS | TP-14 |
+| 伊利诺伊 | 415 ILCS 5/21.5 | (d) 合计，第三档 100 ppm | (g)：交分销商，应 IEPA 要求提供；公众可书面申请 | 无 | TP-15 |
+| 马里兰 | Md. Code, Env. §9-1902 | (b) 合计，1995-07-01 起 100 ppm | §9-1903 起本次未读 ❓ | (d) 2024-01-01 起直接接触食品的包装 PFAS | TP-16 |
+| 密苏里 | RSMo §260.820–260.824 | §260.822 “total concentration”，1996-07-01 起 100 ppm | **条文无证书条款** | 无 | TP-17 |
+| 弗吉尼亚 | Va. Code §10.1-1425.20–.25 | §10.1-1425.22(C) 合计，1997-07-01 起 100 ppm | §10.1-1425.24：应要求向购买方、主管部门、公众提供 | 无 | TP-18 |
+| 佛罗里达 | Fla. Stat. §403.7191（**2021 版**，2026 版未核） | “total concentration … exceeds 100 parts per million” | 交购买方，最后一次销售后至少保存 **3 年** | 无 | TP-19 |
+| 新泽西 | N.J.S.A. 13:1E-99.44 起（法条原文未读，读的是 DEP 2024 合规公告） | 公告写 “containing over 100 parts per million”，未写是否合计 | 公告：包装制造商向产品制造商 / 分销商提供书面证书，“for as long as the package or packaging component is in use” 保留 | 现行法未加；2026 会期 S.670 拟加入 PFAS、邻苯、双酚，**只是提出，未成法** | TP-20 |
+| 康涅狄格 | CGS §22a-255g–255m | DEEP 页：“the sum of the incidental presence of these metals shall be less than 100 parts per million” | DEEP 页：每类包装保存证书，高管签字，应书面要求提供 | 官方目录中 22a-255i 标题含 PFAS，范围和日期未读到条文 ❓ | TP-21 |
+| 佐治亚、宾夕法尼亚 | O.C.G.A. §12-8-160–166；35 P.S. §6024.101 起 | 只读到转载或节标题 ❓ | 转载显示两州都有证书一节 | ❓ | — |
+
+- 已读的 12 个州（NY、ME、NH、WI、VT、RI、IL、MD、MO、VA、FL、CT 页面）都把 100 ppm 写成四金属**合计**；爱荷华写法不明确，新泽西只读到公告。
+- 本次读到的包装 PFAS / 邻苯条款**都只针对食品包装**，没有见到对玩具包装等非食品包装的限制（§5 第 3 项）。
+
 ## 3. 各州措辞差异（以已读原文为限）✅
 
 | | 华盛顿 | 明尼苏达 | TPCH 示范法概述 |
@@ -104,7 +128,7 @@
 | 有意添加 | 100 ppm 限值“只适用于有意引入的” | 有意引入**任何量**均禁止，另有合计 100 ppm | 有意添加任何量均不允许；非有意的合计 ≤100 ppm |
 | 证书由谁出 | 包装的制造商（把包装用于产品的人） | 包装的制造商和分销商（含进口商） | 制造商、供应商、分销商 |
 
-加州（2003 年版文本）见 §2.3。其余 16 州原文本库未读，措辞以各州条文为准。❓
+加州（2003 年版文本）见 §2.3；其余各州见 §2.4。康涅狄格条文正文、佐治亚、宾夕法尼亚官方条文未读 ❓
 
 ## 4. 包装中的 PFAS（TPCH 截至 2023-03-21 的整理）🟡〔TP-02〕
 - 加州 AB 1200（植物基食品包装）、康涅狄格、罗德岛、马里兰、明尼苏达（325F.075）、纽约（ECL 37-0209，本库已读到该节原文：禁止分销含有意添加 PFAS 的**食品包装**）、华盛顿：均针对**食品包装**
@@ -117,9 +141,9 @@
 - 💡 评审时向供应商要包装材料中铅、镉、汞、六价铬的符合性资料；各州清单见 27 文件 的州 × 义务总表。
 
 ## 5. 本文件未覆盖 / 待查 ❓
-1. 其余 16 州的条文原文、执法机构和罚则（加州 2003 年版及现行转载均已读，§2.3；修订法案名称 ❓）
+1. ~~其余 16 州的条文原文~~ 部分 ✔ 2026-12-19（§2.4：13 州官方条文或主管机构页面）。仍 ❓：康涅狄格 22a-255g–m 条文正文（官方页面过长，工具读不到该段）、佐治亚、宾夕法尼亚官方条文、马里兰证书条款、佛罗里达 2026 版；加州现行文本的修订法案名称（转载显示 §25214.15 “Amended by Stats. 2008, Ch. 575”，法案号未核；官方 leginfo 打不开）
 2. 收藏级展示盒、盲盒外盒属于“包装”还是“产品”的认定（与 90 文件 P-02 同类问题）
-3. 是否有州在包装法中对非食品包装限制 PFAS 或邻苯
+3. 是否有州在包装法中对非食品包装限制 PFAS 或邻苯（2026-12-19：已读各州均只针对食品包装；新泽西 S.670 未成法；康涅狄格 22a-255i 范围未读 ❓）
 
 ---
 
@@ -134,6 +158,20 @@
 | TP-05 | A | Minn. Stat. 115A.965（2026 Minnesota Statutes） | https://www.revisor.mn.gov/statutes/cite/115A.965 | 2026-12-08 |
 | TP-06 | A | California AB 455（2003，Chapter 679）Toxics in Packaging Prevention Act，chaptered 文本 9 页——原件未公开存档，以官方来源为准 | https://www.leginfo.ca.gov/pub/03-04/bill/asm/ab_0451-0500/ab_455_bill_20031009_chaptered.pdf（官方链接 2026-12-13 补登并核对） | 2026-12-09 |
 | TP-07 | A- | Cal. H&SC §§25214.11–25214.26 现行文本（california.public.law 法典转载，各节注明 leginfo 更新年份；25214.25 页面 404） | https://california.public.law/codes/ca_health_and_safety_code_section_25214.13 （其余同格式） | 2026-12-09 |
+| TP-08 | A | NY ECL §37-0205、37-0207、37-0211（NY Senate）；NYS DEC: NYS Hazardous Packaging Act 页面 | https://www.nysenate.gov/legislation/laws/ENV/37-0205 （其余同格式；DEC 页 https://dec.ny.gov/environmental-protection/pollution-prevention/nys-hazardous-packaging-act） | 2026-12-19 |
+| TP-09 | A | Iowa Code 2026 §455D.19 | https://www.legis.iowa.gov/docs/code/2026/455D.19.pdf | 2026-12-19 |
+| TP-10 | A | 32 M.R.S. §1733、1734、1735（缅因议会） | https://legislature.maine.gov/statutes/32/title32sec1733.html （其余同格式） | 2026-12-19 |
+| TP-11 | A | N.H. RSA 149-M:34、149-M:36（及目录） | https://gc.nh.gov/rsa/html/X/149-M/149-M-34.htm （149-M:36 同格式） | 2026-12-19 |
+| TP-12 | A | Wis. Stat. §100.285（ch. 100） | https://docs.legis.wisconsin.gov/statutes/statutes/100/28 | 2026-12-19 |
+| TP-13 | A | 10 V.S.A. §6620a（页面自称 unofficial copy，2026 会期更新） | https://legislature.vermont.gov/statutes/section/10/159/06620a | 2026-12-19 |
+| TP-14 | A | R.I. Gen. Laws §23-18.13-4、-6（及目录） | https://webserver.rilegislature.gov/Statutes/TITLE23/23-18.13/23-18.13-4.htm （-6 同格式） | 2026-12-19 |
+| TP-15 | A | 415 ILCS 5/21.5 | https://ilga.gov/legislation/ilcs/documents/041500050K21.5.htm | 2026-12-19 |
+| TP-16 | A | Md. Code, Env. §9-1902 | https://mgaleg.maryland.gov/2026RS/Statute_Web/gen/9-1902.pdf | 2026-12-19 |
+| TP-17 | A | RSMo §260.820、260.822、260.824（revisor 页面自称 uncertified） | https://revisor.mo.gov/main/OneSection.aspx?section=260.822 （其余同格式） | 2026-12-19 |
+| TP-18 | A | Va. Code Title 10.1 Ch. 14 Art. 3.4（§10.1-1425.20–.25） | https://law.lis.virginia.gov/vacodefull/title10.1/chapter14/article3.4/ | 2026-12-19 |
+| TP-19 | A | Fla. Stat. §403.7191（2021 版） | https://flsenate.gov/Laws/Statutes/2021/0403.7191 | 2026-12-19 |
+| TP-20 | A | NJ DEP Compliance Advisory #2024-08 Toxics in Packaging（2024-05-13）；NJ Senate No. 670（2026 会期，提出版） | https://www.nj.gov/dep/enforcement/advisories/2024-08.pdf （S.670 https://pub.njleg.gov/Bills/2026/S1000/670_I1.HTM） | 2026-12-19 |
+| TP-21 | A | CT DEEP: Toxics in Packaging Legislation（Content Last Updated January 2022）；CGS ch. 446d 官方目录（条文正文未读到） | https://portal.ct.gov/deep/p2/industry/toxics-in-packaging-legislation （目录 https://www.cga.ct.gov/current/pub/chap_446d.htm） | 2026-12-19 |
 | — | A | N.Y. ECL §37-0209（仅该节读到；纽约参议院网站其余各节当日出现人机验证） | https://www.nysenate.gov/legislation/laws/ENV/37-0209 | 2026-12-08 |
 
 > A- 表示：TPCH 为州政府机构组成的协调组织，内容权威但不是法条原文。

@@ -74,6 +74,9 @@
     - 纺织品丝印油墨：取决于能否刮下。能刮下 → 90 ppm 涂层限值；与纤维熔合、刮不下的（塑溶胶、水性油墨正确施工时）→ 连同衣物一起按 100 ppm 总铅；被纤维吸收、类似染料的特殊油墨 → CPSC 工作人员按染色纺织品处理，不做涂层铅或总铅测试。
     - FAQ 另提到：丝印等涂层可能用邻苯作溶剂，用于儿童玩具或儿童护理用品时须符合 16 CFR 1307。
   - ❓ 该 FAQ 没有专门提到塑料、搪胶上的**移印**（pad printing）。本库未找到 CPSC 对移印的单独表述，只能记录上述一般方法。
+  - 2026-12-19 补查（Q-27，仍 ❓）：再查 CPSC 促销品指南、涂层铅测试方法、2009 年元件测试执法政策，均未提移印。可补充的相关原文：
+    - CPSC 促销品业务指南 [A-24]：装饰（logo、标识）可能把普通产品“transform”成儿童产品，须注意 “lead in inks and paints used to decorate the surface of items”；“If you are screen printing children's items, the screen print inks must be third party tested”。只说丝印，没有说移印。
+    - CPSC 涂层铅测试方法 CPSC-CH-E1003-09.1（2011-02-25）[A-25]：“Scrape approximately 5-100 mg of paint from the product”，尽量少刮基材；涂层量不足时可 “combine more than one unit of such product” 做复合样。💡 对小面积、薄层的移印图案，这是取样上的参考，不是 CPSC 对移印归类的表态。
   - 证书引用写法：“16 CFR part 1303 – Paints and similar surface coatings containing lead”（CPC 或 GCC）[S-29]
 - 对潮玩：手办、搪胶公仔几乎都有喷涂/移印，≤12 岁定位时涂层铅是必测项。
 
@@ -206,5 +209,7 @@
 | A-21 | A | CPSC Water Bead Toys Business Guidance (16 CFR 1250.4, 90 FR 57820) | https://www.cpsc.gov/Business--Manufacturing/Business-Education/Business-Guidance/Water-Bead-Toys-Business-Guidance | 2026-12-07 |
 | A-22 | A | 16 CFR 1251.2 — Wood (heavy elements determination) (LII) | https://www.law.cornell.edu/cfr/text/16/1251.2 | 2026-12-07 |
 | A-23 | A | 91 FR (2026-04-13) EPA TSCA §8(a)(7) PFAS reporting – modification of submission period (govinfo) | https://www.govinfo.gov/content/pkg/FR-2026-04-13/html/2026-07062.htm | 2026-12-07 |
+| A-24 | A | CPSC Business Guidance: Buying Promotional Products: A Guide to Federal Safety Laws（网页版；同名 Pub. 601，PDF 标 08/14） | https://www.cpsc.gov/business--manufacturing/business-education/business-guidance/PromotionalProducts （PDF https://www.cpsc.gov/s3fs-public/601.pdf） | 2026-12-19 |
+| A-25 | A | CPSC-CH-E1003-09.1 Standard Operating Procedure for Determining Lead (Pb) in Paint and Other Similar Surface Coatings（2011-02-25） | https://www.cpsc.gov/s3fs-public/pdfs/blk_pdf_CPSC-CH-E1003-09_1.pdf | 2026-12-19 |
 
 注：A-20 为标准组织官网的版本状态信息，非法规，按 B 级处理。

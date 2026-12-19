@@ -112,7 +112,7 @@ CPSC 在发布 1200 时对公众意见做了回应，这些回应揭示了 CPSC 
 
 ## 9. CPSC 总法律顾问旧咨询意见（索引中“Toys / Stuffed Toys”条目）
 
-2026-12-09 逐份读原件 [S-34]。索引页声明：咨询意见代表总法律顾问办公室的观点，除非另有说明，未经委员会审查或批准；“They may be superseded at any time by the Office of the General Counsel, by the Commission, or by operation of law”；索引本身 “the CPSC does not attest to its accuracy”。以下均早于 2008 年 CPSIA 的“儿童产品”定义，按原文记录。
+2026-12-09 逐份读原件 [S-34]。索引页声明：咨询意见代表总法律顾问办公室的观点，除非另有说明，未经委员会审查或批准；“They may be superseded at any time by the Office of the General Counsel, by the Commission, or by operation of law”；索引本身 “the CPSC does not attest to its accuracy”。以下除 #325（2012 年）外，均早于 2008 年 CPSIA 的“儿童产品”定义，按原文记录。
 
 | 编号 | 日期 | 问题 | 原文要点 |
 |---|---|---|---|
@@ -122,7 +122,7 @@ CPSC 在发布 1200 时对公众意见做了回应，这些回应揭示了 CPSC 
 | #143 | 1974-10-16 | 外接变压器、30 V r.m.s. 以下供电的儿童电子琴是否受 1505.6 性能测试 | 由 30 V r.m.s.（42.4 V 峰值）及以下电路供电的电动玩具或部件，不包括在 1505.6 的测试要求内 |
 | #150 | 1974-11-08 | 网球发球机的管辖 | 见下文 |
 | #307 | 1986-03-11 | FHSA 是否优先于德克萨斯州对玩具经销商的登记要求 | 结论：FHSA 针对玩具的电气、机械、热危险设有要求；“I cannot determine confidently the validity of the Texas requirement for registration and annual fee payment by toy firms”。该德州登记要求现行状态本库未查（见 07c Q-30） |
-| #325 | — | 索引中对应 “Definition … children's product” 和 “Recycled tire products” | ❓ 索引链接 blk_media_325.pdf 打开是 2015-12-29 版《公共游乐场安全手册》，不是咨询意见信；#325 正文本库未取得 |
+| #325 | 2012-09-05 | 回收轮胎制品（游乐场橡胶覆盖物、胶垫、人造草坪胶粒）是否属于“儿童产品” | ✅ 2026-12-19 读原件 [S-40]：索引现把 #325 链到总法律顾问 Cheryl A. Falvey 致 PEER 的信（4 页，文件上无“325”字样，编号来自索引）。按 CPSA 定义 “designed or intended primarily for children 12 years of age or younger”、四个法定因素和 16 CFR 1200.2 判断，核心是制造商意图，且营销须与所述意图一致（“the marketing, advertising, and promotion of the product is consistent with this stated intent”）。结论：主要作游乐场铺面销售的橡胶覆盖物很可能是儿童产品；用于园艺、马场的很可能是一般用途产品；胶粒 “will likely be considered a general use product”。信中称这是一般性意见，不是对具体产品的最终认定。这是 CPSIA 之后的意见，与玩具无直接关系，可作“意图 + 营销一致性”判定方法的旁证 |
 
 **#150（1974-11-08）原文要点**：
 - “The Commission interprets the FHSA to provide jurisdiction over a toy or other article actually used by both children and adults.”

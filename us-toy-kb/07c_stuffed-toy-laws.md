@@ -101,7 +101,7 @@
   - 须载明：(a) 制造商、批发商或进口商的注册名称和地址，或注册号；(b) “All new material” 声明，以及所用填充物的种类。
   - 不合规时，可书面申请临时豁免，等待实验室验证。
 - **再生 / 二手材料** 4101:6-1-22：二手毛绒玩具用于转售或出租，须消毒或灭菌；制造供销售的毛绒玩具时，动物或禽类来源的材料、任何二手填充物，须经主管部门批准的工艺彻底灭菌后才能使用。
-- 规则中未见针对成人收藏毛绒的条文或解释（Q-29 后半维持 ❓）。
+- 规则中未见针对成人收藏毛绒的条文或解释（Q-29 后半维持 ❓）。2026-12-19 再查：俄亥俄商务部的法定标签样本 [ST2-24] 写 “Every stuffed toy manufactured, or wholesaled for sale, delivered, consigned or possessed for sale” 在州内都须有法定标签，年龄只作为可选标注内容，未提成人收藏品、钥匙扣或新奇品；未找到书面解释。
 - **填充物名称规则**（2026-12-10 读；两条均为 2021-11-05 生效，页面所示 Five Year Review Date 9/16/2026，页面未显示之后的修订）：
   - 4101:6-1-15 “Foam and rubber fillers” [ST2-15]：(A) “The following terms shall be used with the appropriate foam or sponge products when applicable”，其中 (3) “Molded”：“used when a foam product has been molded in the form intended for use”；(F) “Synthetic foam”：“the foam made from the polymerization product of certain organic chemicals”，下分 (1) urethane foam（“a foam made from polymerized reaction product whose basic ingredient is a diisocyanate”，含聚醚型、聚酯型）、(2) polystyrene foam、(3) vinyl foam；(5) “polyurethane foam” 为 urethane foam 的同义词；另有 (D) foam rubber、(E) sponge rubber
   - 4101:6-1-17 “Miscellaneous fillers” [ST2-16]：(A)(15) “Gel” means “a two-phase colloidal system consisting of a solid and a liquid in a more solid form than a solution”；(A)(38) “Silicone gel”；(A)(10) “Dry polymer gel”；另有 (A)(47) 高回弹聚氨酯泡沫、(A)(48) 粘弹性（慢回弹）聚氨酯泡沫的密度、回弹率等定义；(B) 本章未定义的材料，标注方法应咨询主管部门
@@ -115,9 +115,11 @@
   - 费用：每次申报 $649，两年期（含 $19 Texas Online 费）。
   - 只向公众零售的零售商不在其列，但按自己规格定制、只标自己信息、不披露实际制造商的零售商，按制造商对待。
   - 1986 年 CPSC 咨询意见 #307 讨论过德州对玩具企业的登记要求，结论是无法确定其效力（见 02 §9）。该要求是否适用于不存在上述危险的玩具，FAQ 未写明（❓）。
-- 玩具协会《stuffed toy licensing and labeling laws》PDF：2026-12-09 访问返回 404，未读。
+- 玩具协会《stuffed toy licensing and labeling laws》PDF：2026-12-09 访问返回 404；**2026-12-19 换新地址读到** [ST2-25]（C 级，行业协会，无日期）：只列 PA、MA、OH 三州现行；并称缅因已于 2001-07-01 废止其毛绒玩具法（原文无引文，本库未核缅因官方记录）。
+- 加州（2026-12-19）：家居用品与服务局 2026 版法规汇编中 B&P §19006（软垫家具）、§19007（寝具）用 “stuffed or filled” 定义，但**不点名玩具、毛绒、玩偶**；局长可依 §19034 对不明确物品归类 [ST2-26]。未找到加州把毛绒玩具纳入登记的条文或说明 ❓
 
-- 🟡 玩具协会 2025 年度报告只提到俄亥俄、宾夕法尼亚、马萨诸塞三州的毛绒玩具法 [ST2-07]。是否还有其他州对毛绒玩具设注册或标签要求，未逐州核实 → 待查。玩具协会另有《stuffed toy licensing and labeling laws》汇总（PDF，未读）。
+- 🟡 玩具协会 2025 年度报告只提到俄亥俄、宾夕法尼亚、马萨诸塞三州的毛绒玩具法 [ST2-07]，其汇总 PDF 也只列这三州 [ST2-25]。行业协会资料不等于逐州核实；除加州外其余州未查官方条文（Q-30 部分）。
+- 整块发泡体 / 凝胶捏捏是否属于三州的 stuffed toy（Q-55，2026-12-19 再查，维持 ❓）：宾夕法尼亚劳工与工业部毛绒玩具 FAQ [ST2-27] 没有定义，未提 foam、gel、squishy，只给咨询方式（BUTOYS@pa.gov）；俄亥俄标签样本只把泡沫作填充物举例（polystyrene foam beads、polyurethane foam），未提凝胶。三州主管机构均未见相关说法；如需结论，可由品牌方书面询问三州主管机构。
 
 ## 5. 对评审的含义
 
@@ -132,8 +134,8 @@
 ## 待查
 1. 俄亥俄实施规则（OAC 1301:3 系列）中关于再生材料、标签格式的条文原文。
 2. ~~马萨诸塞 DPH 许可费用与续期规则原文~~ ✔ 2026-12-19（§3：每年取得，$300/年/设施）。
-3. 玩具协会《stuffed toy licensing and labeling laws》汇总，确认是否只有这三州。
-4. 俄亥俄对“成人收藏毛绒”的执法实践（是否有书面解释）。
+3. ~~玩具协会《stuffed toy licensing and labeling laws》汇总~~ ✔ 2026-12-19 读到（§4：只列三州，称缅因 2001 年废止）；其余州官方条文未逐州核实 ❓
+4. 俄亥俄对“成人收藏毛绒”的执法实践（是否有书面解释）：2026-12-19 再查未找到 ❓
 
 ## 来源（访问日期 2026-12-07）
 
@@ -161,4 +163,8 @@
 | ST2-21 | A | 801 CMR 4.00 Rates（州务卿规章出版物 PDF，2026-12-19 读第 4.02 节公共卫生部费率；文件未显示版本日期） | https://www.sec.state.ma.us/reg_pub/pdf/800/801004.pdf | 2026-12-19 |
 | ST2-22 | A | mass.gov: Apply for a license to manufacture and sell stuffed toys, bedding, upholstered furniture, and related products（2026-12-19 读页面本身） | https://www.mass.gov/how-to/apply-for-a-license-to-manufacture-and-sell-stuffed-toys-bedding-upholstered-furniture-and-related-products | 2026-12-19 |
 | ST2-23 | A- | 105 CMR 620.004 Licensing（LII 转载，Mass Register 1322，2016-09-23 生效；2026-12-19 读） | https://www.law.cornell.edu/regulations/massachusetts/105-CMR-620-004 | 2026-12-19 |
+| ST2-24 | A | Ohio Dept. of Commerce, Bedding: Sample of Toy Law Label（无日期，文件名含 2006） | https://dam.assets.ohio.gov/image/upload/com.ohio.gov/documents/bedd_ToyLawLabelforwebsite262006.pdf | 2026-12-19 |
+| ST2-25 | C（行业协会） | The Toy Association, Stuffed toy licensing and labeling laws（无日期） | https://www.toyassociation.org/App_Themes/toyassociation_resp/downloads/advocacy/state/stuffed-toy-licensing-and-labeling-laws.pdf | 2026-12-19 |
+| ST2-26 | A | CA Bureau of Household Goods and Services, Home Furnishings and Thermal Insulation Act Rules and Regulations（2026 Edition，读前 100,000 字符） | https://www.bhgs.dca.ca.gov/laws/hfti_law_book_eff_1_1_26.pdf | 2026-12-19 |
+| ST2-27 | A | PA DLI: Bedding and Upholstery / Stuffed Toys FAQs（无日期） | https://www.pa.gov/agencies/dli/programs-services/labor-management-relations/bureau-of-occupational-and-industrial-safety/bedding-and-upholstery/bedding-and-upholstery-stuffed-toy-faqs | 2026-12-19 |
 | ST2-14 | A | 34 Pa. Code Chapter 47 Subchapter H Stuffed Toys（§§ 47.311–47.322，Pennsylvania Code & Bulletin 官网），2026-12-10 读；另有官网打印件，原件未公开存档，以官方来源为准 | https://www.pacodeandbulletin.gov/Display/pacode?file=/secure/pacode/data/034/chapter47/subchapHtoc.html | 2026-12-19 |

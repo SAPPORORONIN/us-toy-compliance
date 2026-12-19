@@ -338,7 +338,7 @@
   - **马萨诸塞 M.G.L. c. 94B §1（定义）** ✅（malegislature.gov 官方）〔ST-71〕
     - “Banned hazardous substance” 含 “any toy, or other article intended for use by children, which is a hazardous substance, or which bears or contains a hazardous substance susceptible of access to a child, or is otherwise hazardous because it presents electrical, mechanical or thermal hazards”；“Hazardous substance” 含 “reasonable foreseeable ingestion by children”；未定义 toy
     - 关键词：只有机构名称（division of food and drugs）和食品药品化妆品排除，与玩具外形无关
-    - **105 CMR 650.000 Hazardous Substances**（mass.gov 标注 DATE 01/07/2011，仅提供 PDF）：抓取工具 403，浏览器内无法解析 PDF 文字，未读 ❓
+    - **105 CMR 650.000 Hazardous Substances** ✅（2026-12-19 读 mass.gov 官方 PDF）〔ST-77〕：全文检索 candy、edible、resembl、imitat、scent、fragrance、odor、smell、flavor 均为 0 处；food 只出现在 BPA 儿童食品容器定义和“食品药品化妆品除外”中。与玩具有关的只有 650.004 的 Banned Hazardous Substance 定义（“toy, or other article intended for use by children” …）以及机械 / 电气 / 热危险定义（含 “may be aspirated or ingested”），没有针对仿食品外形或香味的条文
   - **威斯康星 Wis. Admin. Code ch. ATCP 139（Consumer Product Safety）** ✅（docs.legis.wisconsin.gov 官方）〔ST-72〕
     - 139.01(1)：“‘Children's product’ means a consumer product, toy or other article designed or intended primarily for children 12 years of age or under.”
     - 139.055：列出 13 类 “banned from sale or distribution in this state” 的儿童产品（16 CFR 1500.18(a)(1)–(4) 所禁玩具、学步车、自行车头盔、颈部抽绳童装、含汞产品、不符合 15 USC 2056b 磁铁要求的产品、婴儿床、yo-yo 弹力绳玩具、含铅产品等），无与食物造型或香味有关的项目
@@ -350,8 +350,8 @@
     - §501.0231(a)：“Toys or games intended for use by children, including the parts of those toys or games, shall be labeled in the manner required by department rule”，须与联邦 FHSA 规章一致；(b) 乳胶气球、小球、弹珠及含这些的玩具须按部门规则标示
     - 关键词：唯一命中为 §501.002(k)(2) 食品药品化妆品排除，与玩具外形无关
     - 只读了 §501.001、501.002、501.022、501.0231、501.023；其余各条和 25 TAC 实施规则未读 ❓
-  - **新泽西**：N.J.A.C. 13:45A-24（玩具和儿童用品规则）、N.J.S.A. 56:8-51、2A:65B 的 Justia 页面对抓取工具和浏览器均返回验证页，未读 ❓
-  - **小结**：已读的 8 个州（加州、明尼苏达、纽约、伊利诺伊、康涅狄格、马萨诸塞（仅法条定义）、威斯康星、得克萨斯（部分条文））的一般玩具安全法 / 危险物质法中，没有见到针对玩具仿食品外形或玩具香味的条文。07c 的俄亥俄、宾夕法尼亚毛绒玩具法未按这组关键词检索 ❓；新泽西和其余州未查 ❓
+  - **新泽西 N.J.A.C. 13:45A-24（Toy and Bicycle Safety）** ✅（2026-12-19）〔ST-78〕：本分章只有 4 节：24.1 目的与范围、24.2 玩具伤害报告、24.3 儿童产品召回通知、24.4 自行车安全告示，都是报告 / 通知义务，没有产品设计要求。24.3 官方采纳文本中 food 只出现在“children's product”定义的排除项（“if it is a balloon, medication, drug, or food or is intended to be ingested”）。24.1、24.3 读的是消费者事务处 2008 年采纳公告原文，24.2 只读到转载。N.J.S.A. 56:8-51、2A:65B 未读 ❓
+  - **小结**：已读的 9 个州（加州、明尼苏达、纽约、伊利诺伊、康涅狄格、马萨诸塞（法条定义 + 105 CMR 650）、威斯康星、得克萨斯（部分条文）、新泽西（13:45A-24））的一般玩具安全法 / 危险物质法中，没有见到针对玩具仿食品外形或玩具香味的条文。07c 的俄亥俄、宾夕法尼亚毛绒玩具法未按这组关键词检索 ❓；其余州未查 ❓
 
 ## 8A. 单个物质查询记录（2026-12-10 起）
 
@@ -370,6 +370,7 @@
   - **加州 Prop 65 清单 2026-07-31 版**〔ST-57〕：“N,N-Dimethylformamide / cancer / 68-12-2 / October 27, 2017”（p9），与 ST-47 一致
   - **明尼苏达 2025 年 CHC 清单**〔ST-61〕：**有** “68-12-2 / N,N-dimethylformamide”，Health Endpoint(s) “Liver”，Source(s) “OECD - SIDS/SIAR; WA Appen1; Minnesota HRV”，用途栏 “Solvents, chemical intermediates, paints”，HPV 栏标 “x”
   - **缅因 COC 清单 2017 年版**〔ST-59〕：未见
+  - 2026-12-19 再查美国检测数据 / 执法记录（Q-53，仍 ❓）：CPSC 2026-08-05 捏捏乐提醒（Release 26-684）提到 “Other unknown filling materials may present chemical exposure, inhalation, or ingestion hazards”，建议有 “a strong chemical odor” 的停止使用，但**未提 DMF、溶剂或 VOC，也没有检测数据**；SaferProducts.gov 召回接口按品名 squish 检索 4 条，全是水珠膨胀；华盛顿 Ecology 2017、2023 两份儿童产品检测报告未测 DMF。瑞典化学品管理局 2019 年有捏捏乐 DMF 释放检测，属欧盟法规背景，不作美国依据。未找到美国政府数据，不能据此说“没有”
   - **纽约 DEC 2023 年 2 月草案**〔ST-63〕（非最终决定）：**有** “N,N-Dimethylformamide [68-12-2]，Abbreviated: DMF; DMFa”，Hazard “Carcinogen (CA Prop 65)”，PQL (ppm) “50.0”，PQL source “AFIRM”，TCCP Group “COC-1b”（p86）
 
 ### 硼 / 硼酸 / 硼砂（boron、boric acid、borax）——因 slime 查询，见 17 §7.7 F
@@ -390,7 +391,8 @@
     - TYPE OF TOXICITY 下 “Endocrine Disruptor” 栏：“EU Endocrine Disruptor”；ORIGINATING LIST 下 “EU Endocrine Disruptor” 栏：“Category 1 Endocrine Disruptor”
     - Pesticide Notation “(P)(A)(O)”（表尾图例：“P(A)(O) | Pesticide active federally (Other uses)”）；Source list last reviewed “Dec_2011”；Date Listed “July 2009”；Source “NSPIRS 2011, TOXNET 2011”
     - 同表未见 boron（7440-42-8）、borax（1303-96-4）、无水四硼酸钠（1330-43-4）及其他含 “bor” 的化学品名；也**未见** DMF（68-12-2 / formamide）
-    - 38 M.R.S. §1693〔ST-60〕：该清单的列入标准为 “identified by an authoritative governmental entity on the basis of credible scientific evidence as being: A. A carcinogen, a reproductive or developmental toxicant or an endocrine disruptor; B. … PBT; or C. … vPvB”。§1693 本身只规定清单的公布、修订和申请删除，**未写**列入 COC 清单对产品有什么义务；第 16-D 章其他条文本次未读 ❓
+    - 38 M.R.S. §1693〔ST-60〕：该清单的列入标准为 “identified by an authoritative governmental entity on the basis of credible scientific evidence as being: A. A carcinogen, a reproductive or developmental toxicant or an endocrine disruptor; B. … PBT; or C. … vPvB”。§1693 本身只规定清单的公布、修订和申请删除，**未写**列入 COC 清单对产品有什么义务。
+    - ✅ **第 16-D 章全章**（2026-12-19 读缅因议会官方 PDF，current through October 1, 2026）〔ST-79〕：§1693（COC）、§1693-A（CHC）只规定清单的公布、标准和复核，**不对制造商、分销商设义务或限值**；义务从**优先化学品**开始：§1694 只有已列入 CHC 的才可指定为优先化学品；§1695 指定后，含量超过 de minimis 的儿童产品制造商、分销商须在 180 天内书面报告；§1696 委员会可通过规则禁售，前提包括 “One or more safer alternatives to the priority chemical are available at a comparable cost”；§1691(8-B) de minimis：有意添加 = PQL，污染物 = 100 ppm。→ 硼酸只在 COC 清单上，不在 CHC 清单、更不是优先化学品，**在缅因不产生报告义务或限值**
 - **明尼苏达** ✅〔ST-61〕〔ST-62〕（2026-12-11 读 MDH 页面和表格）：
   - MDH 页面写 “The most recent update was published on July 21, 2025. The next update is due to be published in July 2028.”（页面 Last Updated 09/02/2025）
   - **2025 年 CHC 清单**（Excel 表抬头 “The 2025 Minnesota Chemicals of High Concern List”）中含硼的条目（“CAS / 名称 / Health Endpoint(s) / Source(s)” 原文）：
@@ -403,13 +405,13 @@
     - **硼砂十水合物（1303-96-4）未见**，表中硼砂类只有无水物 1330-43-4
   - 2025 年新增表中有 Barium diboron tetraoxide（13701-59-2，来源 “ECHA SVHC”）；删除表中有 Triisopropylborate（5419-55-6，Use Exemption “Ph”）
   - **优先化学品**〔ST-62〕：页面写 “The following nine chemicals were designated Priority Chemicals in Minnesota as of Jan. 31, 2011”，并写自首次公布后 “has not had any chemicals added or removed”。9 种为 BPA、镉、decaBDE、甲醛、HBCD、铅、BBP、DBP、DEHP，**不含硼**
-  - CHC 清单、优先化学品对产品分别产生什么义务，MDH 这两页未写；§116.9401 以外的条文本次未读 ❓（07 §9 表中明尼苏达 Toxic Free Kids 一行的“义务 ❓”仍未解决）
+  - ✅ **义务**（2026-12-19 读 Minn. Stat. 116.9401–116.9407 官方条文）〔ST-80〕：现行条文为 116.9401（定义）、.9402（CHC 清单，卫生部 “at least every three years” 复核）、.9403（优先化学品指定）、.9405（适用范围 / 豁免）、.9406（捐赠）、.9407（州际清算所），章目录中没有 116.9404。各条只规定卫生部职责，**均未规定制造商报告或限用义务**。→ 硼列在 CHC 清单上，依这几条**不产生报告义务或限值**；硼也不是优先化学品。（明尼苏达 PFAS、阻燃剂等单独法律另算，与硼无关）
 - **纽约** ✅〔ST-29〕〔ST-63〕（2026-12-11）：
   - DEC 页面（原网址已跳转到 pollution-prevention 栏目下）仍写 “Reporting of toxic chemicals in children's products is not required in New York at this time”；ECL 37-0905 要求 DEC 以规则公布 COC 清单，可增列 HPC 清单，“Once promulgated in a rulemaking, these lists will set forth the chemicals that must be disclosed”
   - DEC 2023-02-16 会议上公布的 “Chemicals and Practical Quantitation Limits Under Consideration, Draft Update, Feb. 2023”（115 页，首页写 “Not a Final Agency Determination”）：全文检索 boron、boric、borax、borate 及上述 CAS 号均为 0 处
-  - ECL 37-0901 / 37-0905 法条原文：nysenate.gov 2026-12-11 返回 Cloudflare 安全验证（403），未读 ❓
+  - ✅ ECL 37-0905 / 37-0907 / 37-0909（2026-12-19 nysenate.gov 可读，最新修订 2020-04-17）〔ST-81〕：37-0905 由 DEC 以规则公布 COC 清单，**法定高优先化学品（HPC）7 项**为 TDCPP、苯、汞及其化合物、石棉、砷及其化合物、镉（玩具涂层除外）、软体寝具或家具中的有机卤素阻燃剂，**无硼**；37-0907 制造商对已公布清单上的化学品在列入后 12 个月内报告（阈值 “at or above practical quantification limits”）；37-0909 自 2023-01-01 禁售有意添加 TDCPP、苯、石棉的儿童产品，DEC 可依规则扩大。COC 清单尚未以规则公布（2023 年草案也无硼）→ 纽约对玩具中的硼**没有报告义务或限值**
 - 其他州（如新泽西、伊利诺伊等）未查 ❓
-- **小结（只列原文所见）**：已读的联邦标准（F963-23）和加州、华盛顿、俄勒冈、佛蒙特、缅因、明尼苏达、纽约各清单 / 草案中，**均未见对玩具中硼的含量限值**；硼或硼化合物只以“列入清单”的形式出现在缅因 COC 清单（硼酸）和明尼苏达 CHC 清单（硼及 10 种硼化合物）。“没有限值”仍没有官方来源直接确认
+- **小结（只列原文所见）**：已读的联邦标准（F963-23）和加州、华盛顿、俄勒冈、佛蒙特、缅因、明尼苏达、纽约各清单 / 草案中，**均未见对玩具中硼的含量限值**；硼或硼化合物只以“列入清单”的形式出现在缅因 COC 清单（硼酸）和明尼苏达 CHC 清单（硼及 10 种硼化合物）。“没有限值”仍没有官方来源直接确认。2026-12-19 补：缅因、明尼苏达、纽约的“列入清单”本身都不产生义务（见上）；cpsc.gov 检索 boron / borax / boric acid 与 slime、toy 组合，未找到 CPSC 关于玩具中硼的规则、限值或召回
 
 ---
 
@@ -427,7 +429,7 @@
 | ME | 38 MRSA ch. 16-D | <12 | 优先化学品（BPA、邻苯、镉、汞、砷、甲醛、PFOS 等）30 天内报告 + 缴费；BPA 部分禁售 | 2011–2020 各规则 | 否 | ST-20, ST-21 ✅ |
 | ME | 38 MRSA §1614 PFAS | juvenile <12（2026）；**2032 不分年龄** | 分类禁售 → 全面禁售；CUU 通知 | 2026-01-01；**2032-01-01** | **2032 年起是** | ST-22 ✅ |
 | OR | TFKA ORS 431A.250 起 | <12 | HPCCCH 双年度报告；入口/化妆品/3 岁以下产品须移除替代 | 2026-01-31（2024–25 销售） | 否 | ST-23, ST-24 ✅ |
-| MN | Toxic Free Kids §116.9401 | <12 | 化学品清单（义务 ❓） | — | 否 | ST-25 ✅ |
+| MN | Toxic Free Kids §116.9401–116.9407 | <12 | 化学品清单（列入本身无制造商义务，2026-12-19 读 ST-80） | — | 否 | ST-25 ✅ |
 | MN | Amara's Law §116.943 + Minn. R. 7026 | juvenile <12（2025 禁令）；**报告和 2032 禁令不分年龄** | 2025 年 11 类禁售；所有含有意添加 PFAS 产品须报告（$800 / 制造商）；每年 2-01 更新；2032 全面禁售 | 2025-01-01；报告 2026-09-15（延期 2026-12-14）✅；**2032-01-01** | **是（报告 + 2032）** | ST-26、ST-36～38 ✅ |
 | NY | ECL Art. 37 Title 9 | ≤12（twelve and under） | 禁售有意添加的苯、石棉、TDCPP；报告待规则定稿 | 2023-01-01 | 否 | ST-28, ST-29 ✅ |
 | CT | PA 24-59 PFAS | 页面未给年龄（🟡 under 12） | 列明类别须通知 + 贴标 → 禁售 | 2026-07-01 / 2028-01-01 | 否（玩具未列入） | ST-30 ✅；ST-08 🟡 |
@@ -537,4 +539,9 @@
 | ST-74 | A | WAC 173-334-100 When must manufacturers report and for what time period?（州议会官网，history 至 WSR 11-16-008） | https://lawfilesext.leg.wa.gov/Law/WAC/WAC%20173%20%20TITLE/WAC%20173%20-334%20%20CHAPTER/WAC%20173%20-334%20-100.htm | 2026-12-19 |
 | ST-75 | A | WA Ecology: Children's Safe Products Act reporting | https://ecology.wa.gov/regulations-permits/reporting-requirements/childrens-safe-products-act-reporting | 2026-12-19 |
 | ST-76 | A- | OAR 333-016-2060 Notification Requirements（LII 转载，history 至 PH 119-2024，2025-01-01 生效） | https://www.law.cornell.edu/regulations/oregon/Or-Admin-Code-SS-333-016-2060 | 2026-12-19 |
+| ST-77 | A | 105 CMR 650.000 Hazardous Substances（mass.gov 官方 PDF） | https://www.mass.gov/doc/105-cmr-650-hazardous-substances/download | 2026-12-19 |
+| ST-78 | A | NJ Division of Consumer Affairs 采纳公告：N.J.A.C. 13:45A-24.1、24.3（R.2008 d.154，2008-06-16 生效）；分章目录和 24.2 另见 LII / Justia 转载 | https://WWW.NJCONSUMERAFFAIRS.GOV/Adoptions/dcaado_061608_2.pdf （转载目录 https://www.law.cornell.edu/regulations/new-jersey/title-13/chapter-45A/subchapter-24） | 2026-12-19 |
+| ST-79 | A | 38 M.R.S. ch. 16-D Toxic Chemicals in Children's Products（§1691–1699-B，缅因议会全章 PDF，current through October 1, 2026） | https://www.legislature.maine.gov/statutes/38/title38ch16-D.pdf | 2026-12-19 |
+| ST-80 | A | Minn. Stat. §116.9401–116.9407（2026 Minnesota Statutes；章目录无 116.9404） | https://www.revisor.mn.gov/statutes/cite/116.9402 （其余各节同格式；目录 https://www.revisor.mn.gov/statutes/cite/116） | 2026-12-19 |
+| ST-81 | A | NY ECL §37-0905、37-0907、37-0909（NY Senate，最新修订 2020-04-17） | https://www.nysenate.gov/legislation/laws/ENV/37-0905 （其余同格式；目录 https://www.nysenate.gov/legislation/laws/ENV/A37T9） | 2026-12-19 |
 | ST-63 | A | NYSDEC, Toxic Chemicals in Children's Products Program: Chemicals and Practical Quantitation Limits Under Consideration, Draft Update, Feb. 2023（115 页；“Not a Final Agency Determination”）——原件未公开存档，以官方来源为准 | https://dec.ny.gov/sites/default/files/2026-06/nystccpchemicallist.pdf | 2026-12-11 |

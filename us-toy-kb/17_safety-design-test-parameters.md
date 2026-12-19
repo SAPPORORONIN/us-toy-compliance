@@ -413,6 +413,7 @@
 - 内容物为液体、膏体、凝胶、粉末的：F963 4.3.6 洁净度与防腐（§6.14.12）
 - 内装**水珠**的：16 CFR 1250.4（膨胀后尺寸、丙烯酰胺 ≤325 µg、警示，03 §5、05）；吸水膨胀材料按 F963 4.40 / 8.30（§6.10、§6.14.7）
 - **加热**：CPSC 同一提醒重申社交媒体上“微波加热捏捏乐”潮流的**严重烫伤**危险：加热后可能胀破，释放的材料可造成严重烫伤，填充物发粘、附着皮肤会持续传热；放在阳光直射处、热车内、取暖器旁也可能变得很烫 [SD-17]。提醒中未写伤害事故数量，也未链接此前的警告原文
+  - ❓ 被“重申”的此前警告原文仍未找到（Q-59）。2026-12-19 再查：26-684 正文没有超链接，也没写此前警告的日期或形式；CPSC 官方新闻稿清单数据文件（覆盖约 2026-02-19 至 2026-12-03）[SD-28] 中，标题含 squish、microwave、heat、burn、gel、stress、slime 的只有 26-684 一条。2026-02-19 以前的新闻稿和 CPSC 社交媒体本库未查
 
 **D. 毛绒捏捏（毛绒外套 + 填充）**
 - 按 §7.1；州毛绒玩具法（07c）
@@ -429,6 +430,8 @@
   - 1500.18(a)(17)(i) 原文还有一句：“The term ‘‘ball’’ also includes any multi-sided object formed by connecting planes into a generally spherical, ovoid, or ellipsoidal shape that is designated or intended to be used as a ball, and any **novelty item** of a generally spherical, ovoid, or ellipsoidal shape that is designated or intended to be used as a ball.”（60 FR 10752）；1500.19(a)(1) 的定义同样含 novelty item 一句（2024 年版 CFR）[SD-20][SD-21]
   - F963-23 3.1.7的“球”定义有 multi-sided object 一句，**没有** novelty item 一句
   - 2026-12-10 用户下载该规则全文 PDF（15 页），全文检索 squeez、soft、sponge、foam、stress 均为 0 处；“compression” 只出现在序言 B.9.a 一处，说的是造型黏土、橡皮泥等豁免品如以后要求标注，按零售时的形态 “without compression” 评估小零件，与球无关
+  - 2026-12-19 补读 1994 年拟议规则（59 FR，1994-07-01，FR Doc 94-16082）序言 “Balls and Small Balls” [SD-27]：“The Commission believes that Congress did not intend to apply the term 'ball' exclusively to spherical objects.”；立法要处理的是 “balls … typically used in children's games or play, such as board games, 'jacks,' paddle ball, or catch, rather than with rounded or spherical objects (such as the heads of figurines) produced during the molding of toys”；骰子不算球。全文检索 soft、foam、sponge、squeez、stress 均为 0 处。govinfo 只有 HTML 版，没有逐页页码
+  - 💡 解读：CPSC 是按“是否当球玩（扔、击、踢、滚、拍）”来界定的，排除模塑产生的圆形部件和骰子；以挤压为主要玩法、同时也能扔或滚的球形捏捏，仍可能落入定义。仍未找到 CPSC 对 squeeze / stress ball 的直接表述，需 CPSC 书面答复
 - 属于“球”时：<3 岁，在自重下任意方向能完全穿过 **1.75 英寸（44.4 mm）**模板孔的为禁止品（1500.18(a)(17)）；1500.18(a)(17) 原文未出现 “compression” 一词，**F963 4.34.1写明 “without compression”**；3 ~ <8 岁含小球须印警示（1500.19、F963 4.34.2 / 5.11.3，§2.4、03）
 - F963 4.24 挤压玩具与这里的捏捏乐不是同一概念：3.1.85定义的 squeeze toy 是**18 个月以下**、通常靠挤压气流发声、松手复原的手持软玩具；要求按 16 CFR 1510 拨浪鼓尺寸、在**不压缩**状态下测试；软填充（毛绒）的除外
 
@@ -436,6 +439,7 @@
 - F963 4.3.6 标题列出 “putties, gels”，要求洁净度和防腐（§6.14.12）；该节**排除美术材料**
 - **美术材料**：属于 1500.14(b)(8) 美术材料的，须毒理学家审查、印 “Conforms to ASTM D-4236” 等声明（§4C）；F963 1.4、4.29、5.12 要求玩具中的美术材料也符合 LHAMA
   - ❓ slime 是否属于美术材料，1500.14(b)(8)、已读的 F963 条文和 CPSC 美术材料指引两页都没有直接说明（Q-56）。NOV 数据中有 slime、slime 套装以 “Art Materials Labeling”（16 CFR 1500.14(b)(8)）为违规类别的记录（09 案例 8）
+  - 2026-12-19 找到 **CPSC 工作人员**的表述 [SD-26]：研讨会幻灯片《Art Materials at Import》（文件名日期 2022-09-15）问 “Slime kits often come with glue. Is glue in a slime kit subject to LHAMA?”，答 “No. Glue used in slime kits is not intended to create art (slime is not considered art).”；同页说单独销售的 PVA 胶 “commonly recognized as intended for art”。幻灯片注明 “may not necessarily reflect the views of the Commission”，是工作人员观点，不是委员会决定或规则。它与上面 NOV 数据中的 “Art Materials Labeling” 记录是否矛盾、那些记录针对的是 slime 本身还是套装中的其他美术材料，数据表看不出，仍保留 ❓
   - 若属于美术材料又是儿童产品：CPSC FAQ 写明儿童产品要求照常适用（§4C）
   - 1995 年 LHAMA 执法政策（60 FR 8188）[SD-22]：全文未出现 slime；关于 putties，序言写 “The status of glues, adhesives, and putties will depend on their intended use”，规则文字为：作为美术、手工、模型或爱好套装一部分销售的 putties 会执法；用于一般修补或建筑的 “are not subject to LHAMA”；单独销售、用于美术手工和模型制作的会执法
 - ❓ **硼**：本库未查到美国联邦或州对玩具中硼的限值，也未查到确认“没有限值”的官方来源（Q-57）
@@ -445,7 +449,7 @@
   - 缅因：优先化学品不含硼；现行 CHC 页面仍为 2015 年版 36 项，未见硼；**COC 清单（2017 年 7 月版）列有硼酸**，标注为 “EU Endocrine Disruptor / Category 1 Endocrine Disruptor”（07 §8A）
   - 明尼苏达：**2025 年 CHC 清单列有硼及 10 种硼化合物**（含硼酸、无水四硼酸钠，健康终点多为 Reproduction）；9 种优先化学品不含硼（07 §8A）
   - 纽约：DEC 2023 年 2 月化学品草案（非最终决定）未见硼（07 §8A）
-  - 以上清单 / 草案中**都没有给出硼的含量限值**；缅因 COC、明尼苏达 CHC 列入后对产品有什么义务，本库已读原文未写 ❓
+  - 以上清单 / 草案中**都没有给出硼的含量限值**；2026-12-19 读法条：缅因 COC / CHC、明尼苏达 CHC、纽约清单，列入本身都不对制造商产生报告义务或限值，义务从“优先化学品”或州规则另行指定开始，硼在这三州都不是（07 §8A）
 - NOV 数据中 slime 的其他违规类别：小零件警示（1500.19(b)(1)）、铅（15 U.S.C. 1278a）、邻苯（16 CFR 1307.3(a)）（09 案例 8）
 
 **G. 食物造型、加香味**
@@ -463,7 +467,8 @@
     - 两份原文引用的强制依据都是**小零件**规定，“像糖果”被写作危险的原因，没有引用针对仿食品外形的单独条文
   - 网络检索“州法禁止仿食品玩具”“玩具香味 / 致敏香料”均未找到线索；找到的仿食品外形限制都是针对大麻食品、电子烟（如 Minn. Stat. §325F.7821，只管 vapor product），不是玩具。检索结果不能作为“没有”的依据
   - 同日第二批：纽约 GBL §396-k、伊利诺伊 430 ILCS 125 和 430 ILCS 35、康涅狄格第 420d 章、马萨诸塞 c. 94B §1、威斯康星 ATCP 139、得克萨斯 H&SC 第 501 章（部分条文）——均未见针对仿食品外形或香味的条文。康涅狄格 §21a-335(v) 把 “candy, food … edible or chewable items” 列入“儿童产品”定义，用于铅含量限值，不是外形规定（07 §8）
-  - 本轮未能读到：加州官方法典网站（leginfo，Cloudflare 验证）、明尼苏达商务部 Toy Safety 页面（机器人验证）、马萨诸塞 105 CMR 650（PDF 未能解析）、新泽西 N.J.A.C. 13:45A-24（验证页）；其余州未查
+  - 2026-12-19 补读：马萨诸塞 105 CMR 650、新泽西 N.J.A.C. 13:45A-24 均无仿食品外形或香味条文（07 §8）
+  - 仍未能读到：加州官方法典网站（leginfo，Cloudflare 验证）、明尼苏达商务部 Toy Safety 页面（机器人验证）；其余州未查
 
 **H. CPSC F963 条款表中与捏捏乐相关的行**（“3rd-party Testing?” 一栏原文）[A-15]
 - 4.3.6 Cleanliness of Liquids, Pastes, Putties, Gels, Powders, and Items of Avian Feather Origin：**Yes**（列在 “Sections Applicable to Most Toys”）
@@ -522,4 +527,7 @@
 | SD-23 | A | eCFR 16 CFR 1500.18 Banned toys and other banned articles intended for use by children（页面 “up to date as of 12/09/2026. Title 16 was last amended 11/18/2026.”；2026-12-11 全文检索） | https://www.ecfr.gov/current/title-16/chapter-II/subchapter-C/part-1500/section-1500.18 | 2026-12-19 |
 | SD-24 | A | CPSC Release #95-018（1994-10-31）：CPSC Warns Of Choking Hazard From Halloween Pumpkin Erasers（2026-12-11 读） | https://www.cpsc.gov/Recalls/1994/cpsc-warns-of-choking-hazard-from-halloween-pumpkin-erasers | 2026-12-19 |
 | SD-25 | A | CPSC Recall 92-006（1991-10-30）：Diener Industries Recalls Halloween Giveaway Erasers（2026-12-11 读） | https://www.cpsc.gov/Recalls/1992/Diener-Industries-Recalls-Halloween-Giveaway-Erasers | 2026-12-19 |
+| SD-26 | A（工作人员观点） | CPSC staff, Art Materials at Import: How to Comply with CPSC Safety Requirements（webinar slides，文件名日期 2022-09-15） | https://www.cpsc.gov/s3fs-public/ArtMaterialsatImportWebinar09152022Slides.pdf | 2026-12-19 |
+| SD-27 | A | 59 FR（1994-07-01）CPSC Proposed Rule To Ban Small Balls Intended for Children Younger Than Three Years of Age and To Require Labeling of Certain Toys and Games（FR Doc 94-16082，govinfo HTML） | https://www.govinfo.gov/content/pkg/FR-1994-07-01/html/94-16082.htm | 2026-12-19 |
+| SD-28 | A | CPSC 新闻稿清单数据文件 news_release_listing.csv（覆盖约 2026-02-19 至 2026-12-03） | https://www.cpsc.gov/s3fs-public/news-data/news_release_listing.csv | 2026-12-19 |
 | SD-07 图 | A | 1500.48 Figure 1 尖点测试器、Figure 2 可触及性探头（LII 图像 ec03oc91.056.svg；1500.49 页另有 ec03oc91.057 / .058） | https://www.law.cornell.edu/images/ecfr/ec03oc91.056.svg |

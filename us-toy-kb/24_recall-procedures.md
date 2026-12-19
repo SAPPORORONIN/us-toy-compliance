@@ -126,7 +126,11 @@
     - (3) 须提交完整报告，“In particular, the report must include copies of complaints and claims”；
     - (6) 纠正措施计划须含：补救方式；足以判断措施有效、问题限于所报型号和生产日期的设计、事故、检测资料；面向分销商、零售商、消费者的通知（通常含与委员会的联合新闻稿、致零售商函件、售点海报）；同意委员会公开计划条款。
     - (8) 非企业原因导致超过 20 个工作日的，工作人员一般仍不作初步认定。
-  - 2021 版手册未写这一时限；1997 年公告中的时限现行是否仍然适用，本库未见 CPSC 的说明（❓）。
+  - 2021 版手册未写这一时限。✅ **2026-12-19 查清：20 个工作日现行仍在用**（Q-49）：
+    - CPSC 现行 “Fast Track Questions” 页 [RC-11]：Fast-Track 须提交 Full Report，包括 “an acceptable Corrective Action Plan (CAP) that is ready to be implemented within 20 working days”。同页：CAP 须含经批准的补救（全额退款，或经充分测试、有技术文件支持的更换 / 维修）、联合新闻稿、售点海报、经 CPSC 批准的逆向物流计划、公司主页通知、致分销链信函、社交媒体公告；可能违反 CPSC 强制标准的产品不走 Fast Track；企业不能及时召回的可自请退出，未达项目要求的，工作人员事先警告后可移出。页面未标日期。
+    - CPSC 2026 财年绩效预算请求（2025-05-30）p.17 关键绩效指标 KM2.2.3 [RC-12]：“Percentage of Fast-Track cases with corrective actions initiated within 20 business days of case opening”，FY2025 目标 96%，FY2026 目标 90%。
+    - 旁证：CPSC 监察长 2017-09-19 审计报告 [RC-13]，p.9 写 “within 20 working days of submitting an initial report to the CPSC”，p.11 写 CPSC 目标为 “within 20 working days of the case creation date”。
+    - 起算点各文件写法不同：1997 年公告和 OIG 写“提交初步报告后”，预算指标写 “case opening”，OIG 另一处写 “case creation date”。💡 评审时按“提交报告后 20 个工作日内能启动纠正”准备材料。
 
 ## 4. 自愿纠正措施（16 CFR 1115.20）〔RC-01〕
 
@@ -262,6 +266,16 @@
   - **见证销毁**：须事先书面发送至 recalledproductdisposal@cpsc.gov。
 - 企业认为已尽力执行的，可提交进度报告并申请结束监测。工作人员会考虑通知数量、退回和纠正数量、公告后事故、产品预期寿命等。
 - 停止监测后，企业仍应继续执行召回，**保留免费电话和网站召回公告**；变更的须立即通知 CPSC。
+- ✅ **月度进度报告（MPR）**（2026-12-19 读，Q-51）：
+  - CPSC MPR System 页 [RC-16]：每份与 CPSC 商定的 CAP 由合规官指导企业填报；报告召回单位总数、期间纠正数，并 “report any new incidents, as well as notifications to and contacts from consumers”；经 apps.saferproducts.gov 登录提交，权限由合规官授予。填报表格在门户内，需登录，本库未看到表格本身。
+  - 《Monthly Progress Report Instructional Guide》（2017）[RC-17]：上月报告 “By the first of each month” 提交；一般 “typically for 1 year”，直到 CPSC 通知不再需要（p.3）。字段：案号、报告期、合规官、召回企业、产品；受影响总数（以公告日为准）、本期纠正数、累计纠正数；按所在位置（制造商、分销商、零售商、消费者）的单位数；事故更新（本期报告的召回前 / 后事故、伤亡数、新事故消费者联系方式）；通知与回应（电话 / 电邮 / 邮寄通知数、消费者来电来信数、召回页面点击量、是否挂主页、社交媒体和广告投放数据、二手 / 拍卖网站监测）（p.1–3）。
+- ✅ **CPSC Recall Checklist**（页面标 Last updated 9/2021，2026-12-19 读）[RC-14]，公告后部分：
+  - “CPSC will monitor the recall by reviewing monthly reports, incoming complaints regarding the recall and products, and contacting retailers and/or consumers”；
+  - “Keep recall notice information posted on the firm's website indefinitely”，主页保持醒目链接；
+  - “Keep retail notifications/posters up in retail locations for 120 days or longer”；
+  - 发起阶段：停产、确定受影响 UPC / 日期码 / 型号、隔离库存、通知分销链停售、联系在途货物收货方、测试替换品或维修方案；**给返工品加永久标记或新永久标签以区别于缺陷品**；起草逆向物流计划；
+  - 通知文件：免费电话、联合新闻稿、社交媒体计划、主页链接、零售海报、客服话术 / FAQ、分别致零售商 / 分销商 / 消费者的信函，信封用红字标 “Important Safety Message” 或 “Safety Recall”；
+  - 成功要点：指定公司负责人；“Stay on message … Don't blame the consumer.”
 
 ### 7.3 防止召回产品回流（工作人员指引）〔RC-08〕
 召回手册第 IX 节列举的做法：
@@ -273,6 +287,7 @@
 - 明确告知员工 “donating recalled products is illegal”；
 - 堵住捐赠、清算、网络销售等召回后渠道；
 - 每日运行 SKU 封锁和库存报告。
+- ✅ CPSC《Guidelines for Retailers and Reverse Logistics Providers》（2013-04-12，2026-12-19 读）[RC-15]：页面只有第 I 节 “REGULATIONS”：禁止销售召回产品（引 2068(a)(2)，自愿召回和命令召回都算，“manufacturer” 含进口商）；“It is your responsibility to monitor CPSC recalls”；CPSC 可在正常营业时间不预约检查，拒绝检查违法；每次销售、许诺销售、分销、拒绝检查可各算一次违规。页面上的罚款数字是 2009 年的，已过时，现行上限见 04 §7。没有捐赠、清算、销毁的做法建议，这些在召回手册第 IX 节（见上）。
 
 ### 7.4 记录保存（工作人员指引）〔RC-08〕
 召回手册第 X 节建议在产品预期寿命内保存以下记录：
@@ -281,6 +296,19 @@
 - 分销记录（按产品线、批次、发货数量、日期、目的地）；
 - 质控检测记录；
 - 产品注册卡及其数据库。
+- 附录 A《Developing a Compliance Program》（2026-12-19 读）另写：“CPSC staff recommends retaining records for at least 5 years”。💡 两处并存：第 X 节说产品预期寿命内，附录 A 说至少 5 年，按较长的执行。
+
+### 7.5 召回手册第 VII 节后半和附录 B（工作人员指引）〔RC-08〕
+2026-12-19 补读（Q-51）：
+- 第 VII 节各通知方式：
+  - C Recall Alerts：“to make use of a recall alert, a company must have direct notice capability for all, or nearly all, consumers”；
+  - E 网站：“The CPSC strongly encourages companies to maintain their recall webpage(s) indefinitely.”；“After 120 days, or when the case is closed, companies may remove the dedicated recall webpage link”；链接 “should appear within the top 1/3 of the company's consumer home page”，链接文字含 “recall” 和 “safety”（p.23）；
+  - E 社交媒体：“Companies are expected to use any and all social media and mobile platforms on which the company maintains a presence”；“Keep it concise (#Recall hashtag, product name, hazard, remedy).”（p.23）；
+  - F 视频新闻稿：“CPSC encourages firms to produce video news releases for recalls.”；G 全国新闻发布会视产品知名度、数量和危险而定；
+  - H 零售海报：放在入口、收银台等处，写明 “Post until [date at least 120 days from recall announcement]”，简短醒目，免费电话大字放底部；未规定尺寸；
+  - I 联系方式：须提供电子邮箱、免费电话和网址；“consider offering a callback service to return calls within 24-48 hours”；
+  - 补救激励：p.21 写可以提供 “refunds, product repairs, product replacements, rebates, coupons, gifts, premiums”，但宣传时按退款、维修、更换三类表述。
+- 附录 B（p.37–38）：立案 → 调查 → 初步认定 / 低危结案 → 要求完整报告和 CAP → 技术评估 → 协商 CAP → 公告并接受 CAP → 召回监测和月报 → 结案；另列 Fast Track 一支。注 “These processes may be adapted to the circumstances of a case, as necessary.” 图中没有写时限。提取的文字没有箭头，方框之间的连接本库未核。
 
 ## 8. 信息公开（CPSA 第 6(b) 条）〔RC-07〕
 
@@ -288,7 +316,10 @@
 - CPSC 公开可识别制造商或贴牌方的信息前，原则上须 “not less than 15 days” 通知并提供摘要，给予评论机会（公共健康安全需要时可缩短）；
 - CPSC 须采取合理步骤确保信息准确、公开公平；
 - 应企业请求，公开时须附上其评论。
-- 例外情形（第 (b)(4) 款）本库未读。
+- ✅ 例外（2026-12-19 读，Q-51）：
+  - (b)(4)：(1)–(3) 款的事先通知程序 “shall not apply to the public disclosure of” ——(A) CPSC 已依第 2061 条（迫切危险产品）起诉的产品信息，或 CPSC 有合理理由认为违反消费品安全规则或本法 / 类似法律的产品信息；(B) “information in the course of or concerning a rulemaking proceeding”（及裁决、其他行政或司法程序）。
+  - (b)(5)：企业依第 15(b) 条提交的信息，CPSC 不得公开，除非 (A) 已依 15(c)/(d) 发出申诉，指称产品构成实质性产品危险；(B) “the Commission has accepted in writing a remedial settlement agreement dealing with such product”；(C) 提交人同意公开；(D) CPSC 公布认定公共健康安全需要以更短通知期公开。本款对上面 (b)(4)(A) 的产品不适用。
+  - 💡 对评审：违反强制标准（如 F963、小零件）的产品，CPSC 公开信息不受 15 天事先通知和 (b)(5) 保护；15(b) 报告本身一般在签订召回协议后才可能公开。
 
 ---
 
@@ -299,11 +330,11 @@
 
 ## 9. 本文件未覆盖 / 待查 ❓
 
-1. ~~Fast-Track 联邦公报原文~~ ✔ 2026-12-09（§3）；1997 年 20 个工作日时限现行是否仍适用 ❓
+1. ~~Fast-Track 联邦公报原文~~ ✔ 2026-12-09（§3）；~~20 个工作日时限现行是否仍适用~~ ✔ 2026-12-19（§3：CPSC 现行页面和 FY2026 绩效指标仍用）
 2. ~~16 CFR 1120~~ ✔ 2026-12-09（§5）
-3. 15 U.S.C. 2055(b)(4) 例外和 2055(b)(5)
-4. CPSC《Recall Checklist》《Guidelines for Retailers and Logistics Providers》、月度进度报告表格原文
-5. 召回手册附录 A（合规计划）、附录 B（流程图）、第 VII 节中各通知类型的细节（本次只读了前半）
+3. ~~15 U.S.C. 2055(b)(4) 例外和 2055(b)(5)~~ ✔ 2026-12-19（§8）
+4. ~~CPSC《Recall Checklist》《Guidelines for Retailers and Logistics Providers》、月度进度报告~~ ✔ 2026-12-19（§7.2、§7.3）；门户内的填报表格本身需登录，未看到
+5. ~~召回手册附录 A、附录 B、第 VII 节后半~~ ✔ 2026-12-19（§7.4、§7.5）
 6. 16 CFR 1116 第 6 条报告内容的完整列表（本次只读到开头）
 
 ---
@@ -321,5 +352,14 @@
 | RC-08 | A（工作人员指引） | CPSC, Product Safety Planning, Reporting, and Recall Handbook（Revised August 2021，文件名含 2025 技术修订，55 页，本地提取文字阅读） | https://www.cpsc.gov/s3fs-public/RecallHandbookFINAL9_2technicalrevision_3052025.pdf | 2026-12-09 |
 | RC-09 | A | 62 FR 39827–39828（1997-07-24），CPSC: Conditions Under Which the Staff Will Refrain From Making Preliminary Hazard Determinations，govinfo | https://www.govinfo.gov/content/pkg/FR-1997-07-24/html/97-19554.htm | 2026-12-09 |
 | RC-10 | A | eCFR 16 CFR Part 1120 Substantial Product Hazard List | https://www.ecfr.gov/current/title-16/chapter-II/subchapter-B/part-1120 | 2026-12-09 |
+| RC-11 | A | CPSC: Fast Track Questions（页面未标日期） | https://cpsc.gov/Business--Manufacturing/Recall-Guidance/Fast-Track-Questions | 2026-12-19 |
+| RC-12 | A | CPSC FY 2026 Performance Budget Request to Congress（2025-05-30；年度绩效计划 p.17，KM2.2.3） | https://www.cpsc.gov/s3fs-public/FY-2026-Budget-Request.pdf | 2026-12-19 |
+| RC-13 | A（监察长报告） | CPSC OIG, Audit of the Fast Track Recall Program（2017-09-19） | https://www.oversight.gov/sites/default/files/oig-reports/Fast%20Track%20Audit%20Report%20%283%29-%20FINAL%20091917.pdf | 2026-12-19 |
+| RC-14 | A | CPSC: Recall Checklist（Last updated 9/2021） | https://cpsc.gov/Business--Manufacturing/Recall-Guidance/Recall-Checklist | 2026-12-19 |
+| RC-15 | A | CPSC: Guidelines for Retailers and Reverse Logistics Providers（2013-04-12） | https://cpsc.gov/Business--Manufacturing/Recall-Guidance/Guidelines-for-Retailers-and-Reverse-Logistics-Providers | 2026-12-19 |
+| RC-16 | A | CPSC: Monthly Progress Report System（页面未标日期） | https://www.cpsc.gov/Business--Manufacturing/Recall-Guidance/monthly-progress-report-system | 2026-12-19 |
+| RC-17 | A | CPSC: Monthly Progress Report Instructional Guide（2017，文件名 8.23.2017） | https://www.cpsc.gov/s3fs-public/Monthly%20Progress%20Report%20Instructional%20Guide%208.23.2017.pdf | 2026-12-19 |
 
 （RC-03 未使用。）
+
+RC-07 为 2023 版 U.S. Code，之后有无修订未核。

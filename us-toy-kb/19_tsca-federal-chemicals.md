@@ -47,7 +47,9 @@
   - 回收塑料（未新加 PIP (3:1)）及其制成的产品或物品
   - 为维修目的、未新加 PIP (3:1) 的物品
 - **电子设备的较晚日期**：新的商用电子设备零件 2034-11-20；消费电子设备替换零件 2031-11-19 —— 751.407(a)(2)(x)(xi)
-- ❓ 条文差异：751.407(a)(2)(x) 正文列的是“new commercial electronic equipment”，而同条 (e)(3) 规定的安全数据表和标签措辞中写有“new consumer electronic equipment before November 20, 2034”。本库只记录这一差异，不作解释
+- 条文差异：751.407(a)(2)(x) 正文列的是“new commercial electronic equipment”，而同条 (e)(3) 规定的安全数据表和标签措辞中写有“new consumer electronic equipment before November 20, 2034”。
+  - ✅ 2026-12-19 查清含义（Q-44）：这段 (e)(3) 文字在 2024-11-19 联邦公报原刊登的规章文本里就是这样写的，不是 eCFR 编辑错误 [TS-12]。同一规则序言（89 FR 91504–91505，Unit III.D.1.f）写明：新零件 10 年延期 “except for consumer electronic equipment, which is still subject to the October 31, 2024 deadline”；“EPA continues to believe that the October 31, 2024, compliance deadline is practicable for the textile and consumer product industries, including consumer electronics”。消费电子只有**替换零件**延到 2031-11-19（7 年）。联邦公报中未见 EPA 对 (e)(3) 文字的更正。
+  - → **新增结论**：有约束力的是 (a)(2) 条文，与序言一致。带电子功能的玩具属消费品，**不能**引用 (e)(3) 的通知文字主张 2034 年；其中含 PIP (3:1) 的塑料零件（不属于 (b) 电路板、线束等排除范围的），按物品一般期限 2026-10-31 后不得分销。(e)(3) 文字与 (a)(2) 不一致，💡 看起来是起草不一致，EPA 没有说明
 - **下游通知**：加工或分销 PIP (3:1) 或含 PIP (3:1) **产品**的，须在安全数据表或标签中写入规定文字 —— 751.407(e)；条文写的是“products”，未写“articles”
 
 ## 3. PFAS 申报（40 CFR 705，TSCA §8(a)(7)）✅〔TS-02〕
@@ -93,6 +95,7 @@
   - 一般申报期始于 **2027-01-31 或 (c) 款所述日期后 60 天，以较早者为准**，为期 6 个月；只作为物品进口商申报、且属小型制造商的，为期 12 个月。
   - (c) 款原文：“EPA intends to publish a document in the Federal Register announcing the submission period date and revising or removing this paragraph (c).” 截至 2026-12-09，eCFR 现行文本仍保留 (c) 款。
   - ✅ 2026-12-19 复查：91 FR 18786 规则摘要写申报期始于 2027-01-31，或“forthcoming final rule”（对实体要求的修订）生效后 60 天，以较早者为准 [TS-08]。联邦公报 API 按 40 CFR 705 检索 EPA 文件，2026-04-13 这份之后没有新文件；对应的修订只有 2025-11-13 的拟议规则（FR Doc 2025-19882），终稿未发布；2026-04-14 之后也没有提到 PFAS 申报期的 EPA 文件 [TS-09]。即使终稿今天发布并立即生效，60 天后也已晚于 2027-01-31。→ **除非 EPA 再修改规则，申报期从 2027-01-31 开始**：一般申报人 6 个月，只作为物品进口商申报的小型制造商 12 个月。
+  - 再查（Q-43）：2026-04-14 以后只有一份提到 8(a)(7) 的 EPA 文件，91 FR 73228（2026-11-13）信息收集续期通知 [TS-11]，没写申报期日期，原文 “Once the revisions to the regulation are finalized, EPA expects a decrease of 3.4 million hours”，说明到 11-13 实体修订仍未定稿；eCFR 705.20 最新版本仍为 2026-04-13。结论不变。
   - EPA 的 TSCA 8(a)(7) 专题页（最后更新 2026-04-16）仍写 2026-10-13 / 2027-04-13 的旧截止日，没有反映 2026-04 规则后的日期 [TS-10]；以规则条文为准。
 - **PIP (3:1) 条文差异**（40 CFR 751.407，eCFR 直读复核）[TS-06]：
   - (a)(2)(x) 禁令写的是 2034-11-20 之后禁止用于 “new commercial electronic equipment” 等的零件。
@@ -110,7 +113,7 @@
 1. ~~TSCA §16 民事罚款的现行金额~~ ✔ 2026-12-09（§5A）
 2. ~~LCPFAC SNUR 进口物品条款~~ ✔ 2026-12-09（§5A）。其他涉及进口物品的 SNUR 未逐一查
 3. ~~705 “importer” 定义~~ ✔（未单设定义，见 §5A）；~~EPA 宣布申报期日期的联邦公报通知~~ ✔ 2026-12-19：未见通知，也未见实体修订终稿，按 705.20 申报期从 2027-01-31 开始（§3）
-4. ~~PIP (3:1) 差异~~ 已用 eCFR 复核，记录于 §5A；含义 ❓
+4. ~~PIP (3:1) 差异~~ 已用 eCFR 复核，记录于 §5A；~~含义~~ ✔ 2026-12-19（§5A：按序言，消费电子不享受 2034 年延期）
 
 ---
 
@@ -128,3 +131,5 @@
 | TS-08 | A | Federal Register API：2026-07062 Modification to the Start of the Submission Period for PFAS Reporting（91 FR 18786，2026-04-13）元数据和摘要 | https://www.federalregister.gov/api/v1/documents/2026-07062.json | 2026-12-19 |
 | TS-09 | A | Federal Register API：EPA 关于 40 CFR 705 的文件列表（共 9 份，最新 2026-04-13） | https://www.federalregister.gov/api/v1/documents.json?conditions[agencies][]=environmental-protection-agency&conditions[cfr][title]=40&conditions[cfr][part]=705&order=newest | 2026-12-19 |
 | TS-10 | A | EPA: TSCA Section 8(a)(7) Reporting and Recordkeeping Requirements for PFAS（Last updated April 16, 2026） | https://www.epa.gov/assessing-and-managing-chemicals-under-tsca/tsca-section-8a7-reporting-and-recordkeeping | 2026-12-19 |
+| TS-11 | A | 91 FR 73228（2026-11-13，FR Doc 2026-23125）EPA ICR 续期通知（TSCA 8(a)(7) PFAS 申报，EPA ICR No. 2682.04） | https://www.federalregister.gov/documents/2026/11/13/2026-23125/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-for | 2026-12-19 |
+| TS-12 | A | 89 FR 91486–91520（2024-11-19，FR Doc 2024-25758）decaBDE and PIP (3:1) 修订终稿，含序言 Unit III.D.1.f 和规章文本 751.407(e)(3)（govinfo HTML） | https://www.govinfo.gov/content/pkg/FR-2024-11-19/html/2024-25758.htm | 2026-12-19 |

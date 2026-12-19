@@ -80,6 +80,7 @@
   - 说明 18980.1(a)(17)(F)(ii)：代他人进行的运输视为由该他人进行。原因是 “common carriers and other entities, such as logistics providers, that merely move products” 若被纳入考虑，结果不合理（“nonsensical”）。
   - 说明 “import” 的含义：法案关注在加州到达生命周期终点的材料，不是只途经加州的货物。
   - 以上解释的是“谁是生产者”，**不涉及电商运输包装的“打包发货人”规则**（加州法条没有这一类）。其他州 3PL 问题见 Q-42，仍 ❓。
+  - 2026-12-19 补看批准法规文本 [PK-47]（Q-42，仍 ❓）：§18980.1.1(c)(4) 品牌规则 “does not apply to covered material packaging added to a good by a person other than the owner or licensee of the brand or trademark”，此时按 (f) 判定；(f)(1) “If a person subsequently sells or distributes the good using additional covered material packaging”，该人是追加包装的生产者；(f)(2)–(3) 批发商、零售商追加的包装由其负责。CalRecycle 没有对 3PL / fulfillment 的专门说明。💡 推断（不是官方说法）：结合 FSOR 对 “distribute” 须转移所有权的解释，只代为仓储发货、不取得所有权的 3PL 不像是 “sells or distributes” 的人，它代卖家加的外箱更可能归卖家。法规文本最后约 20,000 字符本次未读
 
 ### 3. 覆盖材料（PRC §42041(e)、(s)）✅ [PK-01]
 - “Covered material” = (A) **single-use packaging**（一次性包装，用完即回收/丢弃，生产者通常不再灌装重用）+ (B) 一次性塑料餐饮具。注意：**纸、玻璃、金属等所有材质的一次性包装均涵盖**（100% 可回收/可堆肥要求针对全部 covered material），但源头减量与回收率目标只针对**塑料** covered material（§42050(a)(c)）。
@@ -481,8 +482,8 @@ DEQ：“Failing to register or become a member of a producer responsibility org
 2. 科罗拉多条文对“品牌所有人自己委托代工”只写 licensee 的适用问题（看 CDPHE 规则 / CAA FAQ）。
 3. 收藏级展示盒能否适用“5 年以上长期保护”排除（CA、CO、ME、MD、WA），各州机构有无认定先例。
 4. 马里兰 Hallmark & Crayola 排除申请（2026-11-16）的内容与结果。
-5. 科罗拉多小生产者门槛的现行 CPI 调整数额：2024-07-01 起为 $5,506,200（§4 已读规则原文转载）；2025、2026 年是否调整，2026-12-19 仍未读到官方 CCR 现行文本（Q-38）。
-6. 第三方仓配（3PL）是否算电商运输包装的“打包发货人”。
+5. 科罗拉多小生产者门槛的现行 CPI 调整数额：2024-07-01 起为 $5,506,200（§4 已读规则原文转载）；2025、2026 年是否调整，2026-12-19 仍未读到官方 CCR 现行文本（Q-38）。同日再看：LII 转载 §1.8.2 仍为 “As of July 1, 2024 … ($5,506,200)”，修订记录止于 2024-07-30；但 CDPHE 固体废物规则页写 Part 1 “Amended 11/19/24, effective 01/14/25”（页面缓存日期不明），说明 LII 转载可能不是最新版本，须以官方 CCR 为准。
+6. 第三方仓配（3PL）是否算电商运输包装的“打包发货人”（2026-12-19：加州法规 18980.1.1(c)(4)、(f) 有“追加包装”规则，但仍无官方对 3PL 的说明，§1）。
 7. 各州费率表（CAA 公布）——属执行细节，是否纳入手册待定。
 
 ## 来源清单

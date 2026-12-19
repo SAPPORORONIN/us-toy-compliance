@@ -125,7 +125,7 @@
   - (a) 在加州销售的所有**硬质塑料瓶和硬质塑料容器**须标树脂识别码：三角形内为数字，三角形下为字母（1 PETE、2 HDPE、3 V、4 LDPE、5 PP、6 PS、7 OTHER）；
   - **(d) 树脂识别码不得放在追逐箭头内，除非该瓶或容器满足 42355.51(d) 的全州可回收条件。**
 - 立法顾问摘要：违反环保营销声明规定属**轻罪**（misdemeanor）。本法扩大了现有罪名并新增罪名。
-- **未读**：PRC 42358 罚则原文（目前只依 CalRecycle FAQ 转述，见 §2.3）。
+- PRC 42358 罚则（2026-12-19，只读到转载 [EC-08]，官方 leginfo 打不开 ❓）：(a) 市、县或州可处民事罚款，首次 $500、第二次 $1,000、第三次及以后 $2,000；(b) 罚款归起诉机关；(c) “are not exclusive and are in addition to the remedies” under B&P §17200 起。转载页标 “updated Jan. 1, 2012”，即这一节最近一次修订约在 2011 年，转载未显示 2021 年后的修改。
 
 ## 3. 明尼苏达 Minn. Stat. 325E.046 ✅〔EC-04〕
 - **适用对象（covered product）**：袋子、食品或饮料用品、**包装**（包装定义引 115A.03 subd. 22b）
@@ -173,11 +173,11 @@
 - 💡 拿不出依据的环保声明，评审时可以建议删除。
 
 ## 5. 本文件未覆盖 / 待查 ❓
-1. ~~加州 PRC 42355.51、B&P 17580 / 17580.5 原文~~ ✔ 2026-12-09（§2.4，2021 法案文本；此后是否修改 ❓）；PRC 42358 罚则原文 ❓
+1. ~~加州 PRC 42355.51、B&P 17580 / 17580.5 原文~~ ✔ 2026-12-09（§2.4，2021 法案文本；此后是否修改 ❓）；PRC 42358 罚则：只读到转载（§2.4，2011 年后未见修改），官方原文 ❓
 2. 加州及其他州关于**树脂识别码**形式的规定（如是否禁止把 RIC 放在追逐箭头内），本库未读原文
 3. ~~SB 343 初步禁令法院文书原文~~ ✔ 2026-12-09（§4A）；是否上诉 ❓
 4. ~~FTC《绿色指南》修订进展~~ ✔ 2026-12-09：联邦公报最新为 2023-03-07 研讨会通知，未见修订版（§4A）
-5. 其他州关于可回收、可降解、可堆肥标识的法律
+5. 其他州关于可回收、可降解、可堆肥标识的法律（2026-12-19 部分）：俄勒冈 DEQ 文件（约 2021 年）[EC-09] 写 Oregon SB 582（2021）“repealed provisions requiring the chasing arrows and RIC on plastic containers”，华盛顿 SB 5022（2021）也取消了塑料容器追逐箭头要求，截至 2021 年约 36 州要求塑料容器标 RIC。未找到其他州与 SB 343 类似、限制 “recyclable” 声明的已成法条文；查过 WebSearch 和明尼苏达、华盛顿官方法典。不能据此说“没有”❓
 
 ---
 
@@ -192,3 +192,5 @@
 | EC-06 | A | Order Granting Motion for Preliminary Injunction, California League of Food Producers v. Bonta, S.D. Cal. No. 3:26-cv-01675-WQH, ECF No. 24（2026-07-14，67 页）——原件未公开存档，以官方来源为准 | https://storage.courtlistener.com/recap/gov.uscourts.casd.847791/gov.uscourts.casd.847791.24.0.pdf（CourtListener RECAP 存档的 PACER 原件，带法院电子归档页眉；法院官方渠道 PACER 需登录付费，无公开直链。2026-12-19 打开核对：3:26-cv-01675，ECF No. 24，2026-07-14，67 页；2026-12-19 补登） | 2026-12-09 |
 | EC-07 | A | California SB 343（2021–2022，Chapter 507）Environmental advertising: recycling symbol: recyclability: products and packaging（leginfo 打印件 7 页，扫描件；2021 通过时文本）——原件未公开存档，以官方来源为准 | https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202120220SB343（官方链接 2026-12-13 补登） | 2026-12-09 |
 | EC-05 | A | Federal Register API：FTC 名下含 “Green Guides” 的文件（按日期倒序） | https://www.federalregister.gov/documents/2023/03/07/2023-04589/public-workshop-examining-guides-for-the-use-of-environmental-marketing-claims | 2026-12-09 |
+| EC-08 | B（非官方转载） | Cal. Pub. Res. Code §42358（california.public.law，标 “updated Jan. 1, 2012”） | https://california.public.law/codes/public_resources_code_section_42358 | 2026-12-19 |
+| EC-09 | A | Oregon DEQ: Truth in labeling laws today（无日期，内容截至约 2021） | https://www.oregon.gov/deq/recycling/Documents/recTILlawsToday.pdf | 2026-12-19 |

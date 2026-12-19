@@ -28,6 +28,8 @@
 
 **市场惯例记录（Q-16，2026-12-09）**：Pop Mart 美国官网（popmart.com/us）抽看 2 个商品页，均写 “Not suitable for persons under 15.”：Hirono Between Places Series Plush Doll Pendant（材料 Polyester / PVC / ABS / Zinc Alloy）、Hirono × Harry Potter Series Figures（PVC / ABS / Metal）。只抽看了这 2 页，不代表全部商品。实物包装上的年龄标注和警示原文，网页上看不到，本库未核（❓）。
 
+2026-12-19 补查（Q-16）：仍未找到 Pop Mart 官方发布的实物包装警示图片或原文；CPSC 警告 25-438 [S-17] 只讲正品识别，没有正品包装警示。零售商线索 [S-41]（C 级，Target.com 两个 THE MONSTERS 盲盒商品页，其中一个是第三方卖家）：“Suggested Age: 15 Years and Up”，同时 Warning 栏写 “WARNING: choking hazard - small parts. Not for children under 3 yrs.”。这是商品页数据字段，可能由卖家录入，不能代表包装实物；实物包装原文仍需拿样品或门店拍照核对（❓）。
+
 ## B. 但——标签不是决定因素（法规原文）✅
 
 1. “The manufacturer's label, in and of itself, is **not considered to be determinative**.” —— 16 CFR 1200.2(c)(1) [S-01]
