@@ -157,7 +157,7 @@ PRC §42081(a)(1)：行政民事罚款 **“not to exceed fifty thousand dollars
     - 该转载页的修订记录最后一条为 “47 CR 13, July 10, 2024, effective 7/30/2024”。2025、2026 年是否又作调整，本库未在州务卿官方 CCR 核对（❓）。
     - 2023 年拟议规则的 $5,320,000 是更早的数额。
   - ~~2026-12-19 再查（仍 ❓，Q-38）~~ 已由下一条取代：州务卿官方 CCR 的 6 CCR 1007-2 Part 1 PDF 对本工具打不开 [PK-54]；LII 转载页太长，读取到 §1.6 就截断，读不到 §1.8；Justia 只有 §18（“Current through Register Vol. 48, No. 11, June 10, 2025”），§18.1.6 和 §18.2.3(A) 只是引用 §1.8.2，不写数额 [PK-52]；CAA 2026 年 3 月版生产者指南也只引用 §1.8.2 [PK-55]。CDPHE 的委员会听证页列出 2025-05-20 前后的四项规则听证，其中一项是 “6 CCR 1007-2: Part 1, Section 18, Producer Responsibility”，引 C.R.S. 25-17-713 [PK-53]；这次是否同时调整了 §1.8.2 的数额，本库未读到规则文本。现行数额仍以 2024-07-01 的 $5,506,200 为最后核实值。
-  - ✅ **2026-12-19 现行数额**（据 JAX 从州务卿官方 CCR 页面核对 / 摘录，2026-12-19）[PK-54]：
+  - ✅ **2026-12-19 现行数额**（据 JAX 从州务卿官方 CCR 页面核对 / 摘录，2026-12-19；同日本库从州务卿规则目录页打开现行版 PDF，第 88 页 §1.8.1、§1.8.2 原文复核一致）[PK-54]：
     - 版本：Part 1 现行版 2026-07-15 生效（2026-05-19 采纳）。
     - §1.8.2 原文（JAX 逐字抄录）：“1.8.2 Producer Exemption Dollar Limit As of July 1, 2026, a producer is exempt from the requirements of Sections 25-17-701 - 25-17-716, C.R.S., of the Act and Section 18 of the Solid Waste Regulations if the producer is a person with less than five million seven hundred seventy nine thousand, two hundred ninety-seven dollars ($5,779,297) in realized gross total global revenue, not including on-premises alcohol sales, during the prior calendar year.”
     - 即：**2026-07-01 起，上一日历年全球总收入（不含店内酒类销售）低于 $5,779,297 的生产者豁免**。取代此前的 $5,506,200（2024-07-01 起）。
@@ -551,6 +551,6 @@ DEQ：“Failing to register or become a member of a producer responsibility org
 | PK-51 | A | Circular Action Alliance — Producer Resource Center（PRO 官方，科罗拉多会费与申报时间） | https://circularactionalliance.org/resources | 2026-12-19 |
 | PK-52 | A- | 6 CCR 1007-2 Part 1 §18 Producer Responsibility Regulations（Justia 转载，“Current through Register Vol. 48, No. 11, June 10, 2025”） | https://regulations.justia.com/states/colorado/1000/1007/rule-6-ccr-1007-2/part-1/part-b/section-6-ccr-1007-2-18 | 2026-12-19 |
 | PK-53 | A | CDPHE — Solid and Hazardous Waste Commission rulemaking hearings 页面 | https://cdphe.colorado.gov/shwc-rulemaking-hearings | 2026-12-19 |
-| PK-54 | A | Code of Colorado Regulations 6 CCR 1007-2 Part 1（州务卿官方 CCR；现行版 2026-07-15 生效，2026-05-19 采纳。本工具打不开，§1.8.1、§1.8.2 和首节编者注据 JAX 从官方页面核对 / 摘录，2026-12-19；PDF 不入库） | https://www.sos.state.co.us/CCR/6%20CCR%201007-2%20Part%201.pdf?ruleVersionId=12362&fileName=6+CCR+1007-2+Part+1 | 2026-12-19 |
+| PK-54 | A | Code of Colorado Regulations 6 CCR 1007-2 Part 1（州务卿官方 CCR 规则目录页；现行版 2026-07-15 生效，2026-05-19 采纳，eDocket 2026-00169，宗旨为更新生产者豁免限额的年度调整。2026-12-19 本工具从目录页打开现行版 PDF（ruleVersionId=12624），第 88 页 §1.8.1、§1.8.2 原文与本节摘录一致；首节编者注据 JAX 从官方页面摘录；PDF 不入库） | https://www.sos.state.co.us/CCR/DisplayRule.do?action=ruleinfo&ruleId=3021 | 2026-12-19 |
 | PK-55 | A | Circular Action Alliance — Colorado Producer Guidance 2026（Revised March 2026，PRO 官方） | https://static1.squarespace.com/static/64260ed078c36925b1cf3385/t/69c43013ec3ba0263271e3c4/1774465043268/Colorado+Producer+Guidance+2026.pdf | 2026-12-19 |
 | （未读） | — | MPCA — Extended producer responsibility for packaging（Radware CAPTCHA 拦截，未绕过） | https://www.pca.state.mn.us/air-water-land-climate/extended-producer-responsibility-for-packaging | 2026-12-07 |
