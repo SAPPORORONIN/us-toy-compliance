@@ -125,7 +125,7 @@
   - (a) 在加州销售的所有**硬质塑料瓶和硬质塑料容器**须标树脂识别码：三角形内为数字，三角形下为字母（1 PETE、2 HDPE、3 V、4 LDPE、5 PP、6 PS、7 OTHER）；
   - **(d) 树脂识别码不得放在追逐箭头内，除非该瓶或容器满足 42355.51(d) 的全州可回收条件。**
 - 立法顾问摘要：违反环保营销声明规定属**轻罪**（misdemeanor）。本法扩大了现有罪名并新增罪名。
-- PRC 42358 罚则（2026-12-19，只读到转载 [EC-08]，官方 leginfo 打不开 ❓）：(a) 市、县或州可处民事罚款，首次 $500、第二次 $1,000、第三次及以后 $2,000；(b) 罚款归起诉机关；(c) “are not exclusive and are in addition to the remedies” under B&P §17200 起。转载页标 “updated Jan. 1, 2012”，即这一节最近一次修订约在 2011 年，转载未显示 2021 年后的修改。
+- PRC 42358 罚则：以下列官方现行条文为准 [EC-10]。沿革注记：此前只读到非官方转载 [EC-08]（标 “updated Jan. 1, 2012”），其罚款数额和 (a)–(c) 与官方条文一致，但未收 (d)；官方条文核对后，转载只作对照。
   - ✅ **2026-12-19 官方现行条文**（据 JAX 从官方 leginfo 页面核对 / 摘录，2026-12-19）[EC-10]：
     - 内容（JAX 摘要，不是条文原文）：(a) 市、县或州可追究民事责任，第一次违规 $500、第二次 $1,000、第三次及以后每次 $2,000；(b) 罚款付给提起诉讼的 city attorney、city prosecutor、district attorney 或 Attorney General 办公室，AG 收到的罚款经立法机关拨款后可用于执行本章；(c) 本节救济不排他，另加 B&P §17200 起的救济；(d) 州机构执行本章的成本，AG 可应机构请求向责任人追偿。
     - 修订记录（JAX 逐字抄录）：“(Repealed (in Sec. 2) and added by Stats. 2011, Ch. 594, Sec. 1. (SB 567) Effective January 1, 2012. Section operative January 1, 2013, pursuant to Section 42358.5.)”
