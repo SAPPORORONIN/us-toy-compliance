@@ -1,6 +1,6 @@
 # 13b 州包装 EPR（生产者延伸责任）法律 — 纸 / 塑料 / 包装材料
 
-> 截至 2026-12-07；2026-12-19 复查科罗拉多会费日期和小生产者门槛、缅因时间表。各州正文由后台子研究写成（PK- 来源均为一手），§0、汇总表、待查由主研究补写。
+> 截至 2026-12-07；2026-12-19 复查科罗拉多会费日期和小生产者门槛、缅因时间表；2026-12-19 据用户从州务卿官方 CCR 摘录的 §1.8.2 原文更新科罗拉多门槛。各州正文由后台子研究写成（PK- 来源均为一手），§0、汇总表、待查由主研究补写。
 >
 >
 > 标记：✅ 已读一手文本（州法条 / 州法规 / 州机构或 PRO 官方页面）；🟡 二手（律所、实验室、行业协会）；❓ 未查到 / 待核实。
@@ -14,7 +14,7 @@
    - 电商运输包装（快递箱、填充物）的生产者是**打包发货给消费者的人**（CO、ME、OR、MN、MD、WA）。
    - ME、MN、MD、WA 允许通过**书面协议**把生产者责任转给另一方。
    - WA：**私牌（零售商自有品牌）产品的生产者是零售商**，除非合同另有约定。
-4. **小生产者门槛**（多数州按**全球 / 总收入**计，不限该州）：CA 在加州销售额 < 100 万美元（须申请）；CO、OR、WA < 500 万美元；ME、MN、MD < 200 万美元；多数州另有“进入该州的包装 < 1 吨”豁免。
+4. **小生产者门槛**（多数州按**全球 / 总收入**计，不限该州）：CA 在加州销售额 < 100 万美元（须申请）；CO 上一日历年全球总收入 < **$5,779,297**（2026-07-01 起；法定 500 万美元每年按 CPI 调整，§4）；OR、WA < 500 万美元；ME、MN、MD < 200 万美元；多数州另有“进入该州的包装 < 1 吨”豁免。
 5. **“已经不合规就不能卖”的日期**：
    - **已生效**：科罗拉多 2025-07-01；俄勒冈 2025-07-01 起收费；明尼苏达 2025-07-01 须为 PRO 会员；华盛顿 **2026-07-01** 须为 PRO 会员；马里兰 **2026-07-01** 起年度注册与申报
    - **即将到来**：加州 **2027-01-01**（或计划获批日，取较早者）起，未参加获批计划者禁售
@@ -145,7 +145,7 @@ PRC §42081(a)(1)：行政民事罚款 **“not to exceed fifty thousand dollars
 
 ### 4. 小生产者豁免（§25-17-713）✅ [PK-13]
 生产者如属以下之一即豁免：
-- (a) “less than five million dollars in **realized gross total revenue**, not including on-premises alcohol sales, during the prior calendar year”——注意条文**未限定为科州收入**，看的是总收入（按文义）；该金额每年 7 月 1 日按 Denver-Aurora-Lakewood CPI 调整（(2)）。当前调整后数额：搜索摘要显示约 5,506,200 美元（Wine Institute），**未读原文，待核实**。
+- (a) “less than five million dollars in **realized gross total revenue**, not including on-premises alcohol sales, during the prior calendar year”——注意条文**未限定为科州收入**，看的是总收入（按文义）；该金额每年 7 月 1 日按 Denver-Aurora-Lakewood CPI 调整（(2)）。当前调整后数额见下方 2026-12-19 条：**2026-07-01 起为 $5,779,297**（以下 2026-12-09 及更早的数额记录保留作沿革）。
   - 2026-12-09 复查：CDPHE Producer Responsibility 页面未列数额。规则位置据检索为 6 CCR 1007-2, Part 1, Section 18，条文本身未读。检索到三个不同数字：
     - 2023 年拟议规则（州务卿规则卷宗 2023-00207）为 $5,320,000；
     - Wine Institute 页面（2026-04-30 更新）为 $5,506,200；
@@ -156,7 +156,15 @@ PRC §42081(a)(1)：行政民事罚款 **“not to exceed fifty thousand dollars
     - §1.8.2 原文：“As of July 1, 2024, a producer is exempt … if the producer is a person with less than five million, five hundred six thousand, two hundred dollars ($5,506,200) in realized gross total revenue, not including on-premises alcohol sales, during the prior calendar year.”
     - 该转载页的修订记录最后一条为 “47 CR 13, July 10, 2024, effective 7/30/2024”。2025、2026 年是否又作调整，本库未在州务卿官方 CCR 核对（❓）。
     - 2023 年拟议规则的 $5,320,000 是更早的数额。
-  - 2026-12-19 再查（仍 ❓，Q-38）：州务卿官方 CCR 的 6 CCR 1007-2 Part 1 PDF 对本工具打不开 [PK-54]；LII 转载页太长，读取到 §1.6 就截断，读不到 §1.8；Justia 只有 §18（“Current through Register Vol. 48, No. 11, June 10, 2025”），§18.1.6 和 §18.2.3(A) 只是引用 §1.8.2，不写数额 [PK-52]；CAA 2026 年 3 月版生产者指南也只引用 §1.8.2 [PK-55]。CDPHE 的委员会听证页列出 2025-05-20 前后的四项规则听证，其中一项是 “6 CCR 1007-2: Part 1, Section 18, Producer Responsibility”，引 C.R.S. 25-17-713 [PK-53]；这次是否同时调整了 §1.8.2 的数额，本库未读到规则文本。现行数额仍以 2024-07-01 的 $5,506,200 为最后核实值。
+  - ~~2026-12-19 再查（仍 ❓，Q-38）~~ 已由下一条取代：州务卿官方 CCR 的 6 CCR 1007-2 Part 1 PDF 对本工具打不开 [PK-54]；LII 转载页太长，读取到 §1.6 就截断，读不到 §1.8；Justia 只有 §18（“Current through Register Vol. 48, No. 11, June 10, 2025”），§18.1.6 和 §18.2.3(A) 只是引用 §1.8.2，不写数额 [PK-52]；CAA 2026 年 3 月版生产者指南也只引用 §1.8.2 [PK-55]。CDPHE 的委员会听证页列出 2025-05-20 前后的四项规则听证，其中一项是 “6 CCR 1007-2: Part 1, Section 18, Producer Responsibility”，引 C.R.S. 25-17-713 [PK-53]；这次是否同时调整了 §1.8.2 的数额，本库未读到规则文本。现行数额仍以 2024-07-01 的 $5,506,200 为最后核实值。
+  - ✅ **2026-12-19 现行数额**（据 JAX 从州务卿官方 CCR 页面核对 / 摘录，2026-12-19）[PK-54]：
+    - 版本：Part 1 现行版 2026-07-15 生效（2026-05-19 采纳）。
+    - §1.8.2 原文（JAX 逐字抄录）：“1.8.2 Producer Exemption Dollar Limit As of July 1, 2026, a producer is exempt from the requirements of Sections 25-17-701 - 25-17-716, C.R.S., of the Act and Section 18 of the Solid Waste Regulations if the producer is a person with less than five million seven hundred seventy nine thousand, two hundred ninety-seven dollars ($5,779,297) in realized gross total global revenue, not including on-premises alcohol sales, during the prior calendar year.”
+    - 即：**2026-07-01 起，上一日历年全球总收入（不含店内酒类销售）低于 $5,779,297 的生产者豁免**。取代此前的 $5,506,200（2024-07-01 起）。
+    - 现行文字写 “realized gross total **global** revenue”；2024 年版（LII 转载）写 “realized gross total revenue”。现在规则明文按**全球**收入计，不只是本库此前“按文义”的理解。
+    - §1.8.1 是授权依据：委员会按 C.R.S. 25-17-713(2) 以 Denver-Aurora-Lakewood CPI 调整该限额（据 JAX 摘要）。
+    - 编者注（JAX 逐字抄录）：Part 1 文末只写 “[For history of this section, see Editor’s Notes in the first section, 6 CCR 1007-2]”；首节 History 中与 1.8 有关的条目为 “Part 1 rule 1.8 eff. 03/01/2011.”、“Part 1 rules 1.2, 1.8, Section 18 eff. 07/15/2023.”、“Part 1 rules 1.8.1, 1.8.2, Section 18 eff. 07/30/2024.”、“Part 1 rules 1.2, 1.3.2.G, 1.7.6, 1.8.1, 1.8.2, Section 10 eff. 07/15/2025.”。
+    - JAX 的提醒：首节 History 文档的现行版生效日是 2026-01-14，还没有列入 Part 1 于 2026-07-15 生效的这一版，所以编者注的历史清单落后于 Part 1 本身。History 显示 2025-07-15 也改过 §1.8.2，2025 年的数额本库未见（只影响沿革，不影响现行数额）。
 - (b) 上一日历年在科州销售/分销产品所用 covered materials **< 1 吨**；
 - (c)–(g) 政府、非营利组织、小型农业雇主、单店餐饮、建筑商等。
 
@@ -464,7 +472,7 @@ DEQ：“Failing to register or become a member of a producer responsibility org
 | 州 | 法律 | 生产者（中国代工 + 美国品牌） | 小生产者豁免 | 主要义务 | 关键日期 | 玩具零售包装 | 来源 | 核实 |
 |---|---|---|---|---|---|---|---|---|
 | **CA** | SB 54（PRC §42040 起；14 CCR 18980） | 品牌所有人 / 独家被许可人；兜底为向州内销售者（代工模式下第 (1) 项如何落位，需看法规定义） | 在加州销售额 < 100 万美元（**须申请**；不豁免 2032 可回收要求） | 加入 CAA 计划或独立申请；申报；缴费；塑料减量与回收率目标 | **2027-01-01** 起未参加者禁售；2032 全部可回收 / 可堆肥 | 覆盖（含吊牌挂卡） | PK-01~09 | ✅ |
-| **CO** | HB22-1355（C.R.S. 25-17-701 起） | 被许可人（条文只写 licensee）；品牌方不在美国 → 进口商；运输包装 → 发货人 | 总收入 < 500 万美元（按 CPI 调整）或 < 1 吨 | 加入 CAA；申报；缴费 | **2025-07-01** 起未参加者禁售；2026-01-01 首期会费 | 覆盖 | PK-10~15 | ✅ |
+| **CO** | HB22-1355（C.R.S. 25-17-701 起） | 被许可人（条文只写 licensee）；品牌方不在美国 → 进口商；运输包装 → 发货人 | 全球总收入 < $5,779,297（2026-07-01 起；法定 500 万美元按 CPI 每年调整）或 < 1 吨 | 加入 CAA；申报；缴费 | **2025-07-01** 起未参加者禁售；2026-01-01 首期会费 | 覆盖 | PK-10~15 | ✅ |
 | **ME** | 38 MRSA §2146（2025 c.383 重写） | 被许可制造并销售者 → **品牌法定所有人** → 美国 IOR；可书面协议转移 | 总收入 < 200 万美元（过渡期 500 万）或 < 1 吨；1–15 吨可选统一费率（≤ $7,500/年） | 向管理组织注册；申报；缴费 | 管理组织尚未签约；签约满 1 年后未合规者禁售 | 覆盖 | PK-16~18 | ✅ |
 | **OR** | SB 582（ORS 459A.860 起；OAR 340-090） | **指令生产并规定规格者 = 制造者**；品牌方不在美国 → 进口商 | 总收入 < 500 万美元（关联企业合并）或 < 1 公吨 | 加入 CAA；每年 5/31 申报；缴费；大生产者做生命周期评估 | 2025-07-01 起收费；每年 5/31 申报 | 覆盖（无 5 年排除） | PK-19~23 | ✅ |
 | **MN** | §115A.144 起 | 被许可制造并销售者 → **品牌所有人** → 美国 IOR；可合同转移 | 全球总收入 < 200 万美元或 < 1 吨 | 加入 PRO；申报；缴费 | 2025-07-01 须为 PRO 会员；**2029-01-01** 起未签约者不得投放 | 覆盖（无 5 年排除） | PK-24~29 | ✅ |
@@ -482,7 +490,7 @@ DEQ：“Failing to register or become a member of a producer responsibility org
 2. 科罗拉多条文对“品牌所有人自己委托代工”只写 licensee 的适用问题（看 CDPHE 规则 / CAA FAQ）。
 3. 收藏级展示盒能否适用“5 年以上长期保护”排除（CA、CO、ME、MD、WA），各州机构有无认定先例。
 4. 马里兰 Hallmark & Crayola 排除申请（2026-11-16）的内容与结果。
-5. 科罗拉多小生产者门槛的现行 CPI 调整数额：2024-07-01 起为 $5,506,200（§4 已读规则原文转载）；2025、2026 年是否调整，2026-12-19 仍未读到官方 CCR 现行文本（Q-38）。同日再看：LII 转载 §1.8.2 仍为 “As of July 1, 2024 … ($5,506,200)”，修订记录止于 2024-07-30；但 CDPHE 固体废物规则页写 Part 1 “Amended 11/19/24, effective 01/14/25”（页面缓存日期不明），说明 LII 转载可能不是最新版本，须以官方 CCR 为准。
+5. ~~科罗拉多小生产者门槛的现行 CPI 调整数额~~ ✔ 2026-12-19 据 JAX 从州务卿官方 CCR 摘录 §1.8.2：2026-07-01 起 $5,779,297（§4，Q-38）。此后每年 7 月 1 日可能再调，下次复查 2027-07 前后。
 6. 第三方仓配（3PL）是否算电商运输包装的“打包发货人”（2026-12-19：加州法规 18980.1.1(c)(4)、(f) 有“追加包装”规则，但仍无官方对 3PL 的说明，§1）。
 7. 各州费率表（CAA 公布）——属执行细节，是否纳入手册待定。
 
@@ -543,6 +551,6 @@ DEQ：“Failing to register or become a member of a producer responsibility org
 | PK-51 | A | Circular Action Alliance — Producer Resource Center（PRO 官方，科罗拉多会费与申报时间） | https://circularactionalliance.org/resources | 2026-12-19 |
 | PK-52 | A- | 6 CCR 1007-2 Part 1 §18 Producer Responsibility Regulations（Justia 转载，“Current through Register Vol. 48, No. 11, June 10, 2025”） | https://regulations.justia.com/states/colorado/1000/1007/rule-6-ccr-1007-2/part-1/part-b/section-6-ccr-1007-2-18 | 2026-12-19 |
 | PK-53 | A | CDPHE — Solid and Hazardous Waste Commission rulemaking hearings 页面 | https://cdphe.colorado.gov/shwc-rulemaking-hearings | 2026-12-19 |
-| PK-54 | A | Code of Colorado Regulations 6 CCR 1007-2 Part 1（州务卿官方 PDF，本工具打不开，待用户下载） | https://www.sos.state.co.us/CCR/6%20CCR%201007-2%20Part%201.pdf?ruleVersionId=12362&fileName=6+CCR+1007-2+Part+1 | 2026-12-19 |
+| PK-54 | A | Code of Colorado Regulations 6 CCR 1007-2 Part 1（州务卿官方 CCR；现行版 2026-07-15 生效，2026-05-19 采纳。本工具打不开，§1.8.1、§1.8.2 和首节编者注据 JAX 从官方页面核对 / 摘录，2026-12-19；PDF 不入库） | https://www.sos.state.co.us/CCR/6%20CCR%201007-2%20Part%201.pdf?ruleVersionId=12362&fileName=6+CCR+1007-2+Part+1 | 2026-12-19 |
 | PK-55 | A | Circular Action Alliance — Colorado Producer Guidance 2026（Revised March 2026，PRO 官方） | https://static1.squarespace.com/static/64260ed078c36925b1cf3385/t/69c43013ec3ba0263271e3c4/1774465043268/Colorado+Producer+Guidance+2026.pdf | 2026-12-19 |
 | （未读） | — | MPCA — Extended producer responsibility for packaging（Radware CAPTCHA 拦截，未绕过） | https://www.pca.state.mn.us/air-water-land-climate/extended-producer-responsibility-for-packaging | 2026-12-07 |

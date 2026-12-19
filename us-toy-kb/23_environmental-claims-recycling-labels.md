@@ -126,6 +126,10 @@
   - **(d) 树脂识别码不得放在追逐箭头内，除非该瓶或容器满足 42355.51(d) 的全州可回收条件。**
 - 立法顾问摘要：违反环保营销声明规定属**轻罪**（misdemeanor）。本法扩大了现有罪名并新增罪名。
 - PRC 42358 罚则（2026-12-19，只读到转载 [EC-08]，官方 leginfo 打不开 ❓）：(a) 市、县或州可处民事罚款，首次 $500、第二次 $1,000、第三次及以后 $2,000；(b) 罚款归起诉机关；(c) “are not exclusive and are in addition to the remedies” under B&P §17200 起。转载页标 “updated Jan. 1, 2012”，即这一节最近一次修订约在 2011 年，转载未显示 2021 年后的修改。
+  - ✅ **2026-12-19 官方现行条文**（据 JAX 从官方 leginfo 页面核对 / 摘录，2026-12-19）[EC-10]：
+    - 内容（JAX 摘要，不是条文原文）：(a) 市、县或州可追究民事责任，第一次违规 $500、第二次 $1,000、第三次及以后每次 $2,000；(b) 罚款付给提起诉讼的 city attorney、city prosecutor、district attorney 或 Attorney General 办公室，AG 收到的罚款经立法机关拨款后可用于执行本章；(c) 本节救济不排他，另加 B&P §17200 起的救济；(d) 州机构执行本章的成本，AG 可应机构请求向责任人追偿。
+    - 修订记录（JAX 逐字抄录）：“(Repealed (in Sec. 2) and added by Stats. 2011, Ch. 594, Sec. 1. (SB 567) Effective January 1, 2012. Section operative January 1, 2013, pursuant to Section 42358.5.)”
+    - 与转载对照：罚款数额和 (a)–(c) 一致；转载未记的 (d) 成本追偿以官方条文为准。2011 年 SB 567 之后无修订，所以 2021 年 SB 343 没有改这一节。
 
 ## 3. 明尼苏达 Minn. Stat. 325E.046 ✅〔EC-04〕
 - **适用对象（covered product）**：袋子、食品或饮料用品、**包装**（包装定义引 115A.03 subd. 22b）
@@ -173,7 +177,7 @@
 - 💡 拿不出依据的环保声明，评审时可以建议删除。
 
 ## 5. 本文件未覆盖 / 待查 ❓
-1. ~~加州 PRC 42355.51、B&P 17580 / 17580.5 原文~~ ✔ 2026-12-09（§2.4，2021 法案文本；此后是否修改 ❓）；PRC 42358 罚则：只读到转载（§2.4，2011 年后未见修改），官方原文 ❓
+1. ~~加州 PRC 42355.51、B&P 17580 / 17580.5 原文~~ ✔ 2026-12-09（§2.4，2021 法案文本；此后是否修改 ❓）；~~PRC 42358 罚则官方原文~~ ✔ 2026-12-19 据 JAX 从官方 leginfo 核对（§2.4，现行条文 (a)–(d)，2011 年 SB 567 后无修订）
 2. 加州及其他州关于**树脂识别码**形式的规定（如是否禁止把 RIC 放在追逐箭头内），本库未读原文
 3. ~~SB 343 初步禁令法院文书原文~~ ✔ 2026-12-09（§4A）；是否上诉 ❓
 4. ~~FTC《绿色指南》修订进展~~ ✔ 2026-12-09：联邦公报最新为 2023-03-07 研讨会通知，未见修订版（§4A）
@@ -194,3 +198,4 @@
 | EC-05 | A | Federal Register API：FTC 名下含 “Green Guides” 的文件（按日期倒序） | https://www.federalregister.gov/documents/2023/03/07/2023-04589/public-workshop-examining-guides-for-the-use-of-environmental-marketing-claims | 2026-12-09 |
 | EC-08 | B（非官方转载） | Cal. Pub. Res. Code §42358（california.public.law，标 “updated Jan. 1, 2012”） | https://california.public.law/codes/public_resources_code_section_42358 | 2026-12-19 |
 | EC-09 | A | Oregon DEQ: Truth in labeling laws today（无日期，内容截至约 2021） | https://www.oregon.gov/deq/recycling/Documents/recTILlawsToday.pdf | 2026-12-19 |
+| EC-10 | A | Cal. Pub. Res. Code §42358 官方现行文本（leginfo；本工具打不开，内容和修订记录据 JAX 从官方页面核对 / 摘录，2026-12-19） | https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PRC&sectionNum=42358 | 2026-12-19 |
