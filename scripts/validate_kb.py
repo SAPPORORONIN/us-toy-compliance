@@ -6,7 +6,7 @@
 
 检查项：
 1. 正文引用的来源编号都在某个来源登记表里存在。
-2. 登记表每条来源都有 URL 和访问日期。
+2. 登记表每条来源都有 URL 和访问日期（去敏测试报告原件不公开，没有 URL 属合理例外）。
 3. 正文没有指向已删除源文件（下载件、本地路径）的引用。
 4. 内部 Markdown 链接指向的文件存在。
 5. ❓ 标记与 90_open-questions.md 对应；正文引用的 Q-/L-/P-/D-/U- 编号在 90 中存在。
@@ -36,6 +36,8 @@ LOCAL_PATH = re.compile(r"[A-Za-z]:\\|/Users/|Administrator|Desktop[\\/]|本地�
 MD_LINK = re.compile(r"(?<!!)\[[^\]]*\]\(([^)\s]+)\)")
 CODE_PATH = re.compile(r"`([^`\s]+\.(?:md|py|html|json|yml|yaml|txt))`")
 PENDING_URL = re.compile(r"待查|原件不公开")
+# 去敏测试报告（如 18 章 TR-）：内容栏写明“已去标识”或“去敏”，位置栏写“原件不公开”
+DEIDENTIFIED = re.compile(r"已去标识|去敏")
 
 errors, warnings = [], []
 
@@ -103,7 +105,9 @@ for f, lines in texts.items():
         if URL.search(rest):
             has_url.add(sid)
         else:
-            if PENDING_URL.search(rest):
+            if DEIDENTIFIED.search(rest) and "原件不公开" in rest and "待查" not in rest:
+                pass  # 去敏测试报告：原件本来就不公开，没有链接是合理例外
+            elif PENDING_URL.search(rest):
                 warn(f, i, f"{sid} 没有官方链接（已标待查或原件不公开）")
             else:
                 err(f, i, f"{sid} 没有 URL，也没有标“待查”")
