@@ -158,7 +158,7 @@
   - 新增：2026-09-29 举办信息研讨会，说明下一轮 MRF 材料特性研究的范围和设计；2026-06-24 更新最终报告表 2；预计 2027 年前不发布完整新版报告。
   - 页面未提及上诉。检索到的律所文章（2026-07）称上诉 “highly likely”，但未见上诉已提出的官方记录（❓）。
 - ✅ **初步禁令裁定书原文**（2026-12-09 读用户下载的文件，67 页）[EC-06]：
-  - **案件**：California League of Food Producers et al. v. Rob Bonta（以加州总检察长官方身份被诉），美国加州南区联邦地区法院，Case No. 3:26-cv-01675-WQH，Document 24，2026-07-14 提交；Hayes 法官。
+  - **案件**：California League of Food Producers et al. v. Rob Bonta（以加州总检察长官方身份被诉），美国加州南区联邦地区法院，Case No. 3:26-cv-01675-WQH-BLM（案名栏；页眉为 -WQH-JAC），Document 24，2026-07-14 提交；Hayes 法官。
   - **原告**：食品、农产品、包装、零售行业的 21 个行业协会，包括 American Forest & Paper Association、Flexible Packaging Association、Consumer Brands Association、Personal Care Products Council、California Retailers Association 等。
   - **程序**：2026-03-17 起诉，2026-04-07 提交第一次修改诉状。
   - **原告主张**（第 8 页）：
@@ -193,7 +193,7 @@
 | EC-02 | A | CalRecycle: SB 343 Accurate Recycling Labels（含 2026-07-14 初步禁令说明） | https://calrecycle.ca.gov/wcs/recyclinglabels/ | 2026-12-09 |
 | EC-03 | A | CalRecycle: SB 343 Frequently Asked Questions（2025-08-13，5 页）——原件未公开存档，以官方来源为准 | https://www2.calrecycle.ca.gov/Docs/Web/131148 | 2026-12-09 |
 | EC-04 | A | Minn. Stat. 325E.046（2026 Minnesota Statutes） | https://www.revisor.mn.gov/statutes/cite/325E.046 | 2026-12-09 |
-| EC-06 | A | Order Granting Motion for Preliminary Injunction, California League of Food Producers v. Bonta, S.D. Cal. No. 3:26-cv-01675-WQH, ECF No. 24（2026-07-14，67 页）——原件未公开存档，以官方来源为准 | https://storage.courtlistener.com/recap/gov.uscourts.casd.847791/gov.uscourts.casd.847791.24.0.pdf（CourtListener RECAP 存档的 PACER 原件，带法院电子归档页眉；法院官方渠道 PACER 需登录付费，无公开直链。2026-12-19 打开核对：3:26-cv-01675，ECF No. 24，2026-07-14，67 页；2026-12-19 补登） | 2026-12-09 |
+| EC-06 | A | Order Granting Motion for Preliminary Injunction, California League of Food Producers v. Bonta, S.D. Cal. No. 3:26-cv-01675-WQH-BLM（裁定书案名栏写法；PDF 电子归档页眉为 3:26-cv-01675-WQH-JAC）, ECF No. 24（2026-07-14，67 页）——原件未公开存档，以官方来源为准 | https://storage.courtlistener.com/recap/gov.uscourts.casd.847791/gov.uscourts.casd.847791.24.0.pdf（CourtListener RECAP 存档的 PACER 原件，带法院电子归档页眉；法院官方渠道 PACER 需登录付费，无公开直链。2026-12-19 打开核对：3:26-cv-01675，ECF No. 24，2026-07-14，67 页；2026-12-19 补登） | 2026-12-09 |
 | EC-07 | A | California SB 343（2021–2022，Chapter 507）Environmental advertising: recycling symbol: recyclability: products and packaging（leginfo 打印件 7 页，扫描件；2021 通过时文本）——原件未公开存档，以官方来源为准 | https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202120220SB343（官方链接 2026-12-13 补登） | 2026-12-09 |
 | EC-05 | A | Federal Register API：FTC 名下含 “Green Guides” 的文件（按日期倒序） | https://www.federalregister.gov/documents/2023/03/07/2023-04589/public-workshop-examining-guides-for-the-use-of-environmental-marketing-claims | 2026-12-09 |
 | EC-08 | B（非官方转载） | Cal. Pub. Res. Code §42358（california.public.law，标 “updated Jan. 1, 2012”） | https://california.public.law/codes/public_resources_code_section_42358 | 2026-12-19 |
