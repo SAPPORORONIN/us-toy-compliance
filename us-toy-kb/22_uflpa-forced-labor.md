@@ -172,7 +172,46 @@
 - (b)：指使、资助或参与非法进口的人，罚款 “equal to the value of the article or articles”。
 - 💡 对评审：强迫劳动货物本身走 1307 + 19 CFR 12.42–12.44 的扣留 / 排除 / 没收程序（§5A）；1592 管的是申报不实，1595a(c)(2) 管不合规的安全类、知识产权类和原产地标记类货物（16、14 文件）。
 
-**UFLPA 战略第 VI 节**〔FL-12〕：2026-12-19 只读到目录（“VI. Guidance to Importers ... 40”）和执行摘要。执行摘要写指引涵盖 “due diligence, effective supply-chain tracing, and supply-chain management measures” 以及证据的 “type, nature, and extent”，与 §5A 法条一致；第 VI 节正文（含 CBP 指引引用的 VI.B 第 49–50 页证据清单）未读到 ❓。DHS 原件 PDF 在本环境被拒（403）。2025-08-19 更新（USTR 新闻稿）只写新增 78 个实体和新的高优先级行业，未提修改进口商指引；更新 PDF 未能打开。
+## 5D. UFLPA 战略第 VI 节“进口商指引”（2026-12-19 读用户下载的 DHS 原件）✅ [FL-12]
+
+2022-06-17 版，68 页；第 VI 节在第 40–51 页（页码按文件页脚）。UFLPA §3(b)(1)(A) 要求的“完全遵守指引”指的就是这一节（§5A）。以下按原文顺序摘要，引文为原句。
+
+**总述（第 40–41 页）**
+- 两条路径与 §2 一致：货物和投入物 “sourced completely from outside Xinjiang and have no connection to the UFLPA Entity List” 的，属适用性审查，证据见战略第 IV(B) 节；在推定范围内的，申请例外须同时满足完全遵守本节指引、完整答复 CBP 全部问询、以清楚且令人信服的证据证明非强迫劳动。
+- 推定也适用于在中国新疆以外或第三国生产、但含新疆或清单实体投入物的下游产品。
+- 尽职调查、追溯和取证上的障碍 “may prevent an importer from qualifying for an exception”；不能取得例外的货物 “are subject to exclusion, or seizure and forfeiture”。
+- 与 CBP 已审查并认定可入境的货物供应链完全相同的，可申报以加快放行（与 §2 的“汇总追溯报告”对应）。
+- 文件译成英文有助于 CBP 审查。
+
+**A. 尽职调查、供应链追溯、供应链管理（第 41–48 页）**
+- 尽职调查 = 评估、预防、减轻强迫劳动风险；按美国劳工部 Comply Chain 的 8 个要素（与 §5 CBP FAQ 所列一致）：
+  1. 与利益相关方沟通：进口商 “must engage with suppliers involved directly in the production”，并通过直接供应商或直接与原材料、部件生产者沟通；
+  2. 风险评估：须绘制供应链并找出有风险的环节。考虑因素包括原材料和部件来源、交易、各实体位置和身份、商业关系、用公开数据估计来自新疆的可能性（产地产能与产量不符时须加强调查）、是否使用被拘押者或经政府劳动计划转移的新疆工人；
+  3. 行为准则：涉及新疆或转移劳动力的供应链，准则 “must specifically forbid the use of forced labor” 并涵盖对口援疆、扶贫等劳动转移计划；准则应写进供应商合同（含允许审核方进入设施），合同可要求直接供应商督促上游供应商培训、自查或第三方审核、整改、报告；
+  4. 培训：对负责选择供应商的员工或代理 “must provide training”，内容含风险评估结果、进口禁令、推定、供应商被列入实体清单的风险和行为准则；
+  5. 监督：可信审核的 5 个核心要素：(1) 不预先通知、在工人在场时到场；(2) 检查 ILO 强迫劳动指标；(3) 用受访者母语、无雇主或政府恐吓地访谈工人、管理层和劳务中介；(4) 不受限进入工作场所及食堂、宿舍等；(5) 审阅文件以核对现场所见。审核应记录供应商参与政府劳动转移计划、接收新疆工人的情况。但 “audits, including third-party audits, are not alone sufficient to demonstrate due diligence”，新疆难以进行可信审核，这些障碍不免除遵守指引的义务；
+  6. 整改：发现强迫劳动指标时，“all importations of goods made prior to remediation are prohibited from entry”；继续采购须制定针对全部指标的纠正计划；政府主导的强迫劳动可能无法整改，纠正措施可能只能是终止合作。脚注 125、126：明知或罔顾强迫劳动仍继续获益，可能依 18 U.S.C. 1589(b) 承担刑事责任；
+  7. 独立审查：第三方验证是尽职调查的一部分，应定期评估体系有效性；
+  8. 公开报告：鼓励定期公开，不要求披露商业机密。
+- 供应链追溯：“Importers must know their suppliers and labor sources at all levels of the supply chain”；先绘制到原材料为止的完整供应链，再证明从源头到成品的监管链。方法有身份保持（全程不混合）和隔离（每批混合前已追溯并证明无强迫劳动）。同一工厂同时使用新疆内外材料的，进口货物有被扣留的风险。
+- 供应链管理：签约前筛查供应商；合同要求发现强迫劳动时供应商须整改，并写明不整改的后果（如终止合同）；能接触文件、人员和工人以核实，包括招募环节；用信息系统管理供应链绘图和风险评估数据并定期更新。
+- 第 47–48 页列出可参考的国际标准和美国政府资料（联合国工商业与人权指导原则、OECD 指南、ILO 资料、国务院 Responsible Sourcing Tool、劳工部 Comply Chain、CBP Reasonable Care 等），原文注明 “do not supersede this guidance”。
+
+**B. 证明货物不来自新疆的证据（第 49–50 页）**——即 CBP 指引附录 E 引用的 “Section VI, B, pages 49-50”（§5B）
+- 证据种类和程度 “will vary based on the facts and circumstances”，清单不穷尽。
+- CBP 可要求追溯整个供应链或某个部件，进口商应能提供：
+  - 供应链的详细说明：从原材料到成品的每个开采、生产、加工阶段（含第三国环节）、由谁在哪里完成，包括自制、分装和外包，以及各实体的角色和相互关系（如供应商同时是制造商）；
+  - 每个部件来源的证据：尽量用唯一标识追踪原材料和投入物；不同供应商的原料混合时，须有可审计的流程证明每种原料的来源和控制。
+- DNA 溯源、同位素检测可替代部分追溯，但须证明可靠、对应被替代的供应链环节，且结果可追溯到被审查的那批货物。
+
+**C. 证明非强迫劳动的证据（第 50–51 页）**——申请例外时用
+- 证据须证明恐吓威胁、利用弱势、限制行动、隔离、恶劣生活或工作条件、超时等指标 “do not exist or are fully remediated”。可包括：
+  - 整个供应链和运输环节的绘图，含各阶段参与的实体；
+  - 受推定约束实体中参与生产的**全部工人名单**：工资如何支付、付给谁；每名工人是否来自新疆及其户籍状态；产量与工人数是否相符（各岗位人数、投入和产出总量、工时和日产量记录）；
+  - 没有工人是在中国政府、兵团或清单实体参与下被招募、运送、转移、安置或接收的证据，以及各实体确保自愿招募的控制措施；
+  - 每名新疆工人自愿工作的证据：招募（含招聘会）、留任、运送、转移、生活和工作条件、接收各环节都没有胁迫或强迫劳动指标（含政府监控、限制行动、强制参加政治或语言文化课程）。
+- 用于证明的审核报告须说明方法、如何判断指标存在与否、所依据的全部证据，以及如何判断证据可靠。
+- 💡 对潮玩：这一节对证据的要求很高，很难从新疆或清单实体相关的供应链中取得例外；实际可行的是第 B 部分的适用性路径，即证明 PVC、棉、锂等投入物完全来自新疆以外、与清单实体无关。本节没有新增或改变本章已有结论，补充的是证据和审核的具体要求。
 
 ## 对评审的含义
 
@@ -181,7 +220,7 @@
 
 ## 6. 本文件未覆盖 / 待查 ❓
 1. ~~UFLPA 法条原文~~ ✔ 2026-12-09（§5A，§2(d)(2)(B) 与 §3）
-2. ~~CBP《进口商操作指引》~~ ✔ 2026-12-09 读 2026-06 新版（§5B）；UFLPA 战略 PDF 第 VI 节原文仍未读 ❓（指引附录 E 引用了“UFLPA Strategy, Section VI, B, pages 49-50”；2026-12-19 DHS PDF 在本环境被拒，见 §5C，待用户下载）
+2. ~~CBP《进口商操作指引》~~ ✔ 2026-12-09 读 2026-06 新版（§5B）；~~UFLPA 战略 PDF 第 VI 节原文~~ ✔ 2026-12-19 用户下载原件后读完（§5D）
 3. 违反 1307 条的处罚：12.44 规定扣押、没收程序 ✔；~~1307 条以外的罚款条款（19 U.S.C. 1592、1595a）~~ ✔ 2026-12-19（§5C）
 4. ~~19 CFR 12.42–12.45 原文~~ ✔ 2026-12-09（§5A）
 
@@ -202,4 +241,4 @@
 | FL-09 | A | CBP Forced Labor Enforcement Operational Guidance for Importers（Publication No. 5560-0526，2026-06-09，79 页，本地提取文字阅读） | https://www.cbp.gov/sites/default/files/2026-06/fld_importer_guidance_final_06092026_0.pdf | 2026-12-09 |
 | FL-10 | A | 19 U.S.C. 1592 Penalties for fraud, gross negligence, and negligence（govinfo，U.S. Code 2024 Edition） | https://www.govinfo.gov/link/uscode/19/1592?link-type=html | 2026-12-19 |
 | FL-11 | A | 19 U.S.C. 1595a Aiding unlawful importation（govinfo，U.S. Code 2024 Edition） | https://www.govinfo.gov/link/uscode/19/1595a?link-type=html | 2026-12-19 |
-| FL-12 | A | DHS, Strategy to Prevent the Importation of Goods Mined, Produced, or Manufactured with Forced Labor in the PRC（2022-06-17；只读到目录和执行摘要，第 VI 节未读）；USTR 2025-08-19 新闻稿 | https://www.dhs.gov/sites/default/files/2022-06/22_0617_fletf_uflpa-strategy.pdf （新闻稿 https://ustr.gov/about/policy-offices/press-office/press-releases/2025/august/forced-labor-enforcement-task-force-release-2025-update-uflpa-strategy） | 2026-12-19 |
+| FL-12 | A | DHS, Strategy to Prevent the Importation of Goods Mined, Produced, or Manufactured with Forced Labor in the PRC（2022-06-17，68 页；第 VI 节第 40–51 页，用户 2026-12-19 下载提供，原件未公开存档，以官方来源为准）；USTR 2025-08-19 新闻稿 | https://www.dhs.gov/sites/default/files/2022-06/22_0617_fletf_uflpa-strategy.pdf （新闻稿 https://ustr.gov/about/policy-offices/press-office/press-releases/2025/august/forced-labor-enforcement-task-force-release-2025-update-uflpa-strategy） | 2026-12-19 |
