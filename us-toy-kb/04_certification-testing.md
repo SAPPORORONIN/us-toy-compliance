@@ -376,40 +376,40 @@
 
 原 04 号文件引用的 S- 编号（S-04、S-11、S-12、S-13）登记在 sources.md。
 
-| ID | 等级 | 标题 | URL |
-|---|---|---|---|
-| B-01 | ✅ A | eCFR 16 CFR Part 1107（renderer API 全文） | https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-16?part=1107 |
-| B-02 | ✅ A | 16 CFR 1107.21 Periodic testing（LII） | https://www.law.cornell.edu/cfr/text/16/1107.21 |
-| B-03 | ✅ A | 16 CFR 1107.20 General requirements（LII） | https://www.law.cornell.edu/cfr/text/16/1107.20 |
-| B-04 | ✅ A | eCFR 结构 API，Part 1107 章节列表 | https://www.ecfr.gov/api/versioner/v1/structure/current/title-16.json?part=1107 |
-| B-05 | ✅ A | 16 CFR 1109.1（LII） | https://www.law.cornell.edu/cfr/text/16/1109.1 |
-| B-06 | ✅ A | 16 CFR 1109.5（LII） | https://www.law.cornell.edu/cfr/text/16/1109.5 |
-| B-07 | ✅ A | 15 U.S.C. 2063（CPSA §14）（LII） | https://www.law.cornell.edu/uscode/text/15/2063 |
-| B-08 | ✅ A | CPSC FAQ: Tracking Label | https://www.cpsc.gov/FAQ/Tracking-Label |
-| B-09 | ✅ A | CPSC FAQ: Small Batch | https://www.cpsc.gov/FAQ/Small-Batch |
-| B-10 | ✅ A | CPSC, Age Determination Guidelines (January 2020) PDF | https://www.cpsc.gov/s3fs-public/pdfs/blk_media_adg.pdf |
-| B-11 | ✅ A | 16 CFR 1200.2（LII） | https://www.law.cornell.edu/cfr/text/16/1200.2 |
-| B-12 | ✅ A | Certificates of Compliance, Final Rule, 90 FR 1800（2025-01-08）全文 | https://www.federalregister.gov/documents/full_text/text/2025/01/08/2024-30826.txt |
-| B-13 | ✅ A | Certificates of Compliance; Correction, 90 FR 45917（2025-09-24） | https://www.federalregister.gov/documents/full_text/text/2025/09/24/2025-18521.txt |
-| B-14 | ✅ A | CPSC eFiling 主页 | https://www.cpsc.gov/eFiling |
-| B-15 | ✅ A | CPSC eFiling FAQ | https://www.cpsc.gov/FAQ/eFiling-Frequently-Asked-Questions-FAQ |
-| B-16 | ✅ A | CPSC 新闻稿 26-604（2026-07-08）：eFiling 生效 | https://www.cpsc.gov/Newsroom/News-Releases/2026/CPSC-Implements-Mandatory-eFiling-for-Certificates-of-Compliance-Targeting-Dangerous-Foreign-Imports |
-| B-17 | ✅ A | CPSC: Citations, Testing Exclusions, and Disclaims（2026-09） | https://www.cpsc.gov/s3fs-public/20260928eFilingCitationTestingExclusionDisclaimGuidance.pdf |
-| B-18 | ✅ A | CPSC Guidance for Mail Shipments on eFiling（2026-10） | https://www.cpsc.gov/s3fs-public/CPSC-Guidance-for-Mail-Shipments-6B-Cleared-October-2026.pdf |
-| B-19 | ✅ A | 15 U.S.C. 2064（CPSA §15）（LII） | https://www.law.cornell.edu/uscode/text/15/2064 |
-| B-20 | ✅ A | 16 CFR 1115.14（LII） | https://www.law.cornell.edu/cfr/text/16/1115.14 |
-| B-21 | ✅ A | 15 U.S.C. 2068（CPSA §19）（LII） | https://www.law.cornell.edu/uscode/text/15/2068 |
-| B-22 | ✅ A | 15 U.S.C. 2066（CPSA §17）（LII） | https://www.law.cornell.edu/uscode/text/15/2066 |
-| B-23 | ✅ A | Civil Penalties; Notice of Adjusted Maximum Amounts, 91 FR 76758（2026-11-27） | https://www.federalregister.gov/documents/full_text/text/2026/11/27/2026-24153.txt |
-| B-24 | ✅ A | Federal Register API：CPSC 历次民事罚款调整公告列表（含 2021-12-01 公告） | https://www.federalregister.gov/api/v1/documents.json?conditions[term]=civil%20penalties%20inflation%20adjustment&conditions[agencies][]=consumer-product-safety-commission |
-| B-25 | ✅ A | SaferProducts.gov Small Batch Manufacturer's Registry | https://www.saferproducts.gov/BusinessRegister/SmallBatchManufacturer |
-| B-26 | ✅ A | CPSC Warning 25-438（2025-08-18）：Labubu 仿冒品 | https://www.cpsc.gov/Warnings/2025/Consumer-Safety-Alert-CPSC-Issues-Urgent-Safety-Warning-to-Labubu-Collectors |
-| B-27 | 🟡 B | FedEx CPSC 指引（仅检索摘要，未逐页阅读） | https://www.fedex.com/content/dam/fedex/apac-asia-pacific/downloads/fedex-cpsc-faq-en-apac.pdf |
-| B-28 | ✅ A | 16 CFR 1500.121（LII） | https://www.law.cornell.edu/cfr/text/16/1500.121 |
-| B-29 | ✅ A | 16 CFR 1500.19（LII） | https://www.law.cornell.edu/cfr/text/16/1500.19 |
-| B-30 | ✅ A | CPSC: Rules Requiring a GCC – General Use Products | https://www.cpsc.gov/Business--Manufacturing/Testing-Certification/Lab-Accreditation/Rules-Requiring-a-General-Certificate-of-Conformity |
-| B-31 | ✅ A | 16 CFR 1262.1、1262.2（LII） | https://www.law.cornell.edu/cfr/text/16/1262.1 ；https://www.law.cornell.edu/cfr/text/16/1262.2 |
-| B-32 | ✅ A | 16 CFR 1263.1（LII） | https://www.law.cornell.edu/cfr/text/16/1263.1 |
-| B-33 | ✅ A | Button Cell or Coin Batteries DFR, 91 FR 74086（2026-11-18）（FR API 元数据；2026-12-19 复读：effective_on 2027-02-13，comments_close_on 2026-12-18，无更正或撤回记录） | https://www.federalregister.gov/api/v1/documents/2026-23435.json |
-| B-34 | ✅ A | 16 CFR 1303.1（LII） | https://www.law.cornell.edu/cfr/text/16/1303.1 |
-| B-35 | ✅ A | Federal Register API：CPSC 文件列表（2026-11-01 以后，按 “button cell” 检索仅 1 份；全部 CPSC 文件最新至 2026-12-18），2026-12-19 读 | https://www.federalregister.gov/api/v1/documents.json?conditions[agencies][]=consumer-product-safety-commission&order=newest |
+| ID | 等级 | 标题 | URL | 访问 |
+|---|---|---|---|---|
+| B-01 | ✅ A | eCFR 16 CFR Part 1107（renderer API 全文） | https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-16?part=1107 | 2026-12-19 |
+| B-02 | ✅ A | 16 CFR 1107.21 Periodic testing（LII） | https://www.law.cornell.edu/cfr/text/16/1107.21 | 2026-12-19 |
+| B-03 | ✅ A | 16 CFR 1107.20 General requirements（LII） | https://www.law.cornell.edu/cfr/text/16/1107.20 | 2026-12-19 |
+| B-04 | ✅ A | eCFR 结构 API，Part 1107 章节列表 | https://www.ecfr.gov/api/versioner/v1/structure/current/title-16.json?part=1107 | 2026-12-19 |
+| B-05 | ✅ A | 16 CFR 1109.1（LII） | https://www.law.cornell.edu/cfr/text/16/1109.1 | 2026-12-19 |
+| B-06 | ✅ A | 16 CFR 1109.5（LII） | https://www.law.cornell.edu/cfr/text/16/1109.5 | 2026-12-19 |
+| B-07 | ✅ A | 15 U.S.C. 2063（CPSA §14）（LII） | https://www.law.cornell.edu/uscode/text/15/2063 | 2026-12-19 |
+| B-08 | ✅ A | CPSC FAQ: Tracking Label | https://www.cpsc.gov/FAQ/Tracking-Label | 2026-12-19 |
+| B-09 | ✅ A | CPSC FAQ: Small Batch | https://www.cpsc.gov/FAQ/Small-Batch | 2026-12-19 |
+| B-10 | ✅ A | CPSC, Age Determination Guidelines (January 2020) PDF | https://www.cpsc.gov/s3fs-public/pdfs/blk_media_adg.pdf | 2026-12-19 |
+| B-11 | ✅ A | 16 CFR 1200.2（LII） | https://www.law.cornell.edu/cfr/text/16/1200.2 | 2026-12-19 |
+| B-12 | ✅ A | Certificates of Compliance, Final Rule, 90 FR 1800（2025-01-08）全文 | https://www.federalregister.gov/documents/full_text/text/2025/01/08/2024-30826.txt | 2026-12-19 |
+| B-13 | ✅ A | Certificates of Compliance; Correction, 90 FR 45917（2025-09-24） | https://www.federalregister.gov/documents/full_text/text/2025/09/24/2025-18521.txt | 2026-12-19 |
+| B-14 | ✅ A | CPSC eFiling 主页 | https://www.cpsc.gov/eFiling | 2026-12-19 |
+| B-15 | ✅ A | CPSC eFiling FAQ | https://www.cpsc.gov/FAQ/eFiling-Frequently-Asked-Questions-FAQ | 2026-12-19 |
+| B-16 | ✅ A | CPSC 新闻稿 26-604（2026-07-08）：eFiling 生效 | https://www.cpsc.gov/Newsroom/News-Releases/2026/CPSC-Implements-Mandatory-eFiling-for-Certificates-of-Compliance-Targeting-Dangerous-Foreign-Imports | 2026-12-19 |
+| B-17 | ✅ A | CPSC: Citations, Testing Exclusions, and Disclaims（2026-09） | https://www.cpsc.gov/s3fs-public/20260928eFilingCitationTestingExclusionDisclaimGuidance.pdf | 2026-12-19 |
+| B-18 | ✅ A | CPSC Guidance for Mail Shipments on eFiling（2026-10） | https://www.cpsc.gov/s3fs-public/CPSC-Guidance-for-Mail-Shipments-6B-Cleared-October-2026.pdf | 2026-12-19 |
+| B-19 | ✅ A | 15 U.S.C. 2064（CPSA §15）（LII） | https://www.law.cornell.edu/uscode/text/15/2064 | 2026-12-19 |
+| B-20 | ✅ A | 16 CFR 1115.14（LII） | https://www.law.cornell.edu/cfr/text/16/1115.14 | 2026-12-19 |
+| B-21 | ✅ A | 15 U.S.C. 2068（CPSA §19）（LII） | https://www.law.cornell.edu/uscode/text/15/2068 | 2026-12-19 |
+| B-22 | ✅ A | 15 U.S.C. 2066（CPSA §17）（LII） | https://www.law.cornell.edu/uscode/text/15/2066 | 2026-12-19 |
+| B-23 | ✅ A | Civil Penalties; Notice of Adjusted Maximum Amounts, 91 FR 76758（2026-11-27） | https://www.federalregister.gov/documents/full_text/text/2026/11/27/2026-24153.txt | 2026-12-19 |
+| B-24 | ✅ A | Federal Register API：CPSC 历次民事罚款调整公告列表（含 2021-12-01 公告） | https://www.federalregister.gov/api/v1/documents.json?conditions[term]=civil%20penalties%20inflation%20adjustment&conditions[agencies][]=consumer-product-safety-commission | 2026-12-19 |
+| B-25 | ✅ A | SaferProducts.gov Small Batch Manufacturer's Registry | https://www.saferproducts.gov/BusinessRegister/SmallBatchManufacturer | 2026-12-19 |
+| B-26 | ✅ A | CPSC Warning 25-438（2025-08-18）：Labubu 仿冒品 | https://www.cpsc.gov/Warnings/2025/Consumer-Safety-Alert-CPSC-Issues-Urgent-Safety-Warning-to-Labubu-Collectors | 2026-12-19 |
+| B-27 | 🟡 B | FedEx CPSC 指引（仅检索摘要，未逐页阅读） | https://www.fedex.com/content/dam/fedex/apac-asia-pacific/downloads/fedex-cpsc-faq-en-apac.pdf | 2026-12-19 |
+| B-28 | ✅ A | 16 CFR 1500.121（LII） | https://www.law.cornell.edu/cfr/text/16/1500.121 | 2026-12-19 |
+| B-29 | ✅ A | 16 CFR 1500.19（LII） | https://www.law.cornell.edu/cfr/text/16/1500.19 | 2026-12-19 |
+| B-30 | ✅ A | CPSC: Rules Requiring a GCC – General Use Products | https://www.cpsc.gov/Business--Manufacturing/Testing-Certification/Lab-Accreditation/Rules-Requiring-a-General-Certificate-of-Conformity | 2026-12-19 |
+| B-31 | ✅ A | 16 CFR 1262.1、1262.2（LII） | https://www.law.cornell.edu/cfr/text/16/1262.1 ；https://www.law.cornell.edu/cfr/text/16/1262.2 | 2026-12-19 |
+| B-32 | ✅ A | 16 CFR 1263.1（LII） | https://www.law.cornell.edu/cfr/text/16/1263.1 | 2026-12-19 |
+| B-33 | ✅ A | Button Cell or Coin Batteries DFR, 91 FR 74086（2026-11-18）（FR API 元数据；2026-12-19 复读：effective_on 2027-02-13，comments_close_on 2026-12-18，无更正或撤回记录） | https://www.federalregister.gov/api/v1/documents/2026-23435.json | 2026-12-19 |
+| B-34 | ✅ A | 16 CFR 1303.1（LII） | https://www.law.cornell.edu/cfr/text/16/1303.1 | 2026-12-19 |
+| B-35 | ✅ A | Federal Register API：CPSC 文件列表（2026-11-01 以后，按 “button cell” 检索仅 1 份；全部 CPSC 文件最新至 2026-12-18），2026-12-19 读 | https://www.federalregister.gov/api/v1/documents.json?conditions[agencies][]=consumer-product-safety-commission&order=newest | 2026-12-19 |

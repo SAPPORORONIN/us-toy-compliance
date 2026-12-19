@@ -201,34 +201,34 @@ CalRecycle 官方页 [BT-10]：
 
 ## 来源（访问日期 2026-12-07）
 
-| ID | 级 | 标题 | URL |
-|---|---|---|---|
-| BT-01 | A | RCW 70A.555.010 Definitions | https://app.leg.wa.gov/RCW/default.aspx?cite=70A.555.010 |
-| BT-02 | A | RCW 70A.555.020 / .030 / .110 / .130 | https://app.leg.wa.gov/RCW/default.aspx?cite=70A.555.020 |
-| BT-03 | A | 415 ILCS 205/10 Definitions | https://ilga.gov/ftp/ILCS/Ch%200415/Act%200205/041502050K10.html |
-| BT-04 | A | 415 ILCS 205/15、205/20、205/25 | https://ilga.gov/ftp/ILCS/Ch%200415/Act%200205/041502050K15.html |
-| BT-05 | A | CT Office of Legislative Research, Public Act Summary PA 25-34（sHB 5019），12 页，已读全文 | https://prdext3.cga.ct.gov/2025/sum/pdf/2025SUM00034-R02HB-05019-SUM.pdf |
-| BT-06 | A | Colorado General Assembly, SB25-163 法案页（enacted summary） | https://leg.colorado.gov/bills/SB25-163 |
-| BT-07 | B | Mitchell Williams 律所：Battery Stewardship Act: Colorado Enacts Legislation（检索摘要） | https://www.mitchellwilliamslaw.com/battery-stewardship-act-colorado-enacts-legislation-establishing-a-framework-for-management |
-| BT-08 | A | CalRecycle: SB 1215 Covered Battery-Embedded Products | https://calrecycle.ca.gov/electronics/embeddedbatteries/ |
-| BT-09 | B | CDTFA / National Law Review 等关于 CBEP 费率的检索摘要 | https://natlawreview.com/article/california-embedded-battery-recycling-fee-kicks-january-1-2026 |
-| BT-10 | A | CalRecycle: Battery Stewardship（Responsible Battery Recycling Act） | https://calrecycle.ca.gov/EPR/batteries/ |
-| BT-11 | B | The Toy Association, 2025 State Legislative Review（原件未公开存档，以官方来源为准） | https://www.toyassociation.org/common/Uploaded%20files/toyassociation/advocacy/state-leg-review.pdf |
-| BT-12 | B | Product Stewardship Institute: Batteries | https://productstewardship.us/products/batteries/ |
-| BT-13 | A | Colorado Session Laws 2025, Ch. 421（SB 25-163，pp. 2380–2403，24 页）——原件未公开存档，以官方来源为准（2026-12-08 读） | https://leg.colorado.gov/bills/SB25-163（法案页；会期法律 Ch. 421 PDF 直链待查，见 Q-60；2026-12-13 补登） |
-| BT-14 | A | Colorado SB 25-163 Signed Act（34 页）——原件未公开存档，以官方来源为准（2026-12-08 与 BT-13 交叉核对） | https://leg.colorado.gov/bills/SB25-163（法案页，列有 Signed Act；2026-12-13 补登） |
-| BT-15 | A | CDTFA: Covered Electronic Waste Recycling Fee guide（含 CBE 费，2026-12-09 读） | https://www.cdtfa.ca.gov/taxes-and-fees/covered-electronic-waste-recycling-fee/ |
-| BT-16 | A | CalRecycle: SB 1215 Covered Battery-Embedded Products；SB 1215 Emergency Regulations 页（2026-12-09 读） | https://calrecycle.ca.gov/electronics/embeddedbatteries/ ；https://calrecycle.ca.gov/laws/rulemaking/sb1215cbeper/ |
-| BT-17 | A | 415 ILCS 205/65 Marking requirements for batteries（2026-12-09 读） | https://ilga.gov/legislation/ilcs/documents/041502050K65.htm |
-| BT-18 | A | Neb. Rev. Stat. 81-15,315、81-15,316（2026-12-09 读） | https://nebraskalegislature.gov/laws/statutes.php?statute=81-15%2C315 |
-| BT-19 | A | 10 V.S.A. chapter 168（Vermont Statutes Online，2026-12-09 读） | https://legislature.vermont.gov/statutes/fullchapter/10/168 |
-| BT-20 | A | D.C. Code §§ 8-771.01、8-771.02（D.C. Law Library，current through Nov. 9, 2026） | https://code.dccouncil.gov/us/dc/council/code/sections/8-771.01 |
-| BT-21 | A | NYSDEC: Rechargeable Battery Recycling | https://dec.ny.gov/environmental-protection/recycling-composting/rechargeable-battery-recycling |
-| BT-22 | A | Wisconsin DNR: Wisconsin's Battery Recycling Law | https://dnr.wisconsin.gov/topic/Ecycle/BatteryLaw.html |
-| BT-23 | A | 38 M.R.S. § 1617 Battery stewardship program（2026-12-09 读） | https://legislature.maine.gov/statutes/38/title38sec1617.html |
-| BT-24 | A | Oregon HB 4144（2026 Regular Session）Enrolled，本地提取文字阅读 | https://olis.oregonlegislature.gov/liz/2026R1/Downloads/MeasureDocument/HB4144/Enrolled |
-| BT-25 | A | California AB 2440（2021–2022，Chapter 351）Responsible Battery Recycling Act of 2022（leginfo 打印件 15 页，扫描件）——原件未公开存档，以官方来源为准 | https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202120220AB2440（官方链接 2026-12-13 补登） |
-| BT-26 | A | New York Assembly Bill A.4641-A（2025–2026 Regular Sessions，4 页）——原件未公开存档，以官方来源为准 | https://legislation.nysenate.gov/pdf/bills/2025/a4641a（官方链接 2026-12-13 补登） |
-| BT-27 | A | New York State Assembly 法案查询：A04641（2025）、A09504（2025–2026，含 Text 页） | https://nyassembly.gov/leg/?bn=A04641&term=2025&Summary=Y&Actions=Y ；https://nyassembly.gov/leg/?bn=A09504&term=2025&Text=Y |
-| BT-28 | A | CalRecycle: Manufacturer Notice Guidance（SB 1215，2026-12-19 读） | https://calrecycle.ca.gov/electronics/embeddedbatteries/noticeguide |
-| BT-29 | A- | Cal. Pub. Res. Code §42466.2（california.public.law 非官方转载，2026-12-19 读；leginfo 官方页打不开） | https://california.public.law/codes/public_resources_code_section_42466.2 |
+| ID | 级 | 标题 | URL | 访问 |
+|---|---|---|---|---|
+| BT-01 | A | RCW 70A.555.010 Definitions | https://app.leg.wa.gov/RCW/default.aspx?cite=70A.555.010 | 2026-12-19 |
+| BT-02 | A | RCW 70A.555.020 / .030 / .110 / .130 | https://app.leg.wa.gov/RCW/default.aspx?cite=70A.555.020 | 2026-12-19 |
+| BT-03 | A | 415 ILCS 205/10 Definitions | https://ilga.gov/ftp/ILCS/Ch%200415/Act%200205/041502050K10.html | 2026-12-19 |
+| BT-04 | A | 415 ILCS 205/15、205/20、205/25 | https://ilga.gov/ftp/ILCS/Ch%200415/Act%200205/041502050K15.html | 2026-12-19 |
+| BT-05 | A | CT Office of Legislative Research, Public Act Summary PA 25-34（sHB 5019），12 页，已读全文 | https://prdext3.cga.ct.gov/2025/sum/pdf/2025SUM00034-R02HB-05019-SUM.pdf | 2026-12-19 |
+| BT-06 | A | Colorado General Assembly, SB25-163 法案页（enacted summary） | https://leg.colorado.gov/bills/SB25-163 | 2026-12-19 |
+| BT-07 | B | Mitchell Williams 律所：Battery Stewardship Act: Colorado Enacts Legislation（检索摘要） | https://www.mitchellwilliamslaw.com/battery-stewardship-act-colorado-enacts-legislation-establishing-a-framework-for-management | 2026-12-19 |
+| BT-08 | A | CalRecycle: SB 1215 Covered Battery-Embedded Products | https://calrecycle.ca.gov/electronics/embeddedbatteries/ | 2026-12-19 |
+| BT-09 | B | CDTFA / National Law Review 等关于 CBEP 费率的检索摘要 | https://natlawreview.com/article/california-embedded-battery-recycling-fee-kicks-january-1-2026 | 2026-12-19 |
+| BT-10 | A | CalRecycle: Battery Stewardship（Responsible Battery Recycling Act） | https://calrecycle.ca.gov/EPR/batteries/ | 2026-12-19 |
+| BT-11 | B | The Toy Association, 2025 State Legislative Review（原件未公开存档，以官方来源为准） | https://www.toyassociation.org/common/Uploaded%20files/toyassociation/advocacy/state-leg-review.pdf | 2026-12-19 |
+| BT-12 | B | Product Stewardship Institute: Batteries | https://productstewardship.us/products/batteries/ | 2026-12-19 |
+| BT-13 | A | Colorado Session Laws 2025, Ch. 421（SB 25-163，pp. 2380–2403，24 页）——原件未公开存档，以官方来源为准（2026-12-08 读） | https://leg.colorado.gov/laws/session-laws/SB25-163/421/download（州议会官网会期法律 PDF，2026-12-19 补登并打开核对：Ch. 421，起于第 2380 页，24 页）；法案页 https://leg.colorado.gov/bills/SB25-163（2026-12-13 补登） | 2026-12-19 |
+| BT-14 | A | Colorado SB 25-163 Signed Act（34 页）——原件未公开存档，以官方来源为准（2026-12-08 与 BT-13 交叉核对） | https://leg.colorado.gov/bills/SB25-163（法案页，列有 Signed Act；2026-12-13 补登） | 2026-12-19 |
+| BT-15 | A | CDTFA: Covered Electronic Waste Recycling Fee guide（含 CBE 费，2026-12-09 读） | https://www.cdtfa.ca.gov/taxes-and-fees/covered-electronic-waste-recycling-fee/ | 2026-12-19 |
+| BT-16 | A | CalRecycle: SB 1215 Covered Battery-Embedded Products；SB 1215 Emergency Regulations 页（2026-12-09 读） | https://calrecycle.ca.gov/electronics/embeddedbatteries/ ；https://calrecycle.ca.gov/laws/rulemaking/sb1215cbeper/ | 2026-12-19 |
+| BT-17 | A | 415 ILCS 205/65 Marking requirements for batteries（2026-12-09 读） | https://ilga.gov/legislation/ilcs/documents/041502050K65.htm | 2026-12-19 |
+| BT-18 | A | Neb. Rev. Stat. 81-15,315、81-15,316（2026-12-09 读） | https://nebraskalegislature.gov/laws/statutes.php?statute=81-15%2C315 | 2026-12-19 |
+| BT-19 | A | 10 V.S.A. chapter 168（Vermont Statutes Online，2026-12-09 读） | https://legislature.vermont.gov/statutes/fullchapter/10/168 | 2026-12-19 |
+| BT-20 | A | D.C. Code §§ 8-771.01、8-771.02（D.C. Law Library，current through Nov. 9, 2026） | https://code.dccouncil.gov/us/dc/council/code/sections/8-771.01 | 2026-12-19 |
+| BT-21 | A | NYSDEC: Rechargeable Battery Recycling | https://dec.ny.gov/environmental-protection/recycling-composting/rechargeable-battery-recycling | 2026-12-19 |
+| BT-22 | A | Wisconsin DNR: Wisconsin's Battery Recycling Law | https://dnr.wisconsin.gov/topic/Ecycle/BatteryLaw.html | 2026-12-19 |
+| BT-23 | A | 38 M.R.S. § 1617 Battery stewardship program（2026-12-09 读） | https://legislature.maine.gov/statutes/38/title38sec1617.html | 2026-12-19 |
+| BT-24 | A | Oregon HB 4144（2026 Regular Session）Enrolled，本地提取文字阅读 | https://olis.oregonlegislature.gov/liz/2026R1/Downloads/MeasureDocument/HB4144/Enrolled | 2026-12-19 |
+| BT-25 | A | California AB 2440（2021–2022，Chapter 351）Responsible Battery Recycling Act of 2022（leginfo 打印件 15 页，扫描件）——原件未公开存档，以官方来源为准 | https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202120220AB2440（官方链接 2026-12-13 补登） | 2026-12-19 |
+| BT-26 | A | New York Assembly Bill A.4641-A（2025–2026 Regular Sessions，4 页）——原件未公开存档，以官方来源为准 | https://legislation.nysenate.gov/pdf/bills/2025/a4641a（官方链接 2026-12-13 补登） | 2026-12-19 |
+| BT-27 | A | New York State Assembly 法案查询：A04641（2025）、A09504（2025–2026，含 Text 页） | https://nyassembly.gov/leg/?bn=A04641&term=2025&Summary=Y&Actions=Y ；https://nyassembly.gov/leg/?bn=A09504&term=2025&Text=Y | 2026-12-19 |
+| BT-28 | A | CalRecycle: Manufacturer Notice Guidance（SB 1215，2026-12-19 读） | https://calrecycle.ca.gov/electronics/embeddedbatteries/noticeguide | 2026-12-19 |
+| BT-29 | A- | Cal. Pub. Res. Code §42466.2（california.public.law 非官方转载，2026-12-19 读；leginfo 官方页打不开） | https://california.public.law/codes/public_resources_code_section_42466.2 | 2026-12-19 |

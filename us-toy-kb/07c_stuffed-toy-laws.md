@@ -137,28 +137,28 @@
 
 ## 来源（访问日期 2026-12-07）
 
-| ID | 级 | 标题 | URL |
-|---|---|---|---|
-| ST2-01 | A | Ohio Revised Code 3713.01 Definitions | https://codes.ohio.gov/ohio-revised-code/section-3713.01 |
-| ST2-02 | A | ORC 3713.02 Registration and labeling requirements | https://codes.ohio.gov/ohio-revised-code/section-3713.02 |
-| ST2-03 | A | ORC 3713.08 Laboratory testing and analysis | https://codes.ohio.gov/ohio-revised-code/section-3713.08 |
-| ST2-04 | A | ORC 3713.06 Biannual report by importer or manufacturer | https://codes.ohio.gov/ohio-revised-code/section-3713.06 |
-| ST2-05 | A | ORC 3713.04 Superintendent powers and duties | https://codes.ohio.gov/ohio-revised-code/section-3713.04 |
-| ST2-06 | A | ORC 3713.99 Penalties | https://codes.ohio.gov/ohio-revised-code/section-3713.99 |
-| ST2-07 | B | The Toy Association, 2025 State Legislative Review（原件未公开存档，以官方来源为准） | https://www.toyassociation.org/common/Uploaded%20files/toyassociation/advocacy/state-leg-review.pdf |
-| ST2-08 | B | SGS SafeGuardS 112/24: Pennsylvania updates Stuffed Toy Manufacturing Act（检索摘要） | https://www.sgs.com/en/news/2024/07/safeguards-11224-pennsylvania-updates-stuffed-toy-manufacturing-act-to-permit-use-of-recycled-materials |
-| ST2-09 | A | PA Department of Labor & Industry: Stuffed Toys（含 FAQ） | https://www.pa.gov/agencies/dli/programs-services/labor-management-relations/bureau-of-occupational-and-industrial-safety/stuffed-toys |
-| ST2-10 | A | 105 CMR 620.001 Definitions（LII 镜像） | https://www.law.cornell.edu/regulations/massachusetts/105-CMR-620-001 |
-| ST2-11 | B | mass.gov 许可申请页（检索摘要） | https://www.mass.gov/how-to/apply-for-a-license-to-manufacture-and-sell-stuffed-toys-bedding-upholstered-furniture-and-related-products |
-| ST2-12 | A | Ohio Administrative Code Chapter 4101:6-1（规则 -02、-03、-04、-05、-22），2026-12-09 读 | https://codes.ohio.gov/ohio-administrative-code/chapter-4101:6-1 |
-| ST2-13 | A | Texas DSHS: FAQs – Hazardous Consumer Products Registration，2026-12-09 读 | https://www.dshs.texas.gov/faqs-hazardous-consumer-products-registration |
-| ST2-15 | A | Ohio Adm. Code 4101:6-1-15 Foam and rubber fillers（2026-12-10 读） | https://codes.ohio.gov/ohio-administrative-code/rule-4101:6-1-15 |
-| ST2-16 | A | Ohio Adm. Code 4101:6-1-17 Miscellaneous fillers（2026-12-10 读） | https://codes.ohio.gov/ohio-administrative-code/rule-4101:6-1-17 |
-| ST2-17 | A | Pennsylvania Stuffed Toy Manufacturing Act, Act of Jul. 25, 1961, P.L. 857, No. 372（州议会官网 PDF，4 页，含 2024 年 P.L.417, No.30 修订）——原件未公开存档，以官方来源为准 | https://www.legis.state.pa.us/WU01/LI/LI/US/PDF/1961/0/0372..PDF（用户下载） |
-| ST2-18 | A | M.G.L. c.94 §270 Definitions applicable to Secs. 270 to 277（马萨诸塞州议会官网，2026-12-10 读；页面无修订日期） | https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXV/Chapter94/Section270 |
-| ST2-19 | A | 105 CMR 620.000 Bedding, Upholstered Furniture and Related Products（5 页全文）——原件未公开存档，以官方来源为准 | https://www.mass.gov/regulations/105-CMR-62000-bedding-upholstered-furniture-and-related-products（官方链接 2026-12-13 补登） |
-| ST2-20 | A | M.G.L. c.94 §271 Licenses（马萨诸塞州议会官网，2026-12-19 读；页面无修订日期） | https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXV/Chapter94/Section271 |
-| ST2-21 | A | 801 CMR 4.00 Rates（州务卿规章出版物 PDF，2026-12-19 读第 4.02 节公共卫生部费率；文件未显示版本日期） | https://www.sec.state.ma.us/reg_pub/pdf/800/801004.pdf |
-| ST2-22 | A | mass.gov: Apply for a license to manufacture and sell stuffed toys, bedding, upholstered furniture, and related products（2026-12-19 读页面本身） | https://www.mass.gov/how-to/apply-for-a-license-to-manufacture-and-sell-stuffed-toys-bedding-upholstered-furniture-and-related-products |
-| ST2-23 | A- | 105 CMR 620.004 Licensing（LII 转载，Mass Register 1322，2016-09-23 生效；2026-12-19 读） | https://www.law.cornell.edu/regulations/massachusetts/105-CMR-620-004 |
-| ST2-14 | A | 34 Pa. Code Chapter 47 Subchapter H Stuffed Toys（§§ 47.311–47.322，Pennsylvania Code & Bulletin 官网），2026-12-10 读；另有官网打印件，原件未公开存档，以官方来源为准 | https://www.pacodeandbulletin.gov/Display/pacode?file=/secure/pacode/data/034/chapter47/subchapHtoc.html |
+| ID | 级 | 标题 | URL | 访问 |
+|---|---|---|---|---|
+| ST2-01 | A | Ohio Revised Code 3713.01 Definitions | https://codes.ohio.gov/ohio-revised-code/section-3713.01 | 2026-12-19 |
+| ST2-02 | A | ORC 3713.02 Registration and labeling requirements | https://codes.ohio.gov/ohio-revised-code/section-3713.02 | 2026-12-19 |
+| ST2-03 | A | ORC 3713.08 Laboratory testing and analysis | https://codes.ohio.gov/ohio-revised-code/section-3713.08 | 2026-12-19 |
+| ST2-04 | A | ORC 3713.06 Biannual report by importer or manufacturer | https://codes.ohio.gov/ohio-revised-code/section-3713.06 | 2026-12-19 |
+| ST2-05 | A | ORC 3713.04 Superintendent powers and duties | https://codes.ohio.gov/ohio-revised-code/section-3713.04 | 2026-12-19 |
+| ST2-06 | A | ORC 3713.99 Penalties | https://codes.ohio.gov/ohio-revised-code/section-3713.99 | 2026-12-19 |
+| ST2-07 | B | The Toy Association, 2025 State Legislative Review（原件未公开存档，以官方来源为准） | https://www.toyassociation.org/common/Uploaded%20files/toyassociation/advocacy/state-leg-review.pdf | 2026-12-19 |
+| ST2-08 | B | SGS SafeGuardS 112/24: Pennsylvania updates Stuffed Toy Manufacturing Act（检索摘要） | https://www.sgs.com/en/news/2024/07/safeguards-11224-pennsylvania-updates-stuffed-toy-manufacturing-act-to-permit-use-of-recycled-materials | 2026-12-19 |
+| ST2-09 | A | PA Department of Labor & Industry: Stuffed Toys（含 FAQ） | https://www.pa.gov/agencies/dli/programs-services/labor-management-relations/bureau-of-occupational-and-industrial-safety/stuffed-toys | 2026-12-19 |
+| ST2-10 | A | 105 CMR 620.001 Definitions（LII 镜像） | https://www.law.cornell.edu/regulations/massachusetts/105-CMR-620-001 | 2026-12-19 |
+| ST2-11 | B | mass.gov 许可申请页（检索摘要） | https://www.mass.gov/how-to/apply-for-a-license-to-manufacture-and-sell-stuffed-toys-bedding-upholstered-furniture-and-related-products | 2026-12-19 |
+| ST2-12 | A | Ohio Administrative Code Chapter 4101:6-1（规则 -02、-03、-04、-05、-22），2026-12-09 读 | https://codes.ohio.gov/ohio-administrative-code/chapter-4101:6-1 | 2026-12-19 |
+| ST2-13 | A | Texas DSHS: FAQs – Hazardous Consumer Products Registration，2026-12-09 读 | https://www.dshs.texas.gov/faqs-hazardous-consumer-products-registration | 2026-12-19 |
+| ST2-15 | A | Ohio Adm. Code 4101:6-1-15 Foam and rubber fillers（2026-12-10 读） | https://codes.ohio.gov/ohio-administrative-code/rule-4101:6-1-15 | 2026-12-19 |
+| ST2-16 | A | Ohio Adm. Code 4101:6-1-17 Miscellaneous fillers（2026-12-10 读） | https://codes.ohio.gov/ohio-administrative-code/rule-4101:6-1-17 | 2026-12-19 |
+| ST2-17 | A | Pennsylvania Stuffed Toy Manufacturing Act, Act of Jul. 25, 1961, P.L. 857, No. 372（州议会官网 PDF，4 页，含 2024 年 P.L.417, No.30 修订）——原件未公开存档，以官方来源为准 | https://www.legis.state.pa.us/WU01/LI/LI/US/PDF/1961/0/0372..PDF（用户下载） | 2026-12-19 |
+| ST2-18 | A | M.G.L. c.94 §270 Definitions applicable to Secs. 270 to 277（马萨诸塞州议会官网，2026-12-10 读；页面无修订日期） | https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXV/Chapter94/Section270 | 2026-12-19 |
+| ST2-19 | A | 105 CMR 620.000 Bedding, Upholstered Furniture and Related Products（5 页全文）——原件未公开存档，以官方来源为准 | https://www.mass.gov/regulations/105-CMR-62000-bedding-upholstered-furniture-and-related-products（官方链接 2026-12-13 补登） | 2026-12-19 |
+| ST2-20 | A | M.G.L. c.94 §271 Licenses（马萨诸塞州议会官网，2026-12-19 读；页面无修订日期） | https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXV/Chapter94/Section271 | 2026-12-19 |
+| ST2-21 | A | 801 CMR 4.00 Rates（州务卿规章出版物 PDF，2026-12-19 读第 4.02 节公共卫生部费率；文件未显示版本日期） | https://www.sec.state.ma.us/reg_pub/pdf/800/801004.pdf | 2026-12-19 |
+| ST2-22 | A | mass.gov: Apply for a license to manufacture and sell stuffed toys, bedding, upholstered furniture, and related products（2026-12-19 读页面本身） | https://www.mass.gov/how-to/apply-for-a-license-to-manufacture-and-sell-stuffed-toys-bedding-upholstered-furniture-and-related-products | 2026-12-19 |
+| ST2-23 | A- | 105 CMR 620.004 Licensing（LII 转载，Mass Register 1322，2016-09-23 生效；2026-12-19 读） | https://www.law.cornell.edu/regulations/massachusetts/105-CMR-620-004 | 2026-12-19 |
+| ST2-14 | A | 34 Pa. Code Chapter 47 Subchapter H Stuffed Toys（§§ 47.311–47.322，Pennsylvania Code & Bulletin 官网），2026-12-10 读；另有官网打印件，原件未公开存档，以官方来源为准 | https://www.pacodeandbulletin.gov/Display/pacode?file=/secure/pacode/data/034/chapter47/subchapHtoc.html | 2026-12-19 |

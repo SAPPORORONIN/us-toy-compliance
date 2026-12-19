@@ -494,32 +494,32 @@
 
 ## 来源
 
-| ID | 级 | 标题 | URL |
-|---|---|---|---|
-| SD-04 | A | CPSC: Child Safety: Summary Information for Small Parts, 16 C.F.R. Part 1501（2023-03，2 页，已读全文） | https://www.cpsc.gov/s3fs-public/Small-Parts-16-C-F-R-Part-1501-English.pdf |
-| SD-05 | A | 16 CFR Part 1501（eCFR，见 S-07） | https://www.ecfr.gov/current/title-16/chapter-II/subchapter-C/part-1501 |
-| SD-06 | A | 16 CFR 1500.18（LII） | https://www.law.cornell.edu/cfr/text/16/1500.18 |
-| SD-07 | A | 16 CFR 1500.48（LII） | https://www.law.cornell.edu/cfr/text/16/1500.48 |
-| SD-08 | A | 16 CFR 1500.49（LII） | https://www.law.cornell.edu/cfr/text/16/1500.49 |
-| SD-09 | A | 16 CFR 1505.1（LII） | https://www.law.cornell.edu/cfr/text/16/1505.1 |
-| SD-12 | A | ASTM F963-23 Standard Consumer Safety Specification for Toy Safety（用户购买正本，94 页；原件未公开存档，以官方来源为准；受版权保护，资料库只摘要点与数值） | https://store.astm.org/f0963-23.html（ASTM 官方页面，正本需购买；2026-12-13 补登） |
-| SD-11 | A | 16 CFR Part 1272 Marking of Toy, Look-Alike, and Imitation Firearms（§1272.1–1272.5，LII） | https://www.law.cornell.edu/cfr/text/16/part-1272 |
-| SD-10 | A | CPSC 召回数据库 REST API（saferproducts.gov），2023-01-01 起，关键词 plush / stuffed / doll / figure / toy / keychain / squishy / magnet | https://www.saferproducts.gov/RestWebServices/Recall?format=json&ProductName=plush&RecallDateStart=2023-01-01 |
-| SD-00 | A | 16 CFR 1500.50（LII） | https://www.law.cornell.edu/cfr/text/16/1500.50 |
-| SD-01 | A | 16 CFR 1500.51（LII） | https://www.law.cornell.edu/cfr/text/16/1500.51 |
-| SD-02 | A | 16 CFR 1500.52（LII） | https://www.law.cornell.edu/cfr/text/16/1500.52 |
-| SD-03 | A | 16 CFR 1500.53（LII） | https://www.law.cornell.edu/cfr/text/16/1500.53 |
-| SD-13 | A | 16 CFR 1500.86 Exemptions from classification as a banned toy（LII，2026-12-08 读 (a)(1)–(a)(4)） | https://www.law.cornell.edu/cfr/text/16/1500.86 |
-| SD-14 | A | 16 CFR 1500.3 Definitions（LII，2026-12-08 读 (b)(15)(i)、(c)(6)(v)–(vi)） | https://www.law.cornell.edu/cfr/text/16/1500.3 |
-| SD-15 | A | 16 CFR 1500.44 Method for determining extremely flammable and flammable solids（LII，全文） | https://www.law.cornell.edu/cfr/text/16/1500.44 |
-| SD-16 | A | 16 CFR 1500.14 Products requiring special labeling under section 3(b) of the act（LII，2026-12-10 读 (b)(8) 美术材料全段） | https://www.law.cornell.edu/cfr/text/16/1500.14 |
-| SD-17 | A | CPSC Release 26-684（2026-08-05）：Consumer Safety Alert: CPSC Warns Consumers About Fake and Counterfeit Squishy Toys; Reiterates Warning About Serious Burn Hazards（2026-12-10 读） | https://www.cpsc.gov/Newsroom/News-Releases/2026/Consumer-Safety-Alert-CPSC-Warns-Consumers-About-Fake-and-Counterfeit-Squishy-Toys-Reiterates-Warning-About-Serious-Burn-Hazards |
-| SD-18 | A | CPSC Business Guidance: Art Materials（2026-12-10 读；页面未标更新日期） | https://www.cpsc.gov/Business--Manufacturing/Business-Education/Business-Guidance/art-materials |
-| SD-19 | A | CPSC FAQ: Art Materials（2026-12-10 读；页面未标更新日期） | https://www.cpsc.gov/FAQ/art-materials |
-| SD-20 | A | CPSC, Final Rule to Ban Small Balls Intended for Children Younger Than Three Years of Age and To Require Labeling of Certain Toys and Games，60 FR 10742–10756（1995-02-27，FR Doc 95-4484；2026-12-10 用户下载全文 PDF 15 页，原件未公开存档，以官方来源为准） | https://www.govinfo.gov/content/pkg/FR-1995-02-27/html/95-4484.htm |
-| SD-21 | A | 16 CFR 1500.19（CFR 2024 年 1 月 1 日版，Title 16 Vol. 2，govinfo PDF，7 页）——原件未公开存档，以官方来源为准 | https://www.govinfo.gov/content/pkg/CFR-2024-title16-vol2/pdf/CFR-2024-title16-vol2-sec1500-19.pdf（官方链接 2026-12-13 补登并核对） |
-| SD-22 | A | CPSC, Statement of Policy or Interpretation; Enforcement Policy for Art Materials，60 FR 8188–8194（1995-02-13，FR Doc 95-3450；2026-12-10 读全文） | https://www.govinfo.gov/content/pkg/FR-1995-02-13/html/95-3450.htm |
-| SD-23 | A | eCFR 16 CFR 1500.18 Banned toys and other banned articles intended for use by children（页面 “up to date as of 12/09/2026. Title 16 was last amended 11/18/2026.”；2026-12-11 全文检索） | https://www.ecfr.gov/current/title-16/chapter-II/subchapter-C/part-1500/section-1500.18 |
-| SD-24 | A | CPSC Release #95-018（1994-10-31）：CPSC Warns Of Choking Hazard From Halloween Pumpkin Erasers（2026-12-11 读） | https://www.cpsc.gov/Recalls/1994/cpsc-warns-of-choking-hazard-from-halloween-pumpkin-erasers |
-| SD-25 | A | CPSC Recall 92-006（1991-10-30）：Diener Industries Recalls Halloween Giveaway Erasers（2026-12-11 读） | https://www.cpsc.gov/Recalls/1992/Diener-Industries-Recalls-Halloween-Giveaway-Erasers |
+| ID | 级 | 标题 | URL | 访问 |
+|---|---|---|---|---|
+| SD-04 | A | CPSC: Child Safety: Summary Information for Small Parts, 16 C.F.R. Part 1501（2023-03，2 页，已读全文） | https://www.cpsc.gov/s3fs-public/Small-Parts-16-C-F-R-Part-1501-English.pdf | 2026-12-19 |
+| SD-05 | A | 16 CFR Part 1501（eCFR，见 S-07） | https://www.ecfr.gov/current/title-16/chapter-II/subchapter-C/part-1501 | 2026-12-19 |
+| SD-06 | A | 16 CFR 1500.18（LII） | https://www.law.cornell.edu/cfr/text/16/1500.18 | 2026-12-19 |
+| SD-07 | A | 16 CFR 1500.48（LII） | https://www.law.cornell.edu/cfr/text/16/1500.48 | 2026-12-19 |
+| SD-08 | A | 16 CFR 1500.49（LII） | https://www.law.cornell.edu/cfr/text/16/1500.49 | 2026-12-19 |
+| SD-09 | A | 16 CFR 1505.1（LII） | https://www.law.cornell.edu/cfr/text/16/1505.1 | 2026-12-19 |
+| SD-12 | A | ASTM F963-23 Standard Consumer Safety Specification for Toy Safety（用户购买正本，94 页；原件未公开存档，以官方来源为准；受版权保护，资料库只摘要点与数值） | https://store.astm.org/f0963-23.html（ASTM 官方页面，正本需购买；2026-12-13 补登） | 2026-12-19 |
+| SD-11 | A | 16 CFR Part 1272 Marking of Toy, Look-Alike, and Imitation Firearms（§1272.1–1272.5，LII） | https://www.law.cornell.edu/cfr/text/16/part-1272 | 2026-12-19 |
+| SD-10 | A | CPSC 召回数据库 REST API（saferproducts.gov），2023-01-01 起，关键词 plush / stuffed / doll / figure / toy / keychain / squishy / magnet | https://www.saferproducts.gov/RestWebServices/Recall?format=json&ProductName=plush&RecallDateStart=2023-01-01 | 2026-12-19 |
+| SD-00 | A | 16 CFR 1500.50（LII） | https://www.law.cornell.edu/cfr/text/16/1500.50 | 2026-12-19 |
+| SD-01 | A | 16 CFR 1500.51（LII） | https://www.law.cornell.edu/cfr/text/16/1500.51 | 2026-12-19 |
+| SD-02 | A | 16 CFR 1500.52（LII） | https://www.law.cornell.edu/cfr/text/16/1500.52 | 2026-12-19 |
+| SD-03 | A | 16 CFR 1500.53（LII） | https://www.law.cornell.edu/cfr/text/16/1500.53 | 2026-12-19 |
+| SD-13 | A | 16 CFR 1500.86 Exemptions from classification as a banned toy（LII，2026-12-08 读 (a)(1)–(a)(4)） | https://www.law.cornell.edu/cfr/text/16/1500.86 | 2026-12-19 |
+| SD-14 | A | 16 CFR 1500.3 Definitions（LII，2026-12-08 读 (b)(15)(i)、(c)(6)(v)–(vi)） | https://www.law.cornell.edu/cfr/text/16/1500.3 | 2026-12-19 |
+| SD-15 | A | 16 CFR 1500.44 Method for determining extremely flammable and flammable solids（LII，全文） | https://www.law.cornell.edu/cfr/text/16/1500.44 | 2026-12-19 |
+| SD-16 | A | 16 CFR 1500.14 Products requiring special labeling under section 3(b) of the act（LII，2026-12-10 读 (b)(8) 美术材料全段） | https://www.law.cornell.edu/cfr/text/16/1500.14 | 2026-12-19 |
+| SD-17 | A | CPSC Release 26-684（2026-08-05）：Consumer Safety Alert: CPSC Warns Consumers About Fake and Counterfeit Squishy Toys; Reiterates Warning About Serious Burn Hazards（2026-12-10 读） | https://www.cpsc.gov/Newsroom/News-Releases/2026/Consumer-Safety-Alert-CPSC-Warns-Consumers-About-Fake-and-Counterfeit-Squishy-Toys-Reiterates-Warning-About-Serious-Burn-Hazards | 2026-12-19 |
+| SD-18 | A | CPSC Business Guidance: Art Materials（2026-12-10 读；页面未标更新日期） | https://www.cpsc.gov/Business--Manufacturing/Business-Education/Business-Guidance/art-materials | 2026-12-19 |
+| SD-19 | A | CPSC FAQ: Art Materials（2026-12-10 读；页面未标更新日期） | https://www.cpsc.gov/FAQ/art-materials | 2026-12-19 |
+| SD-20 | A | CPSC, Final Rule to Ban Small Balls Intended for Children Younger Than Three Years of Age and To Require Labeling of Certain Toys and Games，60 FR 10742–10756（1995-02-27，FR Doc 95-4484；2026-12-10 用户下载全文 PDF 15 页，原件未公开存档，以官方来源为准） | https://www.govinfo.gov/content/pkg/FR-1995-02-27/html/95-4484.htm | 2026-12-19 |
+| SD-21 | A | 16 CFR 1500.19（CFR 2024 年 1 月 1 日版，Title 16 Vol. 2，govinfo PDF，7 页）——原件未公开存档，以官方来源为准 | https://www.govinfo.gov/content/pkg/CFR-2024-title16-vol2/pdf/CFR-2024-title16-vol2-sec1500-19.pdf（官方链接 2026-12-13 补登并核对） | 2026-12-19 |
+| SD-22 | A | CPSC, Statement of Policy or Interpretation; Enforcement Policy for Art Materials，60 FR 8188–8194（1995-02-13，FR Doc 95-3450；2026-12-10 读全文） | https://www.govinfo.gov/content/pkg/FR-1995-02-13/html/95-3450.htm | 2026-12-19 |
+| SD-23 | A | eCFR 16 CFR 1500.18 Banned toys and other banned articles intended for use by children（页面 “up to date as of 12/09/2026. Title 16 was last amended 11/18/2026.”；2026-12-11 全文检索） | https://www.ecfr.gov/current/title-16/chapter-II/subchapter-C/part-1500/section-1500.18 | 2026-12-19 |
+| SD-24 | A | CPSC Release #95-018（1994-10-31）：CPSC Warns Of Choking Hazard From Halloween Pumpkin Erasers（2026-12-11 读） | https://www.cpsc.gov/Recalls/1994/cpsc-warns-of-choking-hazard-from-halloween-pumpkin-erasers | 2026-12-19 |
+| SD-25 | A | CPSC Recall 92-006（1991-10-30）：Diener Industries Recalls Halloween Giveaway Erasers（2026-12-11 读） | https://www.cpsc.gov/Recalls/1992/Diener-Industries-Recalls-Halloween-Giveaway-Erasers | 2026-12-19 |
 | SD-07 图 | A | 1500.48 Figure 1 尖点测试器、Figure 2 可触及性探头（LII 图像 ec03oc91.056.svg；1500.49 页另有 ec03oc91.057 / .058） | https://www.law.cornell.edu/images/ecfr/ec03oc91.056.svg |

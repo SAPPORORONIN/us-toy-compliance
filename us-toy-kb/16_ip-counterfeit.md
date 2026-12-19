@@ -146,20 +146,20 @@
 
 ## 来源（访问日期 2026-12-07）
 
-| ID | 级 | 标题 | URL |
-|---|---|---|---|
-| IP-01 | A | 19 CFR 133.21（LII 镜像） | https://www.law.cornell.edu/cfr/text/19/133.21 |
-| IP-02 | A | 19 CFR 133.22（LII 镜像） | https://www.law.cornell.edu/cfr/text/19/133.22 |
-| IP-03 | A | 19 CFR 133.42（LII 镜像） | https://www.law.cornell.edu/cfr/text/19/133.42 |
-| IP-04 | A | CBP: Help CBP Protect Intellectual Property Rights / e-Recordation（检索摘要） | https://www.cbp.gov/trade/priority-issues/ipr/protection |
-| IP-05 | A | CBP: What Every Member of the Trade Community Should Know About: CBP Enforcement of IPR（2012 指南，检索摘要） | https://www.cbp.gov/sites/default/files/assets/documents/2017-Feb/enforce_ipr_3_0.pdf |
-| IP-06 | A | CBP IPR e-Recordation (IPRR) | https://iprr.cbp.gov/Home/Index |
-| IP-07 | B | ABA Journal: IP and pop culture are colliding over the Labubu（检索摘要） | https://www.abajournal.com/web/article/ip-and-pop-culture-are-colliding-over-the-labubu-summers-hottest-collectible |
-| IP-08 | B | The Fashion Law: Appeals Court Affirms Win for Thom Browne in adidas Trademark Case 等（检索摘要） | https://www.thefashionlaw.com/no-new-trial-for-adidas-in-thom-browne-case-appeals-court-says/ |
-| IP-09 | B | Bloomberg Law / Law360：Squishmallows v. Build-A-Bear（检索摘要） | https://news.bloomberglaw.com/ip-law/squishmallow-maker-ends-trade-dress-suit-against-build-a-bear |
-| IP-10 | A | Ty Inc. v. Pop Mart Americas Inc., No. 1:26-cv-00463 (N.D. Ill. June 8, 2026), ECF No. 40, Memorandum Opinion and Order（19 页，已读全文） | https://www.courtlistener.com/docket/72149976/40/ty-inc-v-pop-mart-americas-inc/ |
-| IP-11 | B | The Fashion Law: 7-Eleven Accused of Selling Fake LABUBU Figures（检索摘要） | https://www.thefashionlaw.com/7-eleven-accused-of-selling-fake-labubu-figures-in-new-lawsuit/ |
-| IP-12 | B | Duke Center for the Study of the Public Domain: Mickey, Disney, and the Public Domain（已读原文要点） | https://web.law.duke.edu/cspd/mickey/ |
-| IP-13 | A | Wal-Mart Stores, Inc. v. Samara Brothers, Inc., 529 U.S. 205 (2000)（LII） | https://www.law.cornell.edu/supct/html/99-150.ZO.html |
-| IP-14 | A | Egyptian Goddess, Inc. v. Swisa, Inc.（Fed. Cir. 2008 en banc，CourtListener） | https://www.courtlistener.com/opinion/1212694/egyptian-goddess-inc-v-swisa-inc/ |
-| IP-15 | A | Lanard Toys Ltd. v. Dolgencorp LLC（Fed. Cir. 2020，CourtListener） | https://www.courtlistener.com/opinion/4753940/lanard-toys-limited-v-dolgencorp-llc/ |
+| ID | 级 | 标题 | URL | 访问 |
+|---|---|---|---|---|
+| IP-01 | A | 19 CFR 133.21（LII 镜像） | https://www.law.cornell.edu/cfr/text/19/133.21 | 2026-12-19 |
+| IP-02 | A | 19 CFR 133.22（LII 镜像） | https://www.law.cornell.edu/cfr/text/19/133.22 | 2026-12-19 |
+| IP-03 | A | 19 CFR 133.42（LII 镜像） | https://www.law.cornell.edu/cfr/text/19/133.42 | 2026-12-19 |
+| IP-04 | A | CBP: Help CBP Protect Intellectual Property Rights / e-Recordation（检索摘要） | https://www.cbp.gov/trade/priority-issues/ipr/protection | 2026-12-19 |
+| IP-05 | A | CBP: What Every Member of the Trade Community Should Know About: CBP Enforcement of IPR（2012 指南，检索摘要） | https://www.cbp.gov/sites/default/files/assets/documents/2017-Feb/enforce_ipr_3_0.pdf | 2026-12-19 |
+| IP-06 | A | CBP IPR e-Recordation (IPRR) | https://iprr.cbp.gov/Home/Index | 2026-12-19（只显示登录页，页面未出现系统名称） |
+| IP-07 | B | ABA Journal: IP and pop culture are colliding over the Labubu（检索摘要） | https://www.abajournal.com/web/article/ip-and-pop-culture-are-colliding-over-the-labubu-summers-hottest-collectible | 2026-12-19 |
+| IP-08 | B | The Fashion Law: Appeals Court Affirms Win for Thom Browne in adidas Trademark Case 等（检索摘要） | https://www.thefashionlaw.com/no-new-trial-for-adidas-in-thom-browne-case-appeals-court-says/ | 2026-12-19 |
+| IP-09 | B | Bloomberg Law / Law360：Squishmallows v. Build-A-Bear（检索摘要） | https://news.bloomberglaw.com/ip-law/squishmallow-maker-ends-trade-dress-suit-against-build-a-bear | 2026-12-19 |
+| IP-10 | A | Ty Inc. v. Pop Mart Americas Inc., No. 1:26-cv-00463 (N.D. Ill. June 8, 2026), ECF No. 40, Memorandum Opinion and Order（19 页，已读全文） | https://www.courtlistener.com/docket/72149976/40/ty-inc-v-pop-mart-americas-inc/ | 2026-12-19 |
+| IP-11 | B | The Fashion Law: 7-Eleven Accused of Selling Fake LABUBU Figures（检索摘要） | https://www.thefashionlaw.com/7-eleven-accused-of-selling-fake-labubu-figures-in-new-lawsuit/ | 2026-12-19 |
+| IP-12 | B | Duke Center for the Study of the Public Domain: Mickey, Disney, and the Public Domain（已读原文要点） | https://web.law.duke.edu/cspd/mickey/ | 2026-12-19 |
+| IP-13 | A | Wal-Mart Stores, Inc. v. Samara Brothers, Inc., 529 U.S. 205 (2000)（LII） | https://www.law.cornell.edu/supct/html/99-150.ZO.html | 2026-12-19 |
+| IP-14 | A | Egyptian Goddess, Inc. v. Swisa, Inc.（Fed. Cir. 2008 en banc，CourtListener） | https://www.courtlistener.com/opinion/1212694/egyptian-goddess-inc-v-swisa-inc/ | 2026-12-19 |
+| IP-15 | A | Lanard Toys Ltd. v. Dolgencorp LLC（Fed. Cir. 2020，CourtListener） | https://www.courtlistener.com/opinion/4753940/lanard-toys-limited-v-dolgencorp-llc/ | 2026-12-19 |

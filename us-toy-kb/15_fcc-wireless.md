@@ -251,39 +251,39 @@
 
 ## 来源（访问日期 2026-12-07）
 
-| ID | 级别 | 标题 | URL |
-|---|---|---|---|
-| FC-01 | A | 47 CFR 15.3 Definitions（LII 镜像） | https://www.law.cornell.edu/cfr/text/47/15.3 |
-| FC-02 | A | 47 CFR 15.103 Exempted devices（LII） | https://www.law.cornell.edu/cfr/text/47/15.103 |
-| FC-03 | A | 47 CFR 15.13 Incidental radiators（LII） | https://www.law.cornell.edu/cfr/text/47/15.13 |
-| FC-04 | A | 47 CFR 15.5 General conditions of operation（LII） | https://www.law.cornell.edu/cfr/text/47/15.5 |
-| FC-05 | A | 47 CFR 15.101 Equipment authorization of unintentional radiators（LII） | https://www.law.cornell.edu/cfr/text/47/15.101 |
-| FC-06 | A | 47 CFR 15.225 Operation within the band 13.110–14.010 MHz（LII） | https://www.law.cornell.edu/cfr/text/47/15.225 |
-| FC-08 | A | 47 CFR 2.803 Marketing of radio frequency devices prior to equipment authorization（LII，含 2026 在线平台修订） | https://www.law.cornell.edu/cfr/text/47/2.803 |
-| FC-09 | A | 47 CFR 2.906 Supplier's Declaration of Conformity（LII） | https://www.law.cornell.edu/cfr/text/47/2.906 |
-| FC-10 | A | 47 CFR 2.907 Certification（LII） | https://www.law.cornell.edu/cfr/text/47/2.907 |
-| FC-11 | A | 47 CFR 2.911 Application requirements（LII） | https://www.law.cornell.edu/cfr/text/47/2.911 |
-| FC-12 | A | 47 CFR 2.925 Identification of equipment（LII） | https://www.law.cornell.edu/cfr/text/47/2.925 |
-| FC-13 | A | 47 CFR 2.1072 Limitation on SDoC（LII） | https://www.law.cornell.edu/cfr/text/47/2.1072 |
-| FC-14 | A | 47 CFR 2.1074 Identification（LII） | https://www.law.cornell.edu/cfr/text/47/2.1074 |
-| FC-15 | A | 47 CFR 2.948 Measurement facilities（LII） | https://www.law.cornell.edu/cfr/text/47/2.948 |
-| FC-16 | A | 47 CFR 2.909 Responsible party（LII） | https://www.law.cornell.edu/cfr/text/47/2.909 |
-| FC-17 | A | 47 CFR 2.1077 Compliance information（LII） | https://www.law.cornell.edu/cfr/text/47/2.1077 |
-| FC-18 | A | 47 CFR 15.19 Labeling requirements（LII） | https://www.law.cornell.edu/cfr/text/47/15.19 |
-| FC-19 | A | 47 CFR 15.21 Information to user（LII） | https://www.law.cornell.edu/cfr/text/47/15.21 |
-| FC-20 | A | 47 CFR 15.105 Information to the user（LII） | https://www.law.cornell.edu/cfr/text/47/15.105 |
-| FC-21 | A | 47 CFR 2.935 Electronic labeling of radiofrequency devices（LII） | https://www.law.cornell.edu/cfr/text/47/2.935 |
-| FC-22 | A | 47 CFR 2.1201 Purpose（LII） | https://www.law.cornell.edu/cfr/text/47/2.1201 |
-| FC-23 | A | 47 CFR 2.1203 General requirement for entry into the U.S.A.（LII） | https://www.law.cornell.edu/cfr/text/47/2.1203 |
-| FC-24 | A | 47 CFR 2.1204 Import conditions（LII；修订至 91 FR 57801, 2026-09-11） | https://www.law.cornell.edu/cfr/text/47/2.1204 |
-| FC-25 | A | 47 CFR 2.1207 Examination of imported equipment（LII） | https://www.law.cornell.edu/cfr/text/47/2.1207 |
-| FC-26 | A | Federal Register 82 FR (2017-11-02), FR Doc. 2017-23217 "Authorization of Radiofrequency Equipment"（govinfo HTML；federalregister.gov 跳转 unblock 页面，未绕过） | https://www.govinfo.gov/content/pkg/FR-2017-11-02/html/2017-23217.htm |
-| FC-27 | A | 90 FR (2025-08-07), FR Doc. 2025-14970，FCC 25-27 Report and Order（bad labs） | https://www.govinfo.gov/content/pkg/FR-2025-08-07/html/2025-14970.htm |
-| FC-28 | A | 91 FR (2026-05-15), FR Doc. 2026-09822，FCC 26-28 Second Report and Order | https://www.govinfo.gov/content/pkg/FR-2026-05-15/html/2026-09822.htm |
-| FC-29 | A | 91 FR 57798 (2026-09-11), FR Doc. 2026-18535，FCC 26-50 Third Report and Order（组件与在线平台） | https://www.govinfo.gov/content/pkg/FR-2026-09-11/html/2026-18535.htm |
-| FC-30 | A | 90 FR (2025-01-15), FR Doc. 2025-00494，FCC 罚款通胀调整 | https://www.govinfo.gov/content/pkg/FR-2025-01-15/html/2025-00494.htm |
-| FC-31 | B | Wiley 律所快讯：FCC Further Restricts Foreign Participation in Equipment Authorization Program（检索摘要） | https://www.wiley.law/alert-FCC-Further-Restricts-Foreign-Participation-in-Equipment-Authorization-Program-Seeks-Comment-on-Additional-Bad-Labs-Safeguards |
-| FC-32 | A | 47 U.S.C. 503（LII） | https://www.law.cornell.edu/uscode/text/47/503 |
-| FC-33 | A | FCC DA 26-600（2026-06-17）2026 年不做罚款通胀调整（检索摘要） | https://docs.fcc.gov/public/attachments/DA-26-600A1.pdf |
-| FC-34 | B | FCC 20-101（HobbyKing）、DA 20-1538（Grainger）检索摘要 | https://docs.fcc.gov/public/attachments/FCC-20-101A1.pdf |
-| FC-07 | C | NXP / ST 社区论坛关于无源 NFC 标签 FCC 要求的回复（检索摘要，非官方） | https://community.nxp.com/t5/NFC/NTAG-5-FCC-Certification/m-p/1249809 ；https://community.st.com/t5/st25-nfc-rfid-tags-and-readers/m24srxx-fcc-requirements/td-p/362923 |
+| ID | 级别 | 标题 | URL | 访问 |
+|---|---|---|---|---|
+| FC-01 | A | 47 CFR 15.3 Definitions（LII 镜像） | https://www.law.cornell.edu/cfr/text/47/15.3 | 2026-12-19 |
+| FC-02 | A | 47 CFR 15.103 Exempted devices（LII） | https://www.law.cornell.edu/cfr/text/47/15.103 | 2026-12-19 |
+| FC-03 | A | 47 CFR 15.13 Incidental radiators（LII） | https://www.law.cornell.edu/cfr/text/47/15.13 | 2026-12-19 |
+| FC-04 | A | 47 CFR 15.5 General conditions of operation（LII） | https://www.law.cornell.edu/cfr/text/47/15.5 | 2026-12-19 |
+| FC-05 | A | 47 CFR 15.101 Equipment authorization of unintentional radiators（LII） | https://www.law.cornell.edu/cfr/text/47/15.101 | 2026-12-19 |
+| FC-06 | A | 47 CFR 15.225 Operation within the band 13.110–14.010 MHz（LII） | https://www.law.cornell.edu/cfr/text/47/15.225 | 2026-12-19 |
+| FC-08 | A | 47 CFR 2.803 Marketing of radio frequency devices prior to equipment authorization（LII，含 2026 在线平台修订） | https://www.law.cornell.edu/cfr/text/47/2.803 | 2026-12-19 |
+| FC-09 | A | 47 CFR 2.906 Supplier's Declaration of Conformity（LII） | https://www.law.cornell.edu/cfr/text/47/2.906 | 2026-12-19 |
+| FC-10 | A | 47 CFR 2.907 Certification（LII） | https://www.law.cornell.edu/cfr/text/47/2.907 | 2026-12-19 |
+| FC-11 | A | 47 CFR 2.911 Application requirements（LII） | https://www.law.cornell.edu/cfr/text/47/2.911 | 2026-12-19 |
+| FC-12 | A | 47 CFR 2.925 Identification of equipment（LII） | https://www.law.cornell.edu/cfr/text/47/2.925 | 2026-12-19 |
+| FC-13 | A | 47 CFR 2.1072 Limitation on SDoC（LII） | https://www.law.cornell.edu/cfr/text/47/2.1072 | 2026-12-19 |
+| FC-14 | A | 47 CFR 2.1074 Identification（LII） | https://www.law.cornell.edu/cfr/text/47/2.1074 | 2026-12-19 |
+| FC-15 | A | 47 CFR 2.948 Measurement facilities（LII） | https://www.law.cornell.edu/cfr/text/47/2.948 | 2026-12-19 |
+| FC-16 | A | 47 CFR 2.909 Responsible party（LII） | https://www.law.cornell.edu/cfr/text/47/2.909 | 2026-12-19 |
+| FC-17 | A | 47 CFR 2.1077 Compliance information（LII） | https://www.law.cornell.edu/cfr/text/47/2.1077 | 2026-12-19 |
+| FC-18 | A | 47 CFR 15.19 Labeling requirements（LII） | https://www.law.cornell.edu/cfr/text/47/15.19 | 2026-12-19 |
+| FC-19 | A | 47 CFR 15.21 Information to user（LII） | https://www.law.cornell.edu/cfr/text/47/15.21 | 2026-12-19 |
+| FC-20 | A | 47 CFR 15.105 Information to the user（LII） | https://www.law.cornell.edu/cfr/text/47/15.105 | 2026-12-19 |
+| FC-21 | A | 47 CFR 2.935 Electronic labeling of radiofrequency devices（LII） | https://www.law.cornell.edu/cfr/text/47/2.935 | 2026-12-19 |
+| FC-22 | A | 47 CFR 2.1201 Purpose（LII） | https://www.law.cornell.edu/cfr/text/47/2.1201 | 2026-12-19 |
+| FC-23 | A | 47 CFR 2.1203 General requirement for entry into the U.S.A.（LII） | https://www.law.cornell.edu/cfr/text/47/2.1203 | 2026-12-19 |
+| FC-24 | A | 47 CFR 2.1204 Import conditions（LII；修订至 91 FR 57801, 2026-09-11） | https://www.law.cornell.edu/cfr/text/47/2.1204 | 2026-12-19 |
+| FC-25 | A | 47 CFR 2.1207 Examination of imported equipment（LII） | https://www.law.cornell.edu/cfr/text/47/2.1207 | 2026-12-19 |
+| FC-26 | A | Federal Register 82 FR (2017-11-02), FR Doc. 2017-23217 "Authorization of Radiofrequency Equipment"（govinfo HTML；federalregister.gov 跳转 unblock 页面，未绕过） | https://www.govinfo.gov/content/pkg/FR-2017-11-02/html/2017-23217.htm | 2026-12-19 |
+| FC-27 | A | 90 FR (2025-08-07), FR Doc. 2025-14970，FCC 25-27 Report and Order（bad labs） | https://www.govinfo.gov/content/pkg/FR-2025-08-07/html/2025-14970.htm | 2026-12-19 |
+| FC-28 | A | 91 FR (2026-05-15), FR Doc. 2026-09822，FCC 26-28 Second Report and Order | https://www.govinfo.gov/content/pkg/FR-2026-05-15/html/2026-09822.htm | 2026-12-19 |
+| FC-29 | A | 91 FR 57798 (2026-09-11), FR Doc. 2026-18535，FCC 26-50 Third Report and Order（组件与在线平台） | https://www.govinfo.gov/content/pkg/FR-2026-09-11/html/2026-18535.htm | 2026-12-19 |
+| FC-30 | A | 90 FR (2025-01-15), FR Doc. 2025-00494，FCC 罚款通胀调整 | https://www.govinfo.gov/content/pkg/FR-2025-01-15/html/2025-00494.htm | 2026-12-19 |
+| FC-31 | B | Wiley 律所快讯：FCC Further Restricts Foreign Participation in Equipment Authorization Program（检索摘要） | https://www.wiley.law/alert-FCC-Further-Restricts-Foreign-Participation-in-Equipment-Authorization-Program-Seeks-Comment-on-Additional-Bad-Labs-Safeguards | 2026-12-19 |
+| FC-32 | A | 47 U.S.C. 503（LII） | https://www.law.cornell.edu/uscode/text/47/503 | 2026-12-19 |
+| FC-33 | A | FCC DA 26-600（2026-06-17）2026 年不做罚款通胀调整（检索摘要） | https://docs.fcc.gov/public/attachments/DA-26-600A1.pdf | 2026-12-19 |
+| FC-34 | B | FCC 20-101（HobbyKing）、DA 20-1538（Grainger）检索摘要 | https://docs.fcc.gov/public/attachments/FCC-20-101A1.pdf | 2026-12-19 |
+| FC-07 | C | NXP / ST 社区论坛关于无源 NFC 标签 FCC 要求的回复（检索摘要，非官方） | https://community.nxp.com/t5/NFC/NTAG-5-FCC-Certification/m-p/1249809 ；https://community.st.com/t5/st25-nfc-rfid-tags-and-readers/m24srxx-fcc-requirements/td-p/362923 | 2026-12-19 |
