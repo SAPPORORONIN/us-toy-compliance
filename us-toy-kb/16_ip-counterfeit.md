@@ -34,7 +34,7 @@
 - 商标须在 USPTO 主注册簿注册；版权须有版权局登记（或登记申请证明）；向 CBP 备案后才受边境保护。费用：每个商标每个类别 $190、每项版权 $190（续展 $80）[IP-04]
 - CBP 官方指南：**未备案的商标不会被扣留或查扣**（2012 年版指南，较旧）🟡 [IP-05]
 - **专利不能向 CBP 备案**：CBP 只通过执行美国国际贸易委员会（ITC）依据 337 条款发出的**排除令**来执行专利权 [IP-04][IP-05]
-- 公开查询：CBP IPR e-Recordation 系统（iprr.cbp.gov）可查哪些商标 / 版权已在 CBP 备案 [IP-06]
+- 公开查询：CBP 的 IPRS 检索库（iprs.cbp.gov，不需登录）可查哪些商标 / 版权已在 CBP 备案；备案申请走 e-Recordation 系统 IPRR（iprr.cbp.gov） [IP-06]
 - 🟡 据 ABA Journal 报道，Pop Mart 已就 Labubu 商标在 CBP 备案 [IP-07]
 
 ---
@@ -126,7 +126,7 @@
 
 ### 4.3 可用的公开查询
 - USPTO 商标检索（文字商标、立体 / 图形商标）
-- CBP IPR e-Recordation（iprr.cbp.gov）：查哪些商标 / 版权已在海关备案——**已备案的，进口时可能被扣** [IP-06]
+- CBP IPRS 检索库（iprs.cbp.gov）：查哪些商标 / 版权已在海关备案——**已备案的，进口时可能被扣** [IP-06]
 - USPTO 外观设计专利检索
 - 美国版权局公开登记记录
 - 🟡 具体检索入口网址待补 → Q-47
@@ -153,13 +153,13 @@
 | IP-03 | A | 19 CFR 133.42（LII 镜像） | https://www.law.cornell.edu/cfr/text/19/133.42 | 2026-12-19 |
 | IP-04 | A | CBP: Help CBP Protect Intellectual Property Rights / e-Recordation（检索摘要） | https://www.cbp.gov/trade/priority-issues/ipr/protection | 2026-12-19 |
 | IP-05 | A | CBP: What Every Member of the Trade Community Should Know About: CBP Enforcement of IPR（2012 指南，检索摘要） | https://www.cbp.gov/sites/default/files/assets/documents/2017-Feb/enforce_ipr_3_0.pdf | 2026-12-19 |
-| IP-06 | A | CBP IPR e-Recordation (IPRR) | https://iprr.cbp.gov/Home/Index | 2026-12-19（只显示登录页，页面未出现系统名称） |
+| IP-06 | A | CBP Intellectual Property Rights Recordation Search（IPRS，CBP 备案的公开检索库，不需登录；备案申请系统 IPRR 在 iprr.cbp.gov，需登录） | https://iprs.cbp.gov/s/（2026-12-19 改登：原链接 iprr.cbp.gov 只显示登录页；IPRS 页面自述为“a database containing public versions of … CBP intellectual property rights recordations”） | 2026-12-19 |
 | IP-07 | B | ABA Journal: IP and pop culture are colliding over the Labubu（检索摘要） | https://www.abajournal.com/web/article/ip-and-pop-culture-are-colliding-over-the-labubu-summers-hottest-collectible | 2026-12-19 |
 | IP-08 | B | The Fashion Law: Appeals Court Affirms Win for Thom Browne in adidas Trademark Case 等（检索摘要） | https://www.thefashionlaw.com/no-new-trial-for-adidas-in-thom-browne-case-appeals-court-says/ | 2026-12-19 |
 | IP-09 | B | Bloomberg Law / Law360：Squishmallows v. Build-A-Bear（检索摘要） | https://news.bloomberglaw.com/ip-law/squishmallow-maker-ends-trade-dress-suit-against-build-a-bear | 2026-12-19 |
 | IP-10 | A | Ty Inc. v. Pop Mart Americas Inc., No. 1:26-cv-00463 (N.D. Ill. June 8, 2026), ECF No. 40, Memorandum Opinion and Order（19 页，已读全文） | https://www.courtlistener.com/docket/72149976/40/ty-inc-v-pop-mart-americas-inc/ | 2026-12-19 |
 | IP-11 | B | The Fashion Law: 7-Eleven Accused of Selling Fake LABUBU Figures（检索摘要） | https://www.thefashionlaw.com/7-eleven-accused-of-selling-fake-labubu-figures-in-new-lawsuit/ | 2026-12-19 |
-| IP-12 | B | Duke Center for the Study of the Public Domain: Mickey, Disney, and the Public Domain（已读原文要点） | https://web.law.duke.edu/cspd/mickey/ | 2026-12-19 |
+| IP-12 | B | Duke Center for the Study of the Public Domain: Mickey, Disney, and the Public Domain（已读原文要点） | https://cspd.law.duke.edu/mickey/（旧网址 web.law.duke.edu/cspd/mickey/ 现跳转到此，2026-12-19 更新） | 2026-12-19 |
 | IP-13 | A | Wal-Mart Stores, Inc. v. Samara Brothers, Inc., 529 U.S. 205 (2000)（LII） | https://www.law.cornell.edu/supct/html/99-150.ZO.html | 2026-12-19 |
 | IP-14 | A | Egyptian Goddess, Inc. v. Swisa, Inc.（Fed. Cir. 2008 en banc，CourtListener） | https://www.courtlistener.com/opinion/1212694/egyptian-goddess-inc-v-swisa-inc/ | 2026-12-19 |
 | IP-15 | A | Lanard Toys Ltd. v. Dolgencorp LLC（Fed. Cir. 2020，CourtListener） | https://www.courtlistener.com/opinion/4753940/lanard-toys-limited-v-dolgencorp-llc/ | 2026-12-19 |
